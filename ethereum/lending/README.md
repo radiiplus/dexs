@@ -30,3 +30,7 @@ Progress: 6 complete, 1 in progress, 161 not started. Recheck the DeFiLlama cata
 ## Evidence Standard
 
 Each protocol gets its own Ethereum ledger. Record repository and version, verified source and bytecode identity, proxies and implementations, active configuration, execution/state map, accounting invariants, local-fork validation for credible candidates, rejected hypotheses, and open scope. No live deployment writes or real-asset exploit demonstrations are in scope.
+
+## Supplemental Borrower-Level Liquidation Screen
+
+A fixed-block borrower scan of Morpho Blue and SparkLend, with reverse-direction Aave V3 screening and an expanded Euler, Silo, Fluid, and Compound search, is recorded in [Borrower-Level Liquidation Loop Screen](borrower-liquidation-loop-screen.md). The raw position and market ledger is preserved under [data/borrower-liquidation-screen-2026-12-03/](data/borrower-liquidation-screen-2026-12-03/). No executable positive-profit loop was verified at the recorded snapshot. This is a borrower-state supplement to the protocol implementation ledgers above, not a change to their completion counts.

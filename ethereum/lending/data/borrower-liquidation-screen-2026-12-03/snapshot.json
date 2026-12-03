@@ -1,0 +1,174 @@
+{
+  "snapshot_utc": "2026-12-03T22:17:07Z",
+  "chain": "Ethereum mainnet",
+  "block_number": 26552560,
+  "block_hex": "0x19528f0",
+  "block_hash": "0x2715f8b26c844064ff950ae3b2675fab899c868bd820cff134dd31484ffbf49c",
+  "block_timestamp": 1796336339,
+  "rpc": "https://ethereum-rpc.publicnode.com",
+  "market_sources": [
+    {
+      "direction": "WETH debt / wstETH collateral",
+      "url": "https://api.morpho.org/v0/blue/markets?chain_id=1&loan_token=1%3A0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2&collateral_token=0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0&limit=1000",
+      "markets": [
+        {
+          "chain_id": 1,
+          "market_id": "0x04951431341b022886954b9d99310ac2f738eb69fe5b4408042f0b505c9ef302",
+          "loan_token": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "collateral_token": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+          "oracle_address": "0xcBd5323D71a3424A7e0Fd11c367565bad3838867",
+          "irm_address": "0x870aC11D48B15DB9a138Cf899d20F13F79Ba00BC",
+          "lltv_wad": "945000000000000000",
+          "creation_block_number": "23665199",
+          "creation_timestamp": 1761524759,
+          "state_http": 200,
+          "state": {
+            "chain_id": 1,
+            "market_id": "0x04951431341b022886954b9d99310ac2f738eb69fe5b4408042f0b505c9ef302",
+            "last_indexed_block": "26552560",
+            "last_accrual_timestamp": 1761616787,
+            "total_supply_assets": "2026626948869154",
+            "total_supply_shares": "2000000000000000000000",
+            "total_borrow_assets": "1736582164192984",
+            "total_borrow_shares": "1709909372101543380177",
+            "fee_wad": "0",
+            "rate_at_target_per_second_wad": "74938676"
+          }
+        },
+        {
+          "chain_id": 1,
+          "market_id": "0x27dc2546042d49c948772a38432849a60fdb41f26af32fac42336f2278591296",
+          "loan_token": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "collateral_token": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+          "oracle_address": "0x3A7bB36Ee3f3eE32A60e9f2b33c1e5f2E83ad766",
+          "irm_address": "0x870aC11D48B15DB9a138Cf899d20F13F79Ba00BC",
+          "lltv_wad": "965000000000000000",
+          "creation_block_number": "19434011",
+          "creation_timestamp": 1710428651,
+          "state_http": 200,
+          "state": {
+            "chain_id": 1,
+            "market_id": "0x27dc2546042d49c948772a38432849a60fdb41f26af32fac42336f2278591296",
+            "last_indexed_block": "26552560",
+            "last_accrual_timestamp": 1710428651,
+            "total_supply_assets": "0",
+            "total_supply_shares": "0",
+            "total_borrow_assets": "0",
+            "total_borrow_shares": "0",
+            "fee_wad": "0",
+            "rate_at_target_per_second_wad": "31709791"
+          }
+        },
+        {
+          "chain_id": 1,
+          "market_id": "0xb8fc70e82bc5bb53e773626fcc6a23f7eefa036918d7ef216ecfb1950a94a85e",
+          "loan_token": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "collateral_token": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+          "oracle_address": "0xbD60A6770b27E084E8617335ddE769241B0e71D8",
+          "irm_address": "0x870aC11D48B15DB9a138Cf899d20F13F79Ba00BC",
+          "lltv_wad": "965000000000000000",
+          "creation_block_number": "19434096",
+          "creation_timestamp": 1710429719,
+          "state_http": 200,
+          "state": {
+            "chain_id": 1,
+            "market_id": "0xb8fc70e82bc5bb53e773626fcc6a23f7eefa036918d7ef216ecfb1950a94a85e",
+            "last_indexed_block": "26552560",
+            "last_accrual_timestamp": 1796334599,
+            "total_supply_assets": "34683210534607924076963",
+            "total_supply_shares": "32880991485875404812528179812",
+            "total_borrow_assets": "31603344547734755946080",
+            "total_borrow_shares": "29746653463108150108267058089",
+            "fee_wad": "0",
+            "rate_at_target_per_second_wad": "576348374"
+          }
+        },
+        {
+          "chain_id": 1,
+          "market_id": "0xc54d7acf14de29e0e5527cabd7a576506870346a78a11a6762e2cca66322ec41",
+          "loan_token": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "collateral_token": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+          "oracle_address": "0x2a01EB9496094dA03c4E364Def50f5aD1280AD72",
+          "irm_address": "0x870aC11D48B15DB9a138Cf899d20F13F79Ba00BC",
+          "lltv_wad": "945000000000000000",
+          "creation_block_number": "18919623",
+          "creation_timestamp": 1704197615,
+          "state_http": 200,
+          "state": {
+            "chain_id": 1,
+            "market_id": "0xc54d7acf14de29e0e5527cabd7a576506870346a78a11a6762e2cca66322ec41",
+            "last_indexed_block": "26552560",
+            "last_accrual_timestamp": 1796331671,
+            "total_supply_assets": "15547918223480422450",
+            "total_supply_shares": "14393735539498970442786294",
+            "total_borrow_assets": "14115635854067828960",
+            "total_borrow_shares": "12921846259683040406726501",
+            "fee_wad": "0",
+            "rate_at_target_per_second_wad": "570166812"
+          }
+        },
+        {
+          "chain_id": 1,
+          "market_id": "0xd0e50cdac92fe2172043f5e0c36532c6369d24947e40968f34a5e8819ca9ec5d",
+          "loan_token": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "collateral_token": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+          "oracle_address": "0xbD60A6770b27E084E8617335ddE769241B0e71D8",
+          "irm_address": "0x870aC11D48B15DB9a138Cf899d20F13F79Ba00BC",
+          "lltv_wad": "945000000000000000",
+          "creation_block_number": "19513577",
+          "creation_timestamp": 1711395119,
+          "state_http": 200,
+          "state": {
+            "chain_id": 1,
+            "market_id": "0xd0e50cdac92fe2172043f5e0c36532c6369d24947e40968f34a5e8819ca9ec5d",
+            "last_indexed_block": "26552560",
+            "last_accrual_timestamp": 1796331719,
+            "total_supply_assets": "6171108719689266253952",
+            "total_supply_shares": "5877570906896353630920785697",
+            "total_borrow_assets": "5623393063714184671440",
+            "total_borrow_shares": "5319034902763482375859150075",
+            "fee_wad": "0",
+            "rate_at_target_per_second_wad": "575806740"
+          }
+        }
+      ],
+      "cursor": null
+    },
+    {
+      "direction": "wstETH debt / WETH collateral",
+      "url": "https://api.morpho.org/v0/blue/markets?chain_id=1&loan_token=1%3A0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0&collateral_token=0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2&limit=1000",
+      "markets": [
+        {
+          "chain_id": 1,
+          "market_id": "0x1500bf50feba561f004d35c7695d96d685fa117c4985b91a75885c4aa24b6ceb",
+          "loan_token": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+          "collateral_token": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "oracle_address": "0x6F234Ff075B35312756A6B0a19DDb55Ff683E59d",
+          "irm_address": "0x870aC11D48B15DB9a138Cf899d20F13F79Ba00BC",
+          "lltv_wad": "945000000000000000",
+          "creation_block_number": "18982364",
+          "creation_timestamp": 1704960059,
+          "state_http": 200,
+          "state": {
+            "chain_id": 1,
+            "market_id": "0x1500bf50feba561f004d35c7695d96d685fa117c4985b91a75885c4aa24b6ceb",
+            "last_indexed_block": "26552560",
+            "last_accrual_timestamp": 1704969827,
+            "total_supply_assets": "0",
+            "total_supply_shares": "0",
+            "total_borrow_assets": "0",
+            "total_borrow_shares": "0",
+            "fee_wad": "0",
+            "rate_at_target_per_second_wad": "31709791"
+          }
+        }
+      ],
+      "cursor": null
+    }
+  ],
+  "block_timestamp_utc": null,
+  "sources": {
+    "morpho_markets": "https://api.morpho.org/v0/blue/markets",
+    "morpho_graphql": "https://api.morpho.org/graphql"
+  }
+}

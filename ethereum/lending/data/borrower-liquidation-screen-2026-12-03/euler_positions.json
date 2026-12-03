@@ -1,0 +1,99 @@
+{
+  "block": 26552560,
+  "pairs": [
+    [
+      "0xbC4B4AC47582c3E38Ce5940B80Da65401F4628f1",
+      "0xD8b27CF359b7D15710a5BE299AF6e7Bf904984C2",
+      "wstETH debt",
+      "WETH collateral"
+    ],
+    [
+      "0xD8b27CF359b7D15710a5BE299AF6e7Bf904984C2",
+      "0xbC4B4AC47582c3E38Ce5940B80Da65401F4628f1",
+      "WETH debt",
+      "wstETH collateral"
+    ],
+    [
+      "0xf55B46C10138782aDE3275D81e44B8464100eAfF",
+      "0xF6E2EfDF175e7a91c8847dade42f2d39A9aE57D4",
+      "WETH dust debt",
+      "wstETH collateral"
+    ]
+  ],
+  "positions": [
+    {
+      "direction": "WETH debt",
+      "account": "0xdcbfa46248c0b4d6eb405bb45065d34b7f88dc09",
+      "debt_vault": "0xD8b27CF359b7D15710a5BE299AF6e7Bf904984C2",
+      "collateral_vault": "0xbC4B4AC47582c3E38Ce5940B80Da65401F4628f1",
+      "borrowed_raw": "723520001926532",
+      "debt_value_liquidation": "1186264077174690428",
+      "collateral_value_liquidation": "1240970473685616348",
+      "health_liquidation": 1.046116541471288,
+      "collateral_position": null,
+      "liquidity": {
+        "vaultAddress": "0xD8b27CF359b7D15710a5BE299AF6e7Bf904984C2",
+        "unitOfAccount": "0x0000000000000000000000000000000000000348",
+        "daysToLiquidation": "MoreThanAYear",
+        "liabilityValue": {
+          "borrowing": "1186264077174690428",
+          "oracleMid": "1186264077174690428",
+          "liquidation": "1186264077174690428"
+        },
+        "totalCollateralValue": {
+          "borrowing": "1214566846585922383",
+          "oracleMid": "1320181354984698242",
+          "liquidation": "1240970473685616348"
+        },
+        "collaterals": [
+          {
+            "address": "0xA28C23a459fF8773EB4dBe0e7250d93F79F1Fe2B",
+            "value": {
+              "borrowing": "1214566846585922383",
+              "oracleMid": "1320181354984698242",
+              "liquidation": "1240970473685616348"
+            }
+          }
+        ]
+      },
+      "snapshot": {
+        "timestamp": "2026-12-03T22:27:02.000Z",
+        "ageSeconds": 1,
+        "source": "accountLensVaultInfo",
+        "method": "force-fresh"
+      },
+      "freshness": {
+        "latestSnapshotTimestamp": "2026-12-03T22:27:02.000Z",
+        "ageSeconds": 1,
+        "oldestSnapshotTimestamp": "2026-12-03T22:27:02.000Z",
+        "oldestAgeSeconds": 1,
+        "timestamp": "2026-12-03T22:27:03.110Z",
+        "mode": "fresh",
+        "forceFreshRequested": false,
+        "maxAge": null,
+        "refreshTriggered": true,
+        "refreshCompleted": true,
+        "timedOut": false,
+        "rateLimited": false,
+        "fallbackReason": null,
+        "waitedMs": 1418,
+        "refreshRequestedPositions": 2,
+        "refreshGrantedPositions": 2
+      },
+      "subaccount": {
+        "owner": "0xDCbFA46248C0B4d6Eb405bB45065D34B7F88DC08",
+        "timestamp": "2026-12-03T22:26:59.000Z",
+        "lastAccountStatusCheckTimestamp": "2025-11-25T02:59:23.000Z",
+        "enabledControllers": [
+          "0xD8b27CF359b7D15710a5BE299AF6e7Bf904984C2"
+        ],
+        "enabledCollaterals": [
+          "0xA28C23a459fF8773EB4dBe0e7250d93F79F1Fe2B"
+        ],
+        "isLockdownMode": false,
+        "isPermitDisabledMode": false
+      }
+    }
+  ],
+  "account_count": 159
+}

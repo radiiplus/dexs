@@ -1,0 +1,113 @@
+{
+  "snapshot": {
+    "chain": "Ethereum mainnet",
+    "block_number": 26552560,
+    "block_hash": "0x2715f8b26c844064ff950ae3b2675fab899c868bd820cff134dd31484ffbf49c",
+    "block_timestamp_utc": "2026-12-03T22:18:59Z",
+    "rpc_sources": [
+      "https://ethereum-rpc.publicnode.com",
+      "https://eth-mainnet.public.blastapi.io"
+    ]
+  },
+  "examined": [
+    {
+      "protocol": "Morpho Blue",
+      "market_direction": "WETH debt / wstETH collateral",
+      "markets": 5,
+      "borrower_positions_checked": 211,
+      "indexed_market_state_block": 26552560,
+      "result": "0 eligible across 211 indexed active-debt positions in 4 active markets (1 inactive market); 57 with HF < 1.05; 17 with HF < 1.01",
+      "artifact": "morpho_positions.json"
+    },
+    {
+      "protocol": "Morpho Blue",
+      "market_direction": "wstETH debt / WETH collateral",
+      "markets": 1,
+      "borrower_positions_checked": 0,
+      "debt": 0,
+      "result": "1 market; zero debt and zero borrower positions"
+    },
+    {
+      "protocol": "SparkLend",
+      "market_direction": "WETH debt / wstETH collateral",
+      "market": "WETH reserve vs wstETH collateral",
+      "borrowers_indexed": 148,
+      "borrowers_onchain_checked_at_block": 26552560,
+      "result": "0 eligible among 84 borrowers with enabled, nonzero wstETH collateral; 40 matched borrowers with HF < 1.05",
+      "artifact": "sparklend_positions.json",
+      "matched_borrowers_checked": 84
+    },
+    {
+      "protocol": "SparkLend",
+      "market_direction": "wstETH debt / WETH collateral",
+      "market": "wstETH reserve vs WETH collateral",
+      "borrowers_indexed": 27,
+      "borrowers_onchain_checked_at_block": 26552560,
+      "result": "1 eligible among 20 borrowers with enabled, nonzero WETH collateral, but dust-sized debt and collateral; no viable loop leg",
+      "artifact": "sparklend_positions.json",
+      "matched_borrowers_checked": 20
+    },
+    {
+      "protocol": "Euler V2",
+      "market_direction": "both directions",
+      "market_pair": [
+        "0xbc4b4ac47582c3e38ce5940b80da65401f4628f1",
+        "0xd8b27cf359b7d15710a5be299af6e7bf904984c2"
+      ],
+      "debt_holder_candidates": 272,
+      "result": "Structural pair configs and 272 debt-holder/controller candidates screened from current API; no active wstETH-debt position and no WETH-debt position with wstETH collateral surfaced. API state not pinned to snapshot block.",
+      "artifact": "euler_positions.json"
+    },
+    {
+      "protocol": "Silo V3",
+      "market_direction": "both directions",
+      "market_pair": [
+        "0x02ae6a64a0dc17fffdc5722ad8270a7b32be44db",
+        "0x1a132e4e90d66e2f4fcdc99420f204d46f907adb"
+      ],
+      "borrower_positions_checked": 1,
+      "result": "One indexed WETH-debt borrower in WETH/wstETH pair, HF/LTV far below liquidation threshold; reverse market indexed debt zero. API state not pinned to snapshot block.",
+      "evidence": "Silo V3 GraphQL API read 2026-12-03; not block-pinned"
+    },
+    {
+      "protocol": "Aave V3",
+      "market_direction": "wstETH debt / WETH collateral",
+      "markets": [
+        "Ethereum Main",
+        "Ethereum Lido"
+      ],
+      "borrowers_checked": 0,
+      "result": "reserve debt/liquidity confirmed from Aave API, account enumeration not available in public endpoint; no candidate eligibility claim"
+    },
+    {
+      "protocol": "Fluid",
+      "market_direction": "both directions",
+      "borrowers_checked": 0,
+      "result": "user positions API is user-address scoped; no global borrower index was exposed during this scan; unverified"
+    },
+    {
+      "protocol": "Compound V3",
+      "market_direction": "both directions",
+      "borrowers_checked": 0,
+      "result": "WETH-base and wstETH-base Comets structurally exist on Ethereum; no borrower inventory source used in this scan; unverified"
+    }
+  ],
+  "dedupe_key": "protocol,chain,market id/vault,borrower address,block number (for non-pinned index screens, include source timestamp)",
+  "files": {
+    "morpho_borrowers": "morpho_positions.json",
+    "spark_borrowers": "sparklend_positions.json",
+    "euler_borrower_candidates": "euler_candidate_accounts.json",
+    "euler_positions": "euler_positions.json",
+    "candidate_summary": "candidate_summary.json",
+    "aave_screen": "aave_screen.json",
+    "silo_screen": "silo_screen.json",
+    "report": "report.md"
+  },
+  "limitations": {
+    "aave": "Aave account-level borrower enumeration was not completed; reserve-level facts do not establish borrower eligibility.",
+    "euler": "Data API candidate/account screens were not pinned to block 26552560; results are discovery evidence only.",
+    "silo": "GraphQL market and borrower screen was not pinned to block 26552560.",
+    "fluid": "No public global borrower inventory was obtained; resolver position reads require user addresses.",
+    "compound": "No complete borrower inventory was obtained; Compound III absorb transfers collateral to the protocol and does not directly return seized collateral to the liquidator in the same form as the compared lenders."
+  }
+}

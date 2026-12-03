@@ -1,0 +1,53 @@
+{
+  "chain": "Ethereum mainnet",
+  "snapshot_block": 26552560,
+  "pool_addresses": {
+    "Ethereum Main": "0x87870Bca3F3fD6335C3F4CE8392D69350B4fA4E2",
+    "Ethereum Lido": "0x4e033931ad43597d96d6bcc25c280717730b58b1"
+  },
+  "directions": [
+    "wstETH debt / WETH collateral",
+    "WETH debt / wstETH collateral"
+  ],
+  "borrowers_enumerated": 0,
+  "result": "Not borrower-verified. Aave reserve data was screened through public market data, but the public endpoint used was reserve-oriented and did not provide a complete account inventory. No borrower eligibility, HF, repayable amount, eMode, or matched-loop claim is made.",
+  "known_fixed_block_fact": "Ethereum Main pool FLASHLOAN_PREMIUM_TOTAL getter returned 5 (5 bps).",
+  "market_data_not_block_pinned": {
+    "Ethereum Main": {
+      "WETH": {
+        "liquidity": 278345.47,
+        "debt": 1920884.08,
+        "lt_pct": 84,
+        "liquidation_bonus_pct": 5
+      },
+      "wstETH": {
+        "liquidity": 1114022.53,
+        "debt": 3893.4,
+        "lt_pct": 82,
+        "liquidation_bonus_pct": 6
+      }
+    },
+    "Ethereum Lido": {
+      "WETH": {
+        "liquidity": 1506.97,
+        "debt": 17314.24,
+        "lt_pct": 85,
+        "liquidation_bonus_pct": 5
+      },
+      "wstETH": {
+        "liquidity": 35296.32,
+        "debt": 14067.08,
+        "lt_pct": 83,
+        "liquidation_bonus_pct": 6
+      }
+    },
+    "screened_at_utc": "2026-12-03 (AaveKit market API; exact query timestamp not retained)"
+  },
+  "sources": [
+    "https://aave.com/docs/aave-v3/markets/positions",
+    "https://aave.com/docs/aave-v3/markets/data",
+    "https://aave.com/faq",
+    "https://github.com/aave/protocol-subgraphs"
+  ],
+  "borrower_inventory_limitation": "AaveKit v3 user position queries require a user address. Aave protocol subgraphs expose userReserve data but a complete, verified borrower pagination plus fixed-block account validation was not completed in this pass."
+}

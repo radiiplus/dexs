@@ -1,0 +1,30 @@
+{
+  "chain": "Ethereum mainnet",
+  "screened_at_utc": "2026-12-03",
+  "snapshot_block": 26552560,
+  "block_pinned": false,
+  "markets": [
+    {
+      "direction": "WETH debt / wstETH collateral",
+      "market": "0x02ae6a64a0dc17fffdc5722ad8270a7b32be44db",
+      "paired_market": "0x1a132e4e90d66e2f4fcdc99420f204d46f907adb",
+      "max_ltv_pct": 93,
+      "liquidation_threshold_pct": 96,
+      "liquidation_fee_fraction": 0.015,
+      "flash_loan_fee_fraction": 0,
+      "indexed_debt_weth": 0.001331430433,
+      "borrower": "0xa521e425f37acc731651565b41ce3e5022274f4f",
+      "collateral_wsteth": 0.0016508663286,
+      "ltv_pct": 64.4776
+    },
+    {
+      "direction": "wstETH debt / WETH collateral",
+      "market": "0x1a132e4e90d66e2f4fcdc99420f204d46f907adb",
+      "paired_market": "0x02ae6a64a0dc17fffdc5722ad8270a7b32be44db",
+      "indexed_debt_wsteth": 0
+    }
+  ],
+  "classification": "Structurally compatible but not currently viable; indexed position is far from liquidation and amounts are dust-sized. Not fixed-block verified.",
+  "source": "https://api-v3.silo.finance",
+  "docs": "https://docs.silo.finance/docs/developers/apis/api-overview/"
+}

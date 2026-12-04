@@ -135,6 +135,10 @@ Balancer V2's pool source says `getRate()` reads Vault balances and is unsafe du
 - **Classification:** **Rejected for an atomic flashloan-funded order path;** broader queued-state compositions remain unresolved.
 - **Next investigation:** Look for a synchronous public GMX action that both consumes the changed market state and transfers value immediately, or a downstream protocol that accepts GMX claims and prices them from a transiently influenceable value.
 
+#### GMX funding checkpoint ordering
+
+I checked a narrower version of the same idea: temporarily increase open interest just before funding updates, hoping the new skew is applied retroactively over elapsed time. In `gmx-synthetics` commit `a85ea3491c19c93bb4b5a002d9b358fb769b7849`, `ExecuteOrderUtils.executeOrder` obtains prices and calls `PositionUtils.updateFundingAndBorrowingState` before `orderExecutor.processOrder` (`contracts/order/ExecuteOrderUtils.sol:53–71`). `MarketUtils.getNextFundingAmountPerSize` reads long and short open interest and seconds since the prior funding update to compute the funding amount (`contracts/market/MarketUtils.sol:1370–1411`); `updateFundingState` then writes the new funding checkpoint time (`:1270–1358`). The new order changes OI only after that checkpoint, so its size is not used to price the elapsed interval. Execution is keeper-only and order creation escrows collateral, blocking same-transaction flashloan repayment. This defense ordering rejects the apparent stale-checkpoint opportunity at source level. No deployment config or live market was selected and no fork simulation was run; this is a source trace, not deployment verification.
+
 ### PENDLE-EXPIRY-PT-01 — matured PT redemption × external AMM pricing
 
 - **Hypothesis:** After a Pendle market expires, a PT trading below its realizable redemption value on a separate AMM could be bought with flashloaned quote assets, redeemed for SY, and sold or redeemed into the loan asset in the same transaction. Here the flashloan would primarily scale an already-existing discount; it need not create it.

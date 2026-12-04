@@ -1,0 +1,72 @@
+{
+  "candidate_id": "JLP-01",
+  "chain": "solana",
+  "vault_id": 58,
+  "vault_address": "3b5bK5PspMmVmA6ZkqXcKtLTskPJGvkJZqjCezspLBu8",
+  "collateral": "JLP",
+  "debt": "JupUSD",
+  "position_scan": {
+    "program_id": "jupr81YtYssSyPt8jbnGuiWon5f6x9TcDEFxYe3Bdzi",
+    "account_type": "Position",
+    "filter": "vault_id = 58",
+    "context_slot": 477465229,
+    "positions_found": 1319,
+    "ordering": "top positions by raw collateral amount in Position account; top 4 checked to obtain 3 API-matched borrow positions"
+  },
+  "api_snapshot": {
+    "source": "GET https://api.jup.ag/lend/v1/borrow/positions?market=main&users=<owner>",
+  "observed_utc_approx": "2026-12-04T17:54:00Z",
+    "slot_returned_by_api": null,
+    "market_parameters": {
+      "collateral_factor_pct": 85,
+      "liquidation_threshold_pct": 90,
+      "liquidation_penalty_pct": 3,
+      "jlp_price_usd": 3.399958657066,
+      "jupusd_price_usd": 0.999079253737
+    }
+  },
+  "position_checks": [
+    {
+      "position_id": 156,
+      "position_nft": "88tU8AM6oRWCstDgxBn9Zm67GQzUgYhukhTBqKCMWcMS",
+      "owner": "D9xYXmvDzEfNwSf4R3ZAGw2Nfahs4b4wTzGRQuGtSZvb",
+      "jlp_collateral": 173132.267707,
+      "jupusd_debt": 326117.769444,
+      "is_liquidated": false,
+      "derived_health_factor": 1.625997,
+      "jlp_price_drop_to_liquidation_pct": 38.4993
+    },
+    {
+      "position_id": 470,
+      "position_nft": "BdovB9euBLr57qZyDDhbLyZSzZNAJMPtvdWxQQ4CEJAX",
+      "owner": "9HsFJKqobLFZ6QLT7xXhS3ggDfSGTJPUh2Rfug4VFGWh",
+      "jlp_collateral": 151777.022905,
+      "jupusd_debt": 325158.616218,
+      "is_liquidated": false,
+      "derived_health_factor": 1.429641,
+      "jlp_price_drop_to_liquidation_pct": 30.0524
+    },
+    {
+      "position_id": 262,
+      "position_nft": "5DyvwZowwXJrHHakLHxWGs7UqaT7XVgDT3GrKreUWXpf",
+      "owner": "CywHUF9ZE5Mkdmw9wjPLeDuVGJUUMtG5eMr2PgYRYxFZ",
+      "jlp_collateral": 100196.930311,
+      "jupusd_debt": 232428.437133,
+      "is_liquidated": false,
+      "derived_health_factor": 1.320327,
+      "jlp_price_drop_to_liquidation_pct": 24.2612
+    },
+    {
+      "position_id": 917,
+      "position_nft": "6e2KyKhfhvitKkgraikoVx6wzybiMkWAiX2KKLpV3w8M",
+      "owner": "7HxTizkwmRoji9TfdnVxhR9CjpM8CVmNXbMzpWFj8jPj",
+      "jlp_collateral": 130000.009369,
+      "jupusd_debt": null,
+      "is_liquidated": null,
+      "derived_health_factor": null,
+      "jlp_price_drop_to_liquidation_pct": null,
+      "note": "Position owner mapping was recovered, but the Jupiter API response did not include an active vault-58 row for this NFT; excluded from health-factor ranking."
+    }
+  ],
+  "interpretation": "The two largest JLP collateral positions successfully cross-matched from on-chain Position accounts to SPL NFT owners and Jupiter's borrower API; neither is near liquidation. This is a top-collateral sample, not a complete debt-risk ranking. Jupiter API does not return a snapshot slot, so the borrower fields and API oracle marks are not guaranteed to match the Solana account scan's context slot. No liquidation was attempted."
+}

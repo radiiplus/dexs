@@ -7079,5 +7079,243 @@
       "eMode": 0
     }
   ],
-  "limitations": "Blockscout holder index is current and was used only for discovery; each included debt, collateral, eMode and health balance was queried at block 26557700. Addresses with wstETH debt but no WETH collateral are not expanded into all possible collateral classes. The data provider reserve flag is usageAsCollateralEnabled."
+  "limitations": "Blockscout holder index is current and was used only for discovery; each included debt, collateral, eMode and health balance was queried at block 26557700. Addresses with wstETH debt but no WETH collateral are not expanded into all possible collateral classes. The data provider reserve flag is usageAsCollateralEnabled.",
+  "latest_material_pair_recheck": {
+    "block": 26558542,
+    "timestamp_utc": "2026-12-04T18:19:59+00:00",
+    "rpc": "https://ethereum-rpc.publicnode.com",
+    "method": "read-only eth_call to Aave Pool.getUserAccountData(address) and wstETH variable debt token balanceOf(address)",
+    "selection": "23 users in the pinned 26,557,700 borrower sample with >=1 wstETH variable debt and WETH enabled as collateral at that snapshot",
+    "refreshed_count": 23,
+    "liquidatable_in_refreshed_material_set": 0,
+    "closest": [
+      {
+        "user": "0xFd15cb084cdB5f8Cf51933eA93D0e1F6b21E5cE0",
+        "wstETH_variable_debt_raw": "22094539973135820574",
+        "wstETH_variable_debt": 22.09453997313582,
+        "account_debt_base_raw": "4275897534280",
+        "weighted_liquidation_threshold_bps": 9500,
+        "health_factor": 1.0117728806639485
+      },
+      {
+        "user": "0x1d1A83faF95ceCE9818b51dbF4F35bf990506F96",
+        "wstETH_variable_debt_raw": "91905991540519440494",
+        "wstETH_variable_debt": 91.90599154051944,
+        "account_debt_base_raw": "17786322009485",
+        "weighted_liquidation_threshold_bps": 9499,
+        "health_factor": 1.0224460550975316
+      },
+      {
+        "user": "0x602fBb90b4A28bE77a665d8ad9450c65AB5a4322",
+        "wstETH_variable_debt_raw": "1507654547733577502",
+        "wstETH_variable_debt": 1.5076545477335774,
+        "account_debt_base_raw": "1152876618127",
+        "weighted_liquidation_threshold_bps": 8338,
+        "health_factor": 1.026316501165702
+      },
+      {
+        "user": "0xA33974ECeac58A9f469f07E8E7aa08A467707AeD",
+        "wstETH_variable_debt_raw": "78204948851215954463",
+        "wstETH_variable_debt": 78.20494885121596,
+        "account_debt_base_raw": "15134795672051",
+        "weighted_liquidation_threshold_bps": 9500,
+        "health_factor": 1.030769273738034
+      },
+      {
+        "user": "0x82D2FE1072b1022D377F1E123A6E458782e5B5d4",
+        "wstETH_variable_debt_raw": "3491267498174768428",
+        "wstETH_variable_debt": 3.4912674981747687,
+        "account_debt_base_raw": "675655709742",
+        "weighted_liquidation_threshold_bps": 9236,
+        "health_factor": 1.0406791366644932
+      }
+    ],
+    "rows": [
+      {
+        "user": "0x077e91e626278fb1F67cD5e51b3FF7661CD5E583",
+        "wstETH_variable_debt_raw": "2000327448095425025",
+        "wstETH_variable_debt": 2.000327448095425,
+        "account_debt_base_raw": "387118048779",
+        "weighted_liquidation_threshold_bps": 8400,
+        "health_factor": 1.3603606130863708
+      },
+      {
+        "user": "0x07d2345957056394813Bb7173Bdf4a760abF5D7b",
+        "wstETH_variable_debt_raw": "3433430253976991205",
+        "wstETH_variable_debt": 3.4334302539769914,
+        "account_debt_base_raw": "664462621759",
+        "weighted_liquidation_threshold_bps": 8400,
+        "health_factor": 2.9734427204232414
+      },
+      {
+        "user": "0x0e35c2208C949b447ef4ac44b2C0b40E2CE9cE72",
+        "wstETH_variable_debt_raw": "100019137314725514724",
+        "wstETH_variable_debt": 100.01913731472551,
+        "account_debt_base_raw": "49393814779177",
+        "weighted_liquidation_threshold_bps": 8406,
+        "health_factor": 2.442840195879693
+      },
+      {
+        "user": "0x0eAAdD8751Fa4986B115Fe354Deaab283084852A",
+        "wstETH_variable_debt_raw": "652181678972995124326",
+        "wstETH_variable_debt": 652.1816789729951,
+        "account_debt_base_raw": "126214985078373",
+        "weighted_liquidation_threshold_bps": 9500,
+        "health_factor": 1.0728388688528006
+      },
+      {
+        "user": "0x14D8D5E882Eb9C1773c00F87745e7Ae7d9A48A62",
+        "wstETH_variable_debt_raw": "86580355853507907924",
+        "wstETH_variable_debt": 86.58035585350791,
+        "account_debt_base_raw": "16755665904843",
+        "weighted_liquidation_threshold_bps": 9500,
+        "health_factor": 1.0724675170894276
+      },
+      {
+        "user": "0x1d1A83faF95ceCE9818b51dbF4F35bf990506F96",
+        "wstETH_variable_debt_raw": "91905991540519440494",
+        "wstETH_variable_debt": 91.90599154051944,
+        "account_debt_base_raw": "17786322009485",
+        "weighted_liquidation_threshold_bps": 9499,
+        "health_factor": 1.0224460550975316
+      },
+      {
+        "user": "0x4118BB35A8068732da2c4fb49b12AbA59D39Adec",
+        "wstETH_variable_debt_raw": "1258099705240891654",
+        "wstETH_variable_debt": 1.2580997052408915,
+        "account_debt_base_raw": "3964074692022",
+        "weighted_liquidation_threshold_bps": 8390,
+        "health_factor": 1.0475526237560646
+      },
+      {
+        "user": "0x46C3F732fe0A7Db1a7273515bC36c907FEb2cf52",
+        "wstETH_variable_debt_raw": "7002504585556484671",
+        "wstETH_variable_debt": 7.002504585556485,
+        "account_debt_base_raw": "1829774898502",
+        "weighted_liquidation_threshold_bps": 8227,
+        "health_factor": 1.5652523136285934
+      },
+      {
+        "user": "0x489Ef881bE1A49423D4a011aE8d424bd6cE817Ff",
+        "wstETH_variable_debt_raw": "3213947689157615975",
+        "wstETH_variable_debt": 3.213947689157616,
+        "account_debt_base_raw": "621986744965",
+        "weighted_liquidation_threshold_bps": 9500,
+        "health_factor": 1.7397843816133773
+      },
+      {
+        "user": "0x5df88f897139f41dEAdA2317db1D2b0Ea431030d",
+        "wstETH_variable_debt_raw": "21343909422348133977",
+        "wstETH_variable_debt": 21.343909422348133,
+        "account_debt_base_raw": "4130630000981",
+        "weighted_liquidation_threshold_bps": 9500,
+        "health_factor": 1.9335243809109295
+      },
+      {
+        "user": "0x602fBb90b4A28bE77a665d8ad9450c65AB5a4322",
+        "wstETH_variable_debt_raw": "1507654547733577502",
+        "wstETH_variable_debt": 1.5076545477335774,
+        "account_debt_base_raw": "1152876618127",
+        "weighted_liquidation_threshold_bps": 8338,
+        "health_factor": 1.026316501165702
+      },
+      {
+        "user": "0x606fa0fd70A9BB1A7A06eC0F277c5d388dcbEC3F",
+        "wstETH_variable_debt_raw": "2189976161330213835",
+        "wstETH_variable_debt": 2.1899761613302138,
+        "account_debt_base_raw": "943050580956",
+        "weighted_liquidation_threshold_bps": 8436,
+        "health_factor": 1.1436659911263989
+      },
+      {
+        "user": "0x60d27Ede14Fe6ef7b26C40e2fe8Fe880B0Ea7165",
+        "wstETH_variable_debt_raw": "1210875409513484883",
+        "wstETH_variable_debt": 1.2108754095134848,
+        "account_debt_base_raw": "234337496240",
+        "weighted_liquidation_threshold_bps": 8400,
+        "health_factor": 2.012733537666136
+      },
+      {
+        "user": "0x6e2bD78965Ea2B754dA92Df5488897d2ECf0763A",
+        "wstETH_variable_debt_raw": "5124765475036047542",
+        "wstETH_variable_debt": 5.124765475036047,
+        "account_debt_base_raw": "4007602635693",
+        "weighted_liquidation_threshold_bps": 8253,
+        "health_factor": 1.2704996166143563
+      },
+      {
+        "user": "0x82D2FE1072b1022D377F1E123A6E458782e5B5d4",
+        "wstETH_variable_debt_raw": "3491267498174768428",
+        "wstETH_variable_debt": 3.4912674981747687,
+        "account_debt_base_raw": "675655709742",
+        "weighted_liquidation_threshold_bps": 9236,
+        "health_factor": 1.0406791366644932
+      },
+      {
+        "user": "0xA33974ECeac58A9f469f07E8E7aa08A467707AeD",
+        "wstETH_variable_debt_raw": "78204948851215954463",
+        "wstETH_variable_debt": 78.20494885121596,
+        "account_debt_base_raw": "15134795672051",
+        "weighted_liquidation_threshold_bps": 9500,
+        "health_factor": 1.030769273738034
+      },
+      {
+        "user": "0xA79B8eeeea93a8332d4D315a580E846C0b1936d3",
+        "wstETH_variable_debt_raw": "110553647806187356235",
+        "wstETH_variable_debt": 110.55364780618736,
+        "account_debt_base_raw": "21395153310947",
+        "weighted_liquidation_threshold_bps": 9500,
+        "health_factor": 1.1314971979507666
+      },
+      {
+        "user": "0xBE191B7085955e0Aa1b084D5aE6D92C9A4553741",
+        "wstETH_variable_debt_raw": "1409573706115405679",
+        "wstETH_variable_debt": 1.4095737061154057,
+        "account_debt_base_raw": "272791048906",
+        "weighted_liquidation_threshold_bps": 8425,
+        "health_factor": 4.043961065982346
+      },
+      {
+        "user": "0xC94c979e648dfcb97Bc47aFcA8c38104b80e42B6",
+        "wstETH_variable_debt_raw": "610384183782910738397",
+        "wstETH_variable_debt": 610.3841837829107,
+        "account_debt_base_raw": "118126027044413",
+        "weighted_liquidation_threshold_bps": 8400,
+        "health_factor": 1.1133196927654927
+      },
+      {
+        "user": "0xD494Ec96F31d05CC664A9e775d6D8d3262BA4825",
+        "wstETH_variable_debt_raw": "2501165694344850412",
+        "wstETH_variable_debt": 2.5011656943448504,
+        "account_debt_base_raw": "1424799305842",
+        "weighted_liquidation_threshold_bps": 8400,
+        "health_factor": 1.0567447896128648
+      },
+      {
+        "user": "0xE36657d50394814e9a4fdfAf079A6DD458eaB45d",
+        "wstETH_variable_debt_raw": "4498130279342197079",
+        "wstETH_variable_debt": 4.498130279342197,
+        "account_debt_base_raw": "931388166241",
+        "weighted_liquidation_threshold_bps": 8400,
+        "health_factor": 2.1371123221763115
+      },
+      {
+        "user": "0xFd15cb084cdB5f8Cf51933eA93D0e1F6b21E5cE0",
+        "wstETH_variable_debt_raw": "22094539973135820574",
+        "wstETH_variable_debt": 22.09453997313582,
+        "account_debt_base_raw": "4275897534280",
+        "weighted_liquidation_threshold_bps": 9500,
+        "health_factor": 1.0117728806639485
+      },
+      {
+        "user": "0xa4C0603B520450Dd6FF9ca74cC59e0aD26F65753",
+        "wstETH_variable_debt_raw": "6501272452391708335",
+        "wstETH_variable_debt": 6.501272452391708,
+        "account_debt_base_raw": "1258173959841",
+        "weighted_liquidation_threshold_bps": 8467,
+        "health_factor": 1.3887253610932364
+      }
+    ],
+    "limitations": "This refresh is limited to the 23 previously identified material-debt users; it does not refresh all 421 WETH-collateral accounts or the 14 dust-sized accounts below HF 1 from the prior snapshot. WETH collateral balances and eMode were not re-read for all 23; account-wide current health and wstETH debt were read directly. It does not validate current liquidation bonus, close-factor branch, flash liquidity, or swap execution."
+  }
 }

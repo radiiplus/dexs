@@ -1,0 +1,479 @@
+{
+  "candidate_id": "MORPHO-MSETH-YNETHX-01",
+  "snapshot": {
+    "chain": "Ethereum",
+    "block": 26558596,
+    "block_hash": "0xa8935a7fb00a1081d7a6dc43606fb05d61c48b52a3130f5e0a2f86f464f41608",
+    "timestamp_utc": "2026-12-04T18:30:47+00:00",
+    "rpc": "https://ethereum-rpc.publicnode.com",
+    "read_only": true
+  },
+  "source_discovery": "Morpho market/borrower health listing; DeFiLlama YNETHX token market listed a Curve ynETHx/WETH pool. All valuation conclusions below use pinned contract state and exact-input eth_call quotes, not third-party liquidity labels.",
+  "market": {
+    "market_id": "0xd2630c0ebf33ba83c82e8cd400a8e6345370238ca695ce58773b2d3e43de1b0a",
+    "morpho_blue": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+    "loan_token": "0x64351fC9810aDAd17A690E4e1717Df5e7e085160",
+    "loan_symbol": "msETH",
+    "collateral_token": "0x657d9ABA1DBb59e53f9F3eCAA878447dCfC96dCb",
+    "collateral_symbol": "ynETHx",
+    "oracle": "0xc28F86C86F79282E2d2A1f45442339C55f7eB22D",
+    "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+    "lltv": 0.915,
+    "oracle_price_msETH_per_ynETHx": 1.1016197158185437,
+    "liquidation_incentive_factor": 1.026167265264238,
+    "market_state_raw": [
+      "1081201402449657151531",
+      "970164197734769376585109024",
+      "928820924690120110654",
+      "823286030916582423627747104",
+      "1796355443",
+      "0"
+    ],
+    "market_last_update_timestamp": 1796355443,
+    "accrual_elapsed_seconds": 53604,
+    "borrow_rate_wad_per_second": "10452241771",
+    "morpho_taylor_accrued_interest_raw": "520547428552952402",
+    "total_borrow_assets_after_accrual_raw": "929341472118673063056",
+    "accounting_liquidity_msETH": 152.38047775953706,
+    "morpho_core_msETH_balance_raw": "5108636548595206743407",
+    "morpho_core_msETH_balance": 5108.6365485952065,
+    "flashloan_fee_in_Morpho_source": 0
+  },
+  "borrower_scope": {
+    "unhealthy_borrowers_from_API_snapshot": 21,
+    "directly_rechecked_at_pinned_block": 21,
+    "directly_liquidatable_in_that_set": 21,
+    "limitations": "This list is the API-discovered unhealthy borrower set, not a complete inventory of healthy borrowers in the market."
+  },
+  "largest_borrower": {
+    "user": "0x14bCD9da052Cdc6fE0b9446d5a616D5b7B4d4550",
+    "borrow_shares_raw": "420404564551231894470437382",
+    "borrow_assets_accrued_rounded_up_raw": "474560945083056182085",
+    "borrow_assets_accrued_msETH": 474.5609450830562,
+    "collateral_raw": "449781265117885064322",
+    "collateral_ynETHx": 449.781265117885,
+    "api_hf_at_approx_2026_12_04_16_20": 0.9553770579454601,
+    "current_hf_after_Morpho_accrual": 0.9553492377596517,
+    "liquidatable_at_snapshot": true
+  },
+  "borrowers": [
+    {
+      "user": "0x14bCD9da052Cdc6fE0b9446d5a616D5b7B4d4550",
+      "borrow_shares_raw": "420404564551231894470437382",
+      "borrow_assets_accrued_rounded_up_raw": "474560945083056182085",
+      "borrow_assets_accrued_msETH": 474.5609450830562,
+      "collateral_raw": "449781265117885064322",
+      "collateral_ynETHx": 449.781265117885,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9553770579454601,
+      "current_hf_after_Morpho_accrual": 0.9553492377596517,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x69785a9dE7857517A8A3609715C990Dd0b522e05",
+      "borrow_shares_raw": "2088427510679772155011537",
+      "borrow_assets_accrued_rounded_up_raw": "2357458069618247542",
+      "borrow_assets_accrued_msETH": 2.357458069618248,
+      "collateral_raw": "2307327016057850441",
+      "collateral_ynETHx": 2.3073270160578505,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9865761555594896,
+      "current_hf_after_Morpho_accrual": 0.9865474268688292,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0xB6ccAd1aC7Cbd0BA3f29F86ba50242eBD5267DB8",
+      "borrow_shares_raw": "1920752719799552883322736",
+      "borrow_assets_accrued_rounded_up_raw": "2168183466209359552",
+      "borrow_assets_accrued_msETH": 2.1681834662093595,
+      "collateral_raw": "2108277273016173276",
+      "collateral_ynETHx": 2.1082772730161734,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9801603709312695,
+      "current_hf_after_Morpho_accrual": 0.9801318290656108,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0xFA653acCA123c3d4aF1f5f24daf8Cf57DE963beB",
+      "borrow_shares_raw": "1781709917725825190481092",
+      "borrow_assets_accrued_rounded_up_raw": "2011229215178473149",
+      "borrow_assets_accrued_msETH": 2.0112292151784734,
+      "collateral_raw": "1984577119491924125",
+      "collateral_ynETHx": 1.9845771194919242,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9946535836590701,
+      "current_hf_after_Morpho_accrual": 0.9946246197570355,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0xf93Dba9c4fd11Ea508288aC681Acd25292f791E5",
+      "borrow_shares_raw": "1329425360933329820814295",
+      "borrow_assets_accrued_rounded_up_raw": "1500681507526832098",
+      "borrow_assets_accrued_msETH": 1.500681507526832,
+      "collateral_raw": "1469974973134851288",
+      "collateral_ynETHx": 1.4699749731348513,
+      "api_hf_at_approx_2026_12_04_16_20": 0.98738573954051,
+      "current_hf_after_Morpho_accrual": 0.9873569872750981,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x7E773Eec29c45992F820597f55313ACc212457A7",
+      "borrow_shares_raw": "845241558178408595189693",
+      "borrow_assets_accrued_rounded_up_raw": "954125303327288093",
+      "borrow_assets_accrued_msETH": 0.9541253033272881,
+      "collateral_raw": "942265286618432813",
+      "collateral_ynETHx": 0.9422652866184328,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9954815585396364,
+      "current_hf_after_Morpho_accrual": 0.9954525705273151,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x5875eEcd445a53a14eDD73Cc961ef2b69c634185",
+      "borrow_shares_raw": "492497853459801913732214",
+      "borrow_assets_accrued_rounded_up_raw": "555941268237058313",
+      "borrow_assets_accrued_msETH": 0.5559412682370583,
+      "collateral_raw": "548251262797400732",
+      "collateral_ynETHx": 0.5482512627974007,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9940681698205388,
+      "current_hf_after_Morpho_accrual": 0.9940392229655138,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x7fC774AA282f781Cc2036f2d21A90dde0FE3C895",
+      "borrow_shares_raw": "478296759043743812511310",
+      "borrow_assets_accrued_rounded_up_raw": "539910793414568671",
+      "borrow_assets_accrued_msETH": 0.5399107934145686,
+      "collateral_raw": "522881566242289681",
+      "collateral_ynETHx": 0.5228815662422897,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9762178906446046,
+      "current_hf_after_Morpho_accrual": 0.9761894635823456,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x9b1303EBf09BC51b7fac376c9E421E8daAe63B82",
+      "borrow_shares_raw": "274005930513471411706882",
+      "borrow_assets_accrued_rounded_up_raw": "309303286184917295",
+      "borrow_assets_accrued_msETH": 0.3093032861849173,
+      "collateral_raw": "300943750367317990",
+      "collateral_ynETHx": 0.300943750367318,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9807678822910094,
+      "current_hf_after_Morpho_accrual": 0.9807393227348705,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x7636e0662DB45572Dc9Fbb03CBc0596987EB8f9b",
+      "borrow_shares_raw": "181472700926110449970148",
+      "borrow_assets_accrued_rounded_up_raw": "204849955780570334",
+      "borrow_assets_accrued_msETH": 0.20484995578057033,
+      "collateral_raw": "199567691062658509",
+      "collateral_ynETHx": 0.1995676910626585,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9820187925810051,
+      "current_hf_after_Morpho_accrual": 0.9819901965988747,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x13c398D4A067A9Ed23584EDea4C46602d155F8a9",
+      "borrow_shares_raw": "163839355716142625606411",
+      "borrow_assets_accrued_rounded_up_raw": "184945088722928413",
+      "borrow_assets_accrued_msETH": 0.18494508872292842,
+      "collateral_raw": "179192477675260716",
+      "collateral_ynETHx": 0.1791924776752607,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9766577758670165,
+      "current_hf_after_Morpho_accrual": 0.9766293359954812,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x76264a8527d5100d8b62b85c25A13a4A9Cb99ebf",
+      "borrow_shares_raw": "149232674549398819053296",
+      "borrow_assets_accrued_rounded_up_raw": "168456779595228418",
+      "borrow_assets_accrued_msETH": 0.16845677959522842,
+      "collateral_raw": "163217933777926372",
+      "collateral_ynETHx": 0.16321793377792637,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9766631961081947,
+      "current_hf_after_Morpho_accrual": 0.9766347560788242,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0xF55e2e8bc218d7010DDa949c09f20C96335504af",
+      "borrow_shares_raw": "106137425493983910060458",
+      "borrow_assets_accrued_rounded_up_raw": "119810014443764137",
+      "borrow_assets_accrued_msETH": 0.11981001444376414,
+      "collateral_raw": "116607941312653894",
+      "collateral_ynETHx": 0.11660794131265388,
+      "api_hf_at_approx_2026_12_04_16_20": 0.981071022198219,
+      "current_hf_after_Morpho_accrual": 0.9810424538147713,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x950fD558f47E234A2fDe23B7d61f7Ccdbcb4A86F",
+      "borrow_shares_raw": "105268418579245225133547",
+      "borrow_assets_accrued_rounded_up_raw": "118829062338302767",
+      "borrow_assets_accrued_msETH": 0.11882906233830277,
+      "collateral_raw": "115144558006668179",
+      "collateral_ynETHx": 0.11514455800666817,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9767562245416681,
+      "current_hf_after_Morpho_accrual": 0.976727781803348,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0xada26D5c115CC7712820a16CDD8C1c280D728415",
+      "borrow_shares_raw": "71400134946927083868152",
+      "borrow_assets_accrued_rounded_up_raw": "80597877322386405",
+      "borrow_assets_accrued_msETH": 0.0805978773223864,
+      "collateral_raw": "78177510000000000",
+      "collateral_ynETHx": 0.07817751,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9777406473054658,
+      "current_hf_after_Morpho_accrual": 0.9777121759011609,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x39163B23d4c6F6f0EcA6BCD427B5E04bE0Bd2879",
+      "borrow_shares_raw": "63345303843707215840686",
+      "borrow_assets_accrued_rounded_up_raw": "71505425472086399",
+      "borrow_assets_accrued_msETH": 0.0715054254720864,
+      "collateral_raw": "69423685719872851",
+      "collateral_ynETHx": 0.06942368571987285,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9786651247405063,
+      "current_hf_after_Morpho_accrual": 0.9786366264157998,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0xf1E8FD8Fef16256e68f7C9EA1706233183D051d0",
+      "borrow_shares_raw": "53416911848000757407704",
+      "borrow_assets_accrued_rounded_up_raw": "60298061218877077",
+      "borrow_assets_accrued_msETH": 0.06029806121887708,
+      "collateral_raw": "58428384927182906",
+      "collateral_ynETHx": 0.05842838492718291,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9767557444115826,
+      "current_hf_after_Morpho_accrual": 0.9767273016872436,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x4501553A538d40B37a9eC108d9F1ac89fE47Af03",
+      "borrow_shares_raw": "38005189881255215207671",
+      "borrow_assets_accrued_rounded_up_raw": "42901006194740255",
+      "borrow_assets_accrued_msETH": 0.04290100619474026,
+      "collateral_raw": "42324945947602436",
+      "collateral_ynETHx": 0.04232494594760243,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9944761557170645,
+      "current_hf_after_Morpho_accrual": 0.9944471969816585,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0xcaa2778A3fe53FF7105fbF1D66FE3484313Ad266",
+      "borrow_shares_raw": "939511900163814175856",
+      "borrow_assets_accrued_rounded_up_raw": "1060539520389019",
+      "borrow_assets_accrued_msETH": 0.001060539520389019,
+      "collateral_raw": "993580843154380",
+      "collateral_ynETHx": 0.00099358084315438,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9443691539657505,
+      "current_hf_after_Morpho_accrual": 0.9443416543255636,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x9f2B20A772246960810045905B7daccf960eE288",
+      "borrow_shares_raw": "79853111637357364371",
+      "borrow_assets_accrued_rounded_up_raw": "90139763746141",
+      "borrow_assets_accrued_msETH": 9.0139763746141e-05,
+      "collateral_raw": "87270849681220",
+      "collateral_ynETHx": 8.727084968122e-05,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9759290138601887,
+      "current_hf_after_Morpho_accrual": 0.9759005952098804,
+      "liquidatable_at_snapshot": true
+    },
+    {
+      "user": "0x7cdc2d70D6F84Ab5FCe5A29c7d475c51dCED7278",
+      "borrow_shares_raw": "4517710683941883",
+      "borrow_assets_accrued_rounded_up_raw": "5099680719",
+      "borrow_assets_accrued_msETH": 5.099680719e-09,
+      "collateral_raw": "4903988385",
+      "collateral_ynETHx": 4.903988385e-09,
+      "api_hf_at_approx_2026_12_04_16_20": 0.9693305199846315,
+      "current_hf_after_Morpho_accrual": 0.9693022932951971,
+      "liquidatable_at_snapshot": true
+    }
+  ],
+  "curve_pools": {
+    "ynETHx_WETH": {
+      "address": "0xd65ed4bce447195187f37ce7d82f56adf1826f8f",
+      "coins": [
+        "0x657d9aba1dbb59e53f9f3ecaa878447dcfc96dcb",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "balances_raw": [
+        "290099692086110531407",
+        "12058841189114137549"
+      ]
+    },
+    "msETH_WETH": {
+      "address": "0xa4c567c662349bec3d0fb94c4e7f85ba95e208e4",
+      "coins": [
+        "0x64351fc9810adad17a690e4e1717df5e7e085160",
+        "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+      ],
+      "balances_raw": [
+        "5276433429770189134048",
+        "327406500729776249968"
+      ]
+    }
+  },
+  "exact_input_quotes": [
+    {
+      "repay_msETH": 0.1,
+      "seized_ynETHx": 0.09315077158924649,
+      "Curve_ynETHx_to_WETH": 0.08128841690577582,
+      "Curve_WETH_to_msETH": 0.09552608300468192,
+      "gross_delta_msETH": -0.004473916995318086
+    },
+    {
+      "repay_msETH": 0.5,
+      "seized_ynETHx": 0.4657538579462325,
+      "Curve_ynETHx_to_WETH": 0.40413575656028083,
+      "Curve_WETH_to_msETH": 0.4748506764441393,
+      "gross_delta_msETH": -0.025149323555860692
+    },
+    {
+      "repay_msETH": 1,
+      "seized_ynETHx": 0.931507715892465,
+      "Curve_ynETHx_to_WETH": 0.802300697030333,
+      "Curve_WETH_to_msETH": 0.9425160877096861,
+      "gross_delta_msETH": -0.05748391229031391
+    },
+    {
+      "repay_msETH": 2,
+      "seized_ynETHx": 1.86301543178493,
+      "Curve_ynETHx_to_WETH": 1.5793079391610987,
+      "Curve_WETH_to_msETH": 1.8546687347748767,
+      "gross_delta_msETH": -0.1453312652251233
+    },
+    {
+      "repay_msETH": 5,
+      "seized_ynETHx": 4.657538579462325,
+      "Curve_ynETHx_to_WETH": 3.7292088733250326,
+      "Curve_WETH_to_msETH": 4.375209831117765,
+      "gross_delta_msETH": -0.6247901688822353
+    },
+    {
+      "repay_msETH": 10,
+      "seized_ynETHx": 9.31507715892465,
+      "Curve_ynETHx_to_WETH": 6.555928066029885,
+      "Curve_WETH_to_msETH": 7.682014280387683,
+      "gross_delta_msETH": -2.3179857196123166
+    },
+    {
+      "repay_msETH": 20,
+      "seized_ynETHx": 18.6301543178493,
+      "Curve_ynETHx_to_WETH": 9.455418801317705,
+      "Curve_WETH_to_msETH": 11.065605353506106,
+      "gross_delta_msETH": -8.934394646493894
+    },
+    {
+      "repay_msETH": 50,
+      "seized_ynETHx": 46.575385794623244,
+      "Curve_ynETHx_to_WETH": 11.264479536861646,
+      "Curve_WETH_to_msETH": 13.172521044216259,
+      "gross_delta_msETH": -36.82747895578374
+    },
+    {
+      "repay_msETH": 100,
+      "seized_ynETHx": 93.15077158924649,
+      "Curve_ynETHx_to_WETH": 11.73483489850921,
+      "Curve_WETH_to_msETH": 13.719799628547314,
+      "gross_delta_msETH": -86.28020037145268
+    },
+    {
+      "repay_msETH": 200,
+      "seized_ynETHx": 186.30154317849298,
+      "Curve_ynETHx_to_WETH": 11.930905892115135,
+      "Curve_WETH_to_msETH": 13.947873821337176,
+      "gross_delta_msETH": -186.05212617866283
+    },
+    {
+      "repay_msETH": 474.5609450830562,
+      "seized_ynETHx": 442.0571820060872,
+      "Curve_ynETHx_to_WETH": 12.020778210379504,
+      "Curve_WETH_to_msETH": 14.052403001837853,
+      "gross_delta_msETH": -460.50854208121837
+    }
+  ],
+  "ynETHx_vault": {
+    "proxy": "0x657d9ABA1DBb59e53f9F3eCAA878447dCfC96dCb",
+    "implementation": "0x9c1713bc42dcf621038f4016664ffab096a05410",
+    "buffer_strategy": "0x9a8bc3b04b7f3d87cfc09ba407dced575f2d61d8",
+    "asset": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+    "total_supply_raw": "3822728333211091613009",
+    "preview_redeem_full_seizure_weth_raw": "485764495977149153983",
+    "preview_redeem_full_seizure_weth": 485.7644959771492,
+    "buffer_max_withdraw_weth_raw": "10782995",
+    "buffer_max_withdraw_weth": 1.0782995e-11,
+    "shares_redeemable_by_buffer_preview_estimate_raw": "9812781",
+    "shares_redeemable_by_buffer_preview_estimate": 9.812781e-12,
+    "current_usable_withdrawal_capacity_is_negligible": true
+  },
+  "metronome_msETH_collateral_route": {
+    "pool": "0x3364f53cB866762Aef66DeEF2a6b1a17C1F17f46",
+    "active_deposit_token_count": 12,
+    "active_underlying_collateral": [
+      {
+        "deposit_token": "0x1a9551de6d56f7768398a82aa2186624a43d89e3",
+        "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "collateral_factor": 0.85
+      },
+      {
+        "deposit_token": "0xa77b145c7fa5b412eb8ad41d587be892b9c1efc3",
+        "underlying": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "collateral_factor": 0.83
+      },
+      {
+        "deposit_token": "0x45ac59746ea5eb74cf782855eca460a8adc8925a",
+        "underlying": "0xd1c117319b3595fbc39b471ab1fd485629eb05f2",
+        "collateral_factor": 0.8
+      },
+      {
+        "deposit_token": "0x608249cc11728e3b978f7b27f1ea13f607d484ef",
+        "underlying": "0x853d955acef822db058eb8505911ed77f175b99e",
+        "collateral_factor": 1e-18
+      },
+      {
+        "deposit_token": "0x1f9732b84e22e936cfc2ff6f2d4994097dccc93e",
+        "underlying": "0x6b175474e89094c44da98b954eedeac495271d0f",
+        "collateral_factor": 0.85
+      },
+      {
+        "deposit_token": "0x7f9e66640fec701d9f46ed5ed69f925ffdbb4683",
+        "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "collateral_factor": 0.8
+      },
+      {
+        "deposit_token": "0xdaec887e37e86ea9b78852eb7470d70bbf266258",
+        "underlying": "0xa8b607aa09b6a2e306f93e74c282fb13f6a80452",
+        "collateral_factor": 0.82
+      },
+      {
+        "deposit_token": "0x63ec45313149b1fa677b2b91cb93880232ef63ac",
+        "underlying": "0xc14900dfb1aa54e7674e1ecf9ce02b3b35157ba5",
+        "collateral_factor": 1e-18
+      },
+      {
+        "deposit_token": "0x24f2d1ac81ecfd8a808001a97349185ef1bcf4ad",
+        "underlying": "0xac3e018457b222d93114458476f3e3416abbe38f",
+        "collateral_factor": 0.8
+      },
+      {
+        "deposit_token": "0x691af94cc63b99bd36173ed6fb1ef5508b2774ec",
+        "underlying": "0x4dbe3f01abe271d3e65432c74851625a8c30aa7b",
+        "collateral_factor": 0.78
+      },
+      {
+        "deposit_token": "0x9e5bdf244a2fcc44f1bcbd3ae108be2a6de5e379",
+        "underlying": "0xdd9f61a85ffe73e41ef889817972f0b0aae6d6dd",
+        "collateral_factor": 0.75
+      },
+      {
+        "deposit_token": "0x1887e76914699b839b97a0b69ff6f8b865745321",
+        "underlying": "0x650cd45dedb19c33160acc522ad1a82d9701036a",
+        "collateral_factor": 0.75
+      }
+    ],
+    "ynETHx_has_active_deposit_wrapper": false,
+    "direct_ynETHx_is_registered_deposit_token": false,
+    "note": "Metronome requires a registered DepositToken collateral wrapper. Current pool inventory contains no wrapper whose underlying is ynETHx, so the synth mint route cannot use seized ynETHx."
+  },
+  "classification": "Rejected as a profitable liquidation. Borrower is currently eligible, but Curve exit gross output cannot repay the msETH flash principal and the YieldNest withdrawal buffer has effectively zero immediate capacity. Secondary Metronome mint route is unavailable because ynETHx is not an active collateral underlying. This indicates liquidator-negative/bad-debt exposure in the tested route, not extractable profit."
+}

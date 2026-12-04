@@ -43,9 +43,13 @@
       "market": "wstETH reserve vs WETH collateral",
       "borrowers_indexed": 27,
       "borrowers_onchain_checked_at_block": 26552560,
-      "result": "1 eligible among 20 borrowers with enabled, nonzero WETH collateral, but dust-sized debt and collateral; no viable loop leg",
+      "result": "1 eligible dust borrower and 7 healthy HF<1.05 borrowers among the 20 enabled nonzero WETH-collateral matches; 0 viable reverse loop legs. Added omitted 0x0c9f...981b account with wstETH and WETH debt; full eMode id not directly preserved.",
       "artifact": "sparklend_positions.json",
-      "matched_borrowers_checked": 20
+      "matched_borrowers_checked": 20,
+      "near_threshold_under_1_05": 8,
+      "healthy_near_threshold": 7,
+      "monitor_artifact": "spark_reverse_near_monitors.json",
+      "joint_reachability_artifact": "joint_reachability.json"
     },
     {
       "protocol": "Euler V2",
@@ -101,13 +105,17 @@
     "candidate_summary": "candidate_summary.json",
     "aave_screen": "aave_screen.json",
     "silo_screen": "silo_screen.json",
-    "report": "report.md"
+    "report": "../../borrower-liquidation-loop-screen.md",
+    "joint_reachability": "joint_reachability.json",
+    "spark_reverse_monitors": "spark_reverse_near_monitors.json"
   },
   "limitations": {
-    "aave": "Aave account-level borrower enumeration was not completed; reserve-level facts do not establish borrower eligibility.",
+    "aave": "Aave borrower inventory attempt against official Main and Lido subgraphs returned HTTP 403 without a Graph key; fixed-block archive RPC calls also failed. No candidate eligibility claim made.",
     "euler": "Data API candidate/account screens were not pinned to block 26552560; results are discovery evidence only.",
     "silo": "GraphQL market and borrower screen was not pinned to block 26552560.",
     "fluid": "No public global borrower inventory was obtained; resolver position reads require user addresses.",
-    "compound": "No complete borrower inventory was obtained; Compound III absorb transfers collateral to the protocol and does not directly return seized collateral to the liquidator in the same form as the compared lenders."
+    "compound": "No complete borrower inventory was obtained; Compound III absorb transfers collateral to the protocol and does not directly return seized collateral to the liquidator in the same form as the compared lenders.",
+    "spark_index_completeness": "Spark borrower index refreshed at 2026-12-03T21:50:42Z, 28m17s before pinned block timestamp; discovered positions were account-checked at the block, but index completeness at that block is unverified.",
+    "joint_reachability": "Relative-price reachability was tested for the closest Morpho monitor and the omitted Spark reverse-direction borrower; this does not cover all assets, protocols, oracle divergences, or independent borrower actions."
   }
 }

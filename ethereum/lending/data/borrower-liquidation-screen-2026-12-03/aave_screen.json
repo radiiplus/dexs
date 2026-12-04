@@ -49,5 +49,15 @@
     "https://aave.com/faq",
     "https://github.com/aave/protocol-subgraphs"
   ],
-  "borrower_inventory_limitation": "AaveKit v3 user position queries require a user address. Aave protocol subgraphs expose userReserve data but a complete, verified borrower pagination plus fixed-block account validation was not completed in this pass."
+  "borrower_inventory_limitation": "AaveKit v3 user position queries require a user address. Aave protocol subgraphs expose userReserve data but a complete, verified borrower pagination plus fixed-block account validation was not completed in this pass.",
+  "borrower_inventory_followup": {
+    "attempted": true,
+    "sources": [
+      "Aave Ethereum Main V3 subgraph id Cd2gEDVeqnjBn1hSeqFMitw8Q1iiyV9FYUZkLNRcL87g",
+      "Aave Ethereum Lido V3 subgraph id 5vxMbXRhG1oQr55MWC5j6qg78waWujx1wjeuEWDA6j3",
+      "Ethereum RPC eth_call at block 26552560"
+    ],
+    "result": "Not completed. Graph endpoints returned HTTP 403 without a Graph API key; public RPC rejected historical archive calls at the snapshot block. No partial/latest borrower result was substituted for fixed-block eligibility.",
+    "blocker": "Need an authorized Graph gateway key or archive RPC that serves block 26552560, then paginate borrower reserve records and verify every candidate against pool calls at that block."
+  }
 }

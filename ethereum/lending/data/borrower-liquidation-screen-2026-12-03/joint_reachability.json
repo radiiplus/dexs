@@ -1,0 +1,50 @@
+{
+  "snapshot_block": 26552560,
+  "snapshot_block_hash": "0x2715f8b26c844064ff950ae3b2675fab899c868bd820cff134dd31484ffbf49c",
+  "scope": "One fixed-block sensitivity comparison: Morpho 0x852F...273c8 (WETH debt/wstETH collateral) versus Spark 0x0c9f...981b (WST debt plus WETH debt, WETH collateral).",
+  "relative_price_definition": "q = USD price(wstETH) / USD price(WETH); both token amounts use 18 decimals.",
+  "inputs": {
+    "q_snapshot_from_morpho_oracle": "1.250827857586785465",
+    "morpho_health_factor_snapshot": "1.001235295862572",
+    "spark_health_factor_snapshot": "1.008867556175224",
+    "spark_effective_liquidation_threshold": 0.93,
+    "spark_wsteth_debt": "0.3508445753187679",
+    "spark_weth_debt": "0.14336745443997348",
+    "spark_weth_collateral": "0.6315875644458016"
+  },
+  "models": {
+    "morpho_hf": "HF_M(q) = q / q_M_threshold; this account has one collateral and one debt asset.",
+    "spark_hf": "HF_S(q) = LT * WETH_collateral / (WETH_debt + wstETH_debt * q); this account has the two recorded debts and WETH collateral."
+  },
+  "thresholds": {
+    "morpho_liquidation_max_q": "1.2492846214627176",
+    "morpho_relative_move_from_snapshot_pct": -0.12337717893853295,
+    "spark_liquidation_min_q": "1.2655432397414366",
+    "spark_relative_move_from_snapshot_pct": 1.1764514249819502,
+    "gap_q_spark_vs_morpho_threshold_pct": 1.3014342768169707
+  },
+  "cross_checks": {
+    "spark_hf_at_morpho_threshold": 1.0098066370606031,
+    "morpho_hf_at_spark_threshold": 1.0130143427681697,
+    "both_eligible_for_any_single_common_q": false
+  },
+  "interpretation": "For this borrower pair under one common wstETH/WETH oracle ratio with balances and liquidation threshold fixed, Morpho becomes eligible only as q falls to/below its threshold, while Spark becomes eligible only as q rises to/above its threshold. The threshold interval is disjoint. This rules out joint activation by a common relative-price move for this pair. It does not rule out independent debt accrual, borrower actions, different oracle moves, or other collateral/debt compositions.",
+  "limitations": [
+    "The saved Spark artifact does not preserve direct getUserEMode(user) output; ETH eMode id 1 is inferred from its 93% account liquidation threshold and sole WETH collateral, and should be directly re-read from the Pool at the snapshot block when an archive RPC is available.",
+    "Threshold math holds token balances, debt, LT, and oracle mapping fixed except for q. It is a reachability sensitivity, not a price forecast, execution simulation, or net-profit estimate."
+  ],
+  "full_account_cross_check": {
+    "spark_user_total_collateral_base_usd": 1035.53410727,
+    "spark_user_total_debt_base_usd": 954.58191104,
+    "spark_only_enabled_collateral": "WETH, as recorded by the account collateral flag and nonzero aToken balance",
+    "spark_only_recorded_debts": [
+      "WETH",
+      "wstETH"
+    ],
+    "weth_usd_price_implied_by_collateral_base": 1639.573299988338,
+    "weth_usd_price_implied_by_total_debt_and_relative_ratio": 1639.573299973549,
+    "relative_price_implied_by_account_hf": "1.250827857573712",
+    "relative_price_from_morpho_oracle": "1.250827857586785465",
+    "note": "The implied WETH prices and relative ratios reconcile to the saved on-chain account totals within rounding, supporting that the two recorded debts and WETH collateral cover this account state."
+  }
+}

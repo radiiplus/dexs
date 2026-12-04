@@ -62,7 +62,12 @@
     "aave_v3_lists_usr": false,
     "sparklend_reserve_count_at_block_26558699": 20,
     "sparklend_lists_usr": false,
-    "limitations": "Euler collateral configuration is from its indexed API snapshot; direct cash is an RPC read. Aave and Spark reserve lists establish only that USR itself was not a listed reserve, not a survey of every possible wrapped-asset route."
+    "limitations": "Euler collateral configuration is from its indexed API snapshot; direct Euler cash is an RPC read. Aave, Spark, and Compound checks cover only their listed Ethereum reserve/Comet sets and establish that USR itself was not listed, not that every wrapped-asset route is absent.",
+    "compound_v3_usdc_comet": "0xc3d688b66703497daa19211eedff47f25384cdc3",
+    "compound_v3_asset_count_at_block_26558720": 13,
+    "compound_v3_lists_usr": false,
+    "compound_v3_snapshot_block": 26558720,
+    "compound_v3_snapshot_hash": "0x35457ad3acc3ff151e7f237cca020a731e7acfb8d313939be4b2732a11e242a4"
   },
   "classification": "Currently liquidatable position; rejected as profitable liquidation and new-borrow loop because seized collateral exit is far below repayment and checked markets have negligible available USDC.",
   "transactions_sent": false

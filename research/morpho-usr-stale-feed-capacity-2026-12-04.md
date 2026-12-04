@@ -61,6 +61,7 @@ Additional read-only deployment checks:
 - Euler API pagination covered all 292 Ethereum EVK vaults. The current collateral sets showed `eUSDC-19` as the only USDC-liability vault accepting eUSR-1 collateral. A direct underlying USDC `balanceOf(eUSDC-19)` at block `26,558,659` was `2,899` raw units, or `$0.002899`. Its collateral config and cash are retained in [the Euler RLP refresh](data/euler_resolv_rlp_refresh_2026-12-04.json); Euler API collateral metadata was not pinned to the same chain block.
 - Aave V3 Pool `0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2` returned 68 reserve assets at block `26,558,698`; USR was absent.
 - SparkLend Pool `0xC13e21B648A5Ee794902342038FF3aDAB66BE987` returned 20 reserve assets at block `26,558,699`; USR was absent.
+- Compound V3 Ethereum USDC Comet `0xc3d688B66703497DAA19211EEdff47f25384cdc3` returned 13 collateral assets at block `26,558,720`; USR was absent.
 
 These checks make the stale-USR-as-collateral path unpromising in the inspected major lenders. They do not cover every lending deployment, every Morpho market configuration, or every private source of liquidity.
 

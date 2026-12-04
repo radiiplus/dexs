@@ -76,6 +76,10 @@ The live Ethereum Pool `0x3364f53cB866762Aef66DeEF2a6b1a17C1F17f46` returned 12 
 
 ## Candidate register and next checks
 
+### Additional exit venue check
+
+At a separate latest-state read, Ethereum block `26,558,636` (hash `0xfd789248e37fcf1aeecca3629b877f341e09a3743c8faadf31f5b9b65452cc61`), I checked the Uniswap V3 factory for the direct ynETHx/WETH pair at all standard fee tiers (100, 500, 3,000, and 10,000 ppm). Each `getPool` call returned the zero address, so there is no deployed Uniswap V3 pool to quote as a second direct exit at that snapshot. This is a venue existence check, not a complete scan of routers, private RFQ liquidity, or every Ethereum AMM. The RPC did not provide archive calls at the original block without a provider token, so these factory reads are recorded at the later fixed block rather than mixed into the original quote table.
+
 | Field | Result |
 |---|---|
 | Hypothesis | Morpho liquidation bonus plus Curve exit or YieldNest redemption yields enough msETH to repay a flash loan; Metronome synth mint could provide an alternate route |

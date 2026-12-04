@@ -1,0 +1,26 @@
+{
+  "candidate": "MORPHO-MSETH-YNETHX-01",
+  "chain_id": 1,
+  "snapshot_block": 26558636,
+  "block_hash": "0xfd789248e37fcf1aeecca3629b877f341e09a3743c8faadf31f5b9b65452cc61",
+  "timestamp_utc": "2026-12-04T18:38:47Z",
+  "rpc": "https://ethereum-rpc.publicnode.com",
+  "method": "Read-only eth_call to Uniswap V3 Factory getPool(address,address,uint24), pinned to the snapshot block.",
+  "uniswap_v3_factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+  "token_a": "ynETHx 0x657d9ABA1DBb59e53f9F3eCAA878447dCfC96dCb",
+  "token_b": "WETH 0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+  "fee_tiers_ppm": [
+    100,
+    500,
+    3000,
+    10000
+  ],
+  "pools": {
+    "100": "0x0000000000000000000000000000000000000000",
+    "500": "0x0000000000000000000000000000000000000000",
+    "3000": "0x0000000000000000000000000000000000000000",
+    "10000": "0x0000000000000000000000000000000000000000"
+  },
+  "conclusion": "No direct Uniswap V3 ynETHx/WETH pool existed at the checked block, so no direct QuoterV2 exit was available at these fee tiers.",
+  "limitations": "This is not a scan of every Ethereum DEX, aggregator, private RFQ, or indirect route. The provider did not permit archive calls for the original Morpho snapshot without an access token; this lookup is pinned to a later latest-state block."
+}

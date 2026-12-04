@@ -73,6 +73,10 @@ All values below use the same pinned block and are conditional on the borrower f
 
 No currently liquidatable account was found, so the model is not currently executable despite its positive conditional economics. The loan must cross HF 1 first.
 
+### Latest direct position recheck
+
+At block `26,559,197` (hash `0x512afa9f2557d5b53fbef0761def621e81d0f458c4e0fdefaa57dcc528061c3b`, 2026-12-04 20:31:11 UTC), a read-only call to Aave Pool `getUserAccountData` for the nearest borrower returned health factor `1.000662873053496949`, liquidation threshold `9,500` bps, and no available borrowing capacity. It remains above the liquidation boundary. This is a direct current check of the lead position only; the full 404-account inventory was not repeated at this later block. The raw result is recorded under `latestDirectRecheck` in [the borrower data](data/aave_v3_weth_debt_wsteth_collateral_2026-12-04.json).
+
 ## Classification and follow-up
 
 - **Currently executable:** none.

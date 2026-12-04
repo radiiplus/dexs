@@ -1,0 +1,110 @@
+{
+  "chain": "Ethereum",
+  "block": 26558264,
+  "block_hex": "0x1953f38",
+  "markets": {
+    "Curve_StableSwapNG_WETH_rETH": "0x9EfE1A1Cbd6Ca51Ee8319AFc4573d253C3B732af",
+    "UniswapV3_rETH_WETH": "0x553e9c493678d8606d6a5ba284643db2110df823"
+  },
+  "token_order": {
+    "Curve": [
+      "WETH",
+      "rETH"
+    ],
+    "UniswapV3": [
+      "rETH",
+      "WETH"
+    ]
+  },
+  "pool_state": {
+    "UniswapV3_fee": 100,
+    "UniswapV3_liquidity_raw": "18596912656762632133",
+    "UniswapV3_factory": "0x1f98431c8ad98523631ae4a59f267346ea31f984"
+  },
+  "quote_method": "Curve get_dy and Uniswap QuoterV2 exact-input pinned to one block. Read-only calls only; no transaction simulation or transaction.",
+  "quotes": [
+    {
+      "input_WETH": 0.01,
+      "curve_rETH_out": 0.008655648670525349,
+      "curve_then_uni_WETH_out": 0.009891036137210957,
+      "curve_then_uni_delta": -0.00010896386278904345,
+      "uni_rETH_out": 0.008572886231464086,
+      "uni_then_curve_WETH_out": 0.009900846500011124,
+      "uni_then_curve_delta": -9.915349998887608e-05
+    },
+    {
+      "input_WETH": 0.1,
+      "curve_rETH_out": 0.08653473022094123,
+      "curve_then_uni_WETH_out": 0.0984449299355191,
+      "curve_then_uni_delta": -0.0015550700644809123,
+      "uni_rETH_out": 0.08559667748806024,
+      "uni_then_curve_WETH_out": 0.09883036934941825,
+      "uni_then_curve_delta": -0.00116963065058176
+    },
+    {
+      "input_WETH": 0.25,
+      "curve_rETH_out": 0.21624917591359014,
+      "curve_then_uni_WETH_out": 0.24439752651699137,
+      "curve_then_uni_delta": -0.00560247348300863,
+      "uni_rETH_out": 0.21396878392456337,
+      "uni_then_curve_WETH_out": 0.24693993980591905,
+      "uni_then_curve_delta": -0.003060060194080949
+    },
+    {
+      "input_WETH": 0.5,
+      "curve_rETH_out": 0.43222176022296294,
+      "curve_then_uni_WETH_out": 0.3778968024975666,
+      "curve_then_uni_delta": -0.12210319750243342,
+      "uni_rETH_out": 0.42791985304409835,
+      "uni_then_curve_WETH_out": 0.49347314936162967,
+      "uni_then_curve_delta": -0.0065268506383703295
+    },
+    {
+      "input_WETH": 1,
+      "curve_rETH_out": 0.8634406272628206,
+      "curve_then_uni_WETH_out": 0.37789726606273555,
+      "curve_then_uni_delta": -0.6221027339372645,
+      "uni_rETH_out": 0.8558128354883734,
+      "uni_then_curve_WETH_out": 0.9851891414875702,
+      "uni_then_curve_delta": -0.014810858512429803
+    },
+    {
+      "input_WETH": 2,
+      "curve_rETH_out": 1.7235342656577104,
+      "curve_then_uni_WETH_out": 0.37789733041192397,
+      "curve_then_uni_delta": -1.622102669588076,
+      "uni_rETH_out": 1.7115621790261466,
+      "uni_then_curve_WETH_out": 1.9614939406506093,
+      "uni_then_curve_delta": -0.038506059349390664
+    },
+    {
+      "input_WETH": 5,
+      "curve_rETH_out": 4.291974329570487,
+      "curve_then_uni_WETH_out": 0.3778973560479945,
+      "curve_then_uni_delta": -4.622102643952005,
+      "uni_rETH_out": 4.278517276441027,
+      "uni_then_curve_WETH_out": 4.739557199343496,
+      "uni_then_curve_delta": -0.26044280065650405
+    },
+    {
+      "input_WETH": 10,
+      "curve_rETH_out": 8.553061382147233,
+      "curve_then_uni_WETH_out": 0.37789736323132883,
+      "curve_then_uni_delta": -9.622102636768672,
+      "uni_rETH_out": 8.555799815431527,
+      "uni_then_curve_WETH_out": 6.645761845429111,
+      "uni_then_curve_delta": -3.354238154570889
+    },
+    {
+      "input_WETH": 20,
+      "curve_rETH_out": 17.036400354611843,
+      "curve_then_uni_WETH_out": 0.37789736661922546,
+      "curve_then_uni_delta": -19.622102633380774,
+      "uni_rETH_out": 17.08742219863821,
+      "uni_then_curve_WETH_out": 6.836743503924797,
+      "uni_then_curve_delta": -13.163256496075203
+    }
+  ],
+  "discovery_context": "Curve API lists the Curve WETH/rETH pool at about $60k; GeckoTerminal listed Uniswap V3 rETH/WETH at about $492k. API TVL is discovery only.",
+  "caveat": "At input sizes >=0.5 WETH in Curve->Uniswap direction, QuoterV2 output plateaus near 0.377897 WETH while Curve rETH input keeps increasing. This indicates the concentrated pool price limit/available tick range does not consume the whole rETH amount; these outputs are not repayable closed-loop quotes and are used only as rejection evidence. At 0.1 WETH, both directions already lose before gas or flash fees."
+}

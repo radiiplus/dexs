@@ -1,0 +1,58 @@
+{
+  "scope": "Defensive oracle-resilience screen for the previously identified WETH/wstETH borrower candidates. This review does not model or describe a flash-loan attack.",
+  "snapshot_block": 26552560,
+  "result": "No flash-loan-driven oracle manipulation pathway was verified. The data supports a low apparent risk of a transient DEX spot move directly changing SparkLend liquidation prices, but Morpho custom oracle internals and Aave borrower coverage remain unresolved.",
+  "protocols": [
+    {
+      "protocol": "SparkLend",
+      "candidate_addresses": [
+        "0x0c9f1e362b2b3c5cf1fcdb239c13ead7e803981b",
+        "0x2bc2ee8c4587bc706735078431fb27e3f6ce2f92"
+      ],
+      "observed_design": "Spark documentation describes AaveOracle as a per-asset routing layer to Chainlink-compatible aggregators; Spark aggregator sources combine Chainlink, Chronicle, and RedStone. The wstETH source is documented as ETH/USD multiplied by Lido\u2019s wstETH exchange rate. No DEX spot quote is identified in that documented path.",
+      "assessment": "A temporary DEX spot dislocation alone is not shown to alter the documented SparkLend liquidation valuation within one transaction. Flash-loan availability is not evidence that a borrower can be pushed below HF 1.",
+      "confidence": "Protocol documentation / architecture level; not a direct fixed-block read of each underlying aggregator and every feed setting.",
+      "sources": [
+        "https://docs.spark.finance/dev/sparklend/core-contracts/aaveoracle",
+        "https://github.com/sparkdotfi/sparklend-advanced",
+        "https://docs.spark.finance/products/sparklend"
+      ]
+    },
+    {
+      "protocol": "Morpho Blue",
+      "candidate_addresses": [
+        "0x852F79dAd4e6C44a89bE189Dc3ecf51b3C5273c8",
+        "0xb224f589297A5A207e6069De5DaFD4b120129817"
+      ],
+      "observed_oracle_addresses": [
+        "0xbD60A6770b27E084E8617335ddE769241B0e71D8",
+        "0x3A7bB36Ee3f3eE32A60e9f2b33c1e5f2E83ad766"
+      ],
+      "assessment": "Morpho Blue reads each market\u2019s configured oracle. The precise feed composition, update mechanism, and any AMM spot dependency for these market-specific contracts were not verified in this pass. No flash-loan manipulation claim can be made from token compatibility or flash liquidity.",
+      "confidence": "Oracle addresses are in the fixed-block market record; oracle internals unresolved.",
+      "sources": [
+        "https://docs.morpho.org/learn/concepts/blue/liquidation/",
+        "https://curator.morpho.org/oracles/decoder"
+      ]
+    },
+    {
+      "protocol": "Aave V3",
+      "assessment": "No reverse-direction borrower was enumerated or verified at the snapshot, so there is no target position on which to assess liquidation manipulation. Reserve-level oracle or liquidity information is insufficient.",
+      "confidence": "Unresolved; historical subgraph/RPC access was unavailable in the prior pass.",
+      "sources": [
+        "https://aave.com/docs/ecosystem/oracle",
+        "https://github.com/aave/protocol-subgraphs"
+      ]
+    },
+    {
+      "protocol": "Euler V2 and Silo V3",
+      "assessment": "Prior borrower discovery did not establish a fixed-block executable matched position. Oracle paths for every candidate were not pinned or reviewed for flash-loan-sensitive spot inputs.",
+      "confidence": "Unresolved candidate universe; API results were not fixed-block verified.",
+      "sources": [
+        "https://docs.euler.finance/learn/liquidations/",
+        "https://docs.silo.finance/docs/developers/apis/api-overview/"
+      ]
+    }
+  ],
+  "safe_conclusion": "For Spark, the documented pricing paths do not indicate a transient DEX-spot manipulation vector. For Morpho and Aave, the evidence is incomplete. No borrowing amount, swap route, transaction sequence, or attack simulation was calculated."
+}

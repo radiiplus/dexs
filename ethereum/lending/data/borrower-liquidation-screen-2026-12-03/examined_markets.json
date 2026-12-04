@@ -107,7 +107,8 @@
     "silo_screen": "silo_screen.json",
     "report": "../../borrower-liquidation-loop-screen.md",
     "joint_reachability": "joint_reachability.json",
-    "spark_reverse_monitors": "spark_reverse_near_monitors.json"
+    "spark_reverse_monitors": "spark_reverse_near_monitors.json",
+    "flashloan_oracle_resilience": "flashloan_oracle_resilience.json"
   },
   "limitations": {
     "aave": "Aave borrower inventory attempt against official Main and Lido subgraphs returned HTTP 403 without a Graph key; fixed-block archive RPC calls also failed. No candidate eligibility claim made.",
@@ -116,6 +117,7 @@
     "fluid": "No public global borrower inventory was obtained; resolver position reads require user addresses.",
     "compound": "No complete borrower inventory was obtained; Compound III absorb transfers collateral to the protocol and does not directly return seized collateral to the liquidator in the same form as the compared lenders.",
     "spark_index_completeness": "Spark borrower index refreshed at 2026-12-03T21:50:42Z, 28m17s before pinned block timestamp; discovered positions were account-checked at the block, but index completeness at that block is unverified.",
-    "joint_reachability": "Relative-price reachability was tested for the closest Morpho monitor and the omitted Spark reverse-direction borrower; this does not cover all assets, protocols, oracle divergences, or independent borrower actions."
+    "joint_reachability": "Relative-price reachability was tested for the closest Morpho monitor and the omitted Spark reverse-direction borrower; this does not cover all assets, protocols, oracle divergences, or independent borrower actions.",
+    "flashloan_oracle_resilience": "Spark documented pricing is not DEX-spot based, but exact aggregator config was not read at the snapshot; Morpho oracle internals and Aave/Euler/Silo coverage remain unresolved."
   }
 }

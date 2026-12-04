@@ -77,6 +77,10 @@ No currently liquidatable account was found, so the model is not currently execu
 
 At block `26,559,197` (hash `0x512afa9f2557d5b53fbef0761def621e81d0f458c4e0fdefaa57dcc528061c3b`, 2026-12-04 20:31:11 UTC), a read-only call to Aave Pool `getUserAccountData` for the nearest borrower returned health factor `1.000662873053496949`, liquidation threshold `9,500` bps, and no available borrowing capacity. It remains above the liquidation boundary. This is a direct current check of the lead position only; the full 404-account inventory was not repeated at this later block. The raw result is recorded under `latestDirectRecheck` in [the borrower data](data/aave_v3_weth_debt_wsteth_collateral_2026-12-04.json).
 
+### Latest direct position recheck
+
+At Ethereum block `26,559,489` (hash `0x57647433c18c36ac921cc1fada1a66f226e50387303aaf26e2afea15f52df40b`, observed 2026-12-04 21:29:35 UTC), a read-only `Pool.getUserAccountData` call returned health factor `1.0006606624852543`, collateral base `87,584,190,779,366`, debt base `83,150,047,123,616`, and liquidation threshold `9,500` bps. The borrower remains healthy; the HF decreased by about `0.00000221` from the prior check at block `26,559,197`. The position is still a monitor and the conditional positive liquidation economics are not currently executable. Raw result is retained in the borrower JSON under `latestDirectRecheck`.
+
 ## Classification and follow-up
 
 - **Currently executable:** none.

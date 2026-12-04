@@ -2,25 +2,141 @@
   "observed_utc": "2026-12-04",
   "classification": "unresolved discovery shortlist; no borrower eligibility or profit verified",
   "vault_count": 89,
-  "vault_state_slots": [477538798, 477538811],
+  "vault_state_slots": [
+    477538798,
+    477538811
+  ],
   "api": "https://lite-api.jup.ag/lend/v1/borrow/vaults?market=main",
   "cross_check": "All 89 API topTick values matched VaultState.topmost_tick",
   "health_method": "Exploratory calculation using the published @jup-ag/lend-read 0.0.14 tick ratio and exchange-price relation; not a protocol-reported borrower health factor",
   "shortlist": [
-    {"vault_id": 70, "collateral": "jlJUPUSD", "debt": "USDG", "positions_indexed": 76, "exploratory_hf": 1.0110646211255172, "liquidation_penalty_raw": "100", "state_slot": 477538808},
-    {"vault_id": 99, "collateral": "reUSD", "debt": "JupUSD", "positions_indexed": 59, "exploratory_hf": 1.0126491921393916, "liquidation_penalty_raw": "200", "state_slot": 477538809},
-    {"vault_id": 61, "collateral": "PST", "debt": "JupUSD", "positions_indexed": 98, "exploratory_hf": 1.0133076307381341, "liquidation_penalty_raw": "200", "state_slot": 477538807},
-    {"vault_id": 31, "collateral": "syrupUSDC", "debt": "USDG", "positions_indexed": 775, "exploratory_hf": 1.0138008077907759, "liquidation_penalty_raw": "100", "state_slot": 477538802},
-    {"vault_id": 101, "collateral": "sUSDai", "debt": "USDC", "positions_indexed": 232, "exploratory_hf": 1.0155974676909643, "liquidation_penalty_raw": "200", "state_slot": 477538810},
-    {"vault_id": 102, "collateral": "sUSDai", "debt": "JupUSD", "positions_indexed": 15, "exploratory_hf": 1.017475414458868, "liquidation_penalty_raw": "200", "state_slot": 477538810}
+    {
+      "vault_id": 70,
+      "collateral": "jlJUPUSD",
+      "debt": "USDG",
+      "positions_indexed": 76,
+      "exploratory_hf": 1.0110646211255172,
+      "liquidation_penalty_raw": "100",
+      "state_slot": 477538808
+    },
+    {
+      "vault_id": 99,
+      "collateral": "reUSD",
+      "debt": "JupUSD",
+      "positions_indexed": 59,
+      "exploratory_hf": 1.0126491921393916,
+      "liquidation_penalty_raw": "200",
+      "state_slot": 477538809
+    },
+    {
+      "vault_id": 61,
+      "collateral": "PST",
+      "debt": "JupUSD",
+      "positions_indexed": 98,
+      "exploratory_hf": 1.0133076307381341,
+      "liquidation_penalty_raw": "200",
+      "state_slot": 477538807
+    },
+    {
+      "vault_id": 31,
+      "collateral": "syrupUSDC",
+      "debt": "USDG",
+      "positions_indexed": 775,
+      "exploratory_hf": 1.0138008077907759,
+      "liquidation_penalty_raw": "100",
+      "state_slot": 477538802
+    },
+    {
+      "vault_id": 101,
+      "collateral": "sUSDai",
+      "debt": "USDC",
+      "positions_indexed": 232,
+      "exploratory_hf": 1.0155974676909643,
+      "liquidation_penalty_raw": "200",
+      "state_slot": 477538810
+    },
+    {
+      "vault_id": 102,
+      "collateral": "sUSDai",
+      "debt": "JupUSD",
+      "positions_indexed": 15,
+      "exploratory_hf": 1.017475414458868,
+      "liquidation_penalty_raw": "200",
+      "state_slot": 477538810
+    }
   ],
   "rpc_failures": [
     "Official SDK all-position reads failed during oracle view simulation calls on available public RPCs.",
-    "Follow-up RPC requests returned HTTP 429; direct getProgramAccounts retries returned HTTP 429/403."
+    "Follow-up RPC requests returned HTTP 429; direct getProgramAccounts retries returned HTTP 429/403.",
+    "Direct getMultipleAccounts reads of derived Position PDAs succeeded for six shortlisted small vaults; later NFT owner lookups still hit provider rate limits."
   ],
   "limitations": [
     "API response has no slot; API and on-chain reads are not atomic.",
-    "No borrower identities, position NFTs, exact account debt, liquidation status, deployed liquidation simulation, exits, flashloan costs, or gas were verified.",
+    "No NFT owner, exact deployed liquidation simulation, exits, flashloan costs or gas were verified.",
     "Exploratory HF is a heuristic for prioritization only and cannot support an eligibility or profit claim."
-  ]
+  ],
+  "direct_position_followup": {
+    "source": "Derived Position PDAs using published SDK seeds and fetched with getMultipleAccounts in batches of ten",
+    "slots": [
+      477540236,
+      477540279
+    ],
+    "note": "Position account existence, mint, tick and supply were directly read. Exploratory HF uses direct tick and exchange-price state plus unpinned API oracle/threshold. NFT owner and deployed liquidation eligibility were not verified.",
+    "nearest_positions": [
+      {
+        "vault_id": 70,
+        "position_id": 14,
+        "position_nft_mint": "8zoWCbTmErFzSs4qfsqyejCvnqJUjXwzerZhAskCwaeG",
+        "tick": -143,
+        "supply_raw": "2471817000",
+        "exploratory_hf": 1.0110653703594075,
+        "slot": 477540241
+      },
+      {
+        "vault_id": 99,
+        "position_id": 16,
+        "position_nft_mint": "HhhUJfBfAaohkyhphLBZN5skfY3wWidfshgSZRUoHcsW",
+        "tick": -31,
+        "supply_raw": "1771127027563",
+        "exploratory_hf": 1.0126491921393916,
+        "slot": 477540246
+      },
+      {
+        "vault_id": 61,
+        "position_id": 84,
+        "position_nft_mint": "HkuS9htFLXxbAjT9kgqDdTxbfiQ1zuZLfMM115y9Q7rU",
+        "tick": -32,
+        "supply_raw": "1869795727000",
+        "exploratory_hf": 1.0133078236239328,
+        "slot": 477540254
+      },
+      {
+        "vault_id": 101,
+        "position_id": 61,
+        "position_nft_mint": "BuQEpmstYh5Q2dAZ4xirfvPsbUSN2vQety8mPJBQicn9",
+        "tick": -12,
+        "supply_raw": "25406735421000",
+        "exploratory_hf": 1.0155985334810969,
+        "slot": 477540273
+      },
+      {
+        "vault_id": 102,
+        "position_id": 7,
+        "position_nft_mint": "TsYs5UWeMJBmZPptWVzFdyDDeJJTfMEb5e6SFaq1NYE",
+        "tick": -17,
+        "supply_raw": "440440369000",
+        "exploratory_hf": 1.0174764822197588,
+        "slot": 477540275
+      },
+      {
+        "vault_id": 112,
+        "position_id": 10,
+        "position_nft_mint": "HkhBa1xWtZePUxweEb5GA1ZCfG6aYJfGtuxfZgW1U1TG",
+        "tick": -6,
+        "supply_raw": "371617167448000",
+        "exploratory_hf": 1.018458053678841,
+        "slot": 477540279
+      }
+    ]
+  }
 }

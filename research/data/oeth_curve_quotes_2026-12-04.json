@@ -1,0 +1,183 @@
+{
+  "chain": "Ethereum",
+  "block_number": 26558147,
+  "block_hex": "0x1953ec3",
+  "pool": "0xcc7d5785AD5755B6164e21495E07aDb0Ff11C2A8",
+  "coin_order": [
+    "OETH",
+    "WETH"
+  ],
+  "quote_method": "Curve StableSwapNG get_dy(int128,int128,uint256) eth_call at pinned block",
+  "quotes": [
+    {
+      "i": 0,
+      "j": 1,
+      "amount_in_wei": "10000000000000000",
+      "amount_out_wei": "9996128852502073",
+      "amount_in": 0.01,
+      "amount_out": 0.009996128852502072,
+      "gross_delta_units": -3.871147497927e-06
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "amount_in_wei": "100000000000000000",
+      "amount_out_wei": "99961287768756694",
+      "amount_in": 0.1,
+      "amount_out": 0.0999612877687567,
+      "gross_delta_units": -3.8712231243306e-05
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "amount_in_wei": "1000000000000000000",
+      "amount_out_wei": "999612802355660359",
+      "amount_in": 1.0,
+      "amount_out": 0.9996128023556604,
+      "gross_delta_units": -0.000387197644339641
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "amount_in_wei": "5000000000000000000",
+      "amount_out_wei": "4998062337917100186",
+      "amount_in": 5.0,
+      "amount_out": 4.9980623379171,
+      "gross_delta_units": -0.001937662082899814
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "amount_in_wei": "10000000000000000000",
+      "amount_out_wei": "9996120487938106015",
+      "amount_in": 10.0,
+      "amount_out": 9.996120487938105,
+      "gross_delta_units": -0.003879512061893985
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "amount_in_wei": "20000000000000000000",
+      "amount_out_wei": "19992224203943866498",
+      "amount_in": 20.0,
+      "amount_out": 19.992224203943866,
+      "gross_delta_units": -0.007775796056133502
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "amount_in_wei": "50000000000000000000",
+      "amount_out_wei": "49980434340528075052",
+      "amount_in": 50.0,
+      "amount_out": 49.98043434052808,
+      "gross_delta_units": -0.01956565947192495
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "amount_in_wei": "100000000000000000000",
+      "amount_out_wei": "99960445505728510731",
+      "amount_in": 100.0,
+      "amount_out": 99.96044550572852,
+      "gross_delta_units": -0.03955449427148927
+    },
+    {
+      "i": 0,
+      "j": 1,
+      "amount_in_wei": "200000000000000000000",
+      "amount_out_wei": "199919178117803540777",
+      "amount_in": 200.0,
+      "amount_out": 199.91917811780354,
+      "gross_delta_units": -0.08082188219645922
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "amount_in_wei": "10000000000000000",
+      "amount_out_wei": "10001799785199783",
+      "amount_in": 0.01,
+      "amount_out": 0.010001799785199784,
+      "gross_delta_units": 1.799785199783e-06
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "amount_in_wei": "100000000000000000",
+      "amount_out_wei": "100017997135119230",
+      "amount_in": 0.1,
+      "amount_out": 0.10001799713511923,
+      "gross_delta_units": 1.799713511923e-05
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "amount_in_wei": "1000000000000000000",
+      "amount_out_wei": "1000179899268651700",
+      "amount_in": 1.0,
+      "amount_out": 1.0001798992686517,
+      "gross_delta_units": 0.0001798992686517
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "amount_in_wei": "5000000000000000000",
+      "amount_out_wei": "5000897897051135391",
+      "amount_in": 5.0,
+      "amount_out": 5.000897897051135,
+      "gross_delta_units": 0.000897897051135391
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "amount_in_wei": "10000000000000000000",
+      "amount_out_wei": "10001791797858904384",
+      "amount_in": 10.0,
+      "amount_out": 10.001791797858903,
+      "gross_delta_units": 0.001791797858904384
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "amount_in_wei": "20000000000000000000",
+      "amount_out_wei": "20003567626931342515",
+      "amount_in": 20.0,
+      "amount_out": 20.003567626931343,
+      "gross_delta_units": 0.003567626931342515
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "amount_in_wei": "50000000000000000000",
+      "amount_out_wei": "50008799647342179296",
+      "amount_in": 50.0,
+      "amount_out": 50.00879964734218,
+      "gross_delta_units": 0.008799647342179296
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "amount_in_wei": "100000000000000000000",
+      "amount_out_wei": "100017203496692644326",
+      "amount_in": 100.0,
+      "amount_out": 100.01720349669264,
+      "gross_delta_units": 0.017203496692644326
+    },
+    {
+      "i": 1,
+      "j": 0,
+      "amount_in_wei": "200000000000000000000",
+      "amount_out_wei": "200032840214342725283",
+      "amount_in": 200.0,
+      "amount_out": 200.03284021434274,
+      "gross_delta_units": 0.032840214342725285
+    }
+  ],
+  "source_repo": "https://github.com/OriginProtocol/origin-dollar",
+  "source_commit": "9f8d470b0ede7cb538bb22da214552fc32223cfb",
+  "source_paths": {
+    "mint": "contracts/contracts/vault/VaultCore.sol:53-103",
+    "requestWithdrawal": "contracts/contracts/vault/VaultCore.sol:184-235",
+    "claimWithdrawal": "contracts/contracts/vault/VaultCore.sol:238-270"
+  },
+  "no_transactions_sent": true
+}

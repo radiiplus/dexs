@@ -1,0 +1,348 @@
+{
+  "chain": "ethereum",
+  "block_number": 26557593,
+  "block_hash": "0x65cc118aebe83c976d8791b631a9f068df2a8802cb6a48f75df9a770fbc4a0cc",
+  "block_timestamp_utc": "2026-12-04T15:09:35+00:00",
+  "market_id": "0xd9e34b1eed46d123ac1b69b224de1881dbc88798bc7b70f504920f62f58f28cc",
+  "market_params": {
+    "loan_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "collateral_token": "0x1202F5C7b4B9E47a1A484E8B270be34dbbC75055",
+    "oracle": "0xDa850a72080024e17c1590fbf6ea7a826dB90760",
+    "irm": "0x870aC11D48B15DB9a138Cf899d20F13F79Ba00BC",
+    "lltv": 0.915
+  },
+  "oracle_price_raw": "1132966158900000000000000",
+  "oracle_price_usdc_per_wstusr": 1.1329661589,
+  "market_state_stored_raw": {
+    "total_supply_assets": "519544674460845",
+    "total_supply_shares": "5756786599124075789",
+    "total_borrow_assets": "519544674460845",
+    "total_borrow_shares": "5693588881882475880",
+    "last_update": 1793735207
+  },
+  "interest_accrual_before_liquidate": {
+    "borrow_rate_per_second_wad": "253678335868",
+    "elapsed_seconds": 2661768,
+    "interest_usdc_est": 495912394.523049,
+    "total_borrow_assets_after_accrue_usdc_est": 1015457068.983894
+  },
+  "borrower_discovery": {
+    "route": "Routescan Etherscan-compatible getLogs, Morpho Borrow events",
+    "historical_unique_borrowers": 168,
+    "nonzero_borrow_share_positions": 33,
+    "sum_position_borrow_shares_raw": "5693588881882475880",
+    "market_total_borrow_shares_raw": "5693588881882475880"
+  },
+  "borrowers_active": [
+    {
+      "borrower": "0xf603265f91f58f1efa4fad57694fb3b77b25fc18",
+      "borrow_shares_raw": "1000000000000",
+      "collateral_wstusr_raw": "5000000000000000000",
+      "collateral_wstusr": 5.0,
+      "stored_debt_usdc_est": 91.250824,
+      "accrued_debt_at_liquidate_usdc_est": 178.350965,
+      "health_factor_after_accrual_est": 0.029062473404433218
+    },
+    {
+      "borrower": "0xc0819ea74a2215381b767da771defbe4423cf64b",
+      "borrow_shares_raw": "9967435744577",
+      "collateral_wstusr_raw": "11013013241245505579",
+      "collateral_wstusr": 11.013013241245506,
+      "stored_debt_usdc_est": 909.536721,
+      "accrued_debt_at_liquidate_usdc_est": 1777.70178,
+      "health_factor_after_accrual_est": 0.006422221587982893
+    },
+    {
+      "borrower": "0x78799cf5b17b3b3f46faaa3e0ad706180ef020d0",
+      "borrow_shares_raw": "1821868271748",
+      "collateral_wstusr_raw": "2000000000000000000",
+      "collateral_wstusr": 2.0,
+      "stored_debt_usdc_est": 166.246981,
+      "accrued_debt_at_liquidate_usdc_est": 324.931964,
+      "health_factor_after_accrual_est": 0.006380806754939628
+    },
+    {
+      "borrower": "0x3e2ff5643a3bed9fa2238e986e47a65ba3b0bc11",
+      "borrow_shares_raw": "198984411219",
+      "collateral_wstusr_raw": "1100000000000000000",
+      "collateral_wstusr": 1.1,
+      "stored_debt_usdc_est": 18.157492,
+      "accrued_debt_at_liquidate_usdc_est": 35.489062,
+      "health_factor_after_accrual_est": 0.032131884436191915
+    },
+    {
+      "borrower": "0xb4d82c9994943ef7d096de999270c90809b67bd4",
+      "borrow_shares_raw": "994730456847",
+      "collateral_wstusr_raw": "2000000000000000000",
+      "collateral_wstusr": 2.0,
+      "stored_debt_usdc_est": 90.769974,
+      "accrued_debt_at_liquidate_usdc_est": 177.411137,
+      "health_factor_after_accrual_est": 0.011686572251588692
+    },
+    {
+      "borrower": "0x9ec804a308c6d2ba376353208d86fc2abcbe98f9",
+      "borrow_shares_raw": "2983840897696",
+      "collateral_wstusr_raw": "10000000000000000000",
+      "collateral_wstusr": 10.0,
+      "stored_debt_usdc_est": 272.27794,
+      "accrued_debt_at_liquidate_usdc_est": 532.170903,
+      "health_factor_after_accrual_est": 0.019479908231538542
+    },
+    {
+      "borrower": "0x000001ac4e512d670c34fedf6c71ce2f49fb160a",
+      "borrow_shares_raw": "412017522668787609",
+      "collateral_wstusr_raw": "434839641644073311180088",
+      "collateral_wstusr": 434839.6416440733,
+      "stored_debt_usdc_est": 37596938.263015,
+      "accrued_debt_at_liquidate_usdc_est": 73483722.590263,
+      "health_factor_after_accrual_est": 0.006134455383668052
+    },
+    {
+      "borrower": "0x24623034635749b376707836aac47be6797e23e3",
+      "borrow_shares_raw": "6280545514395",
+      "collateral_wstusr_raw": "11985478034055716957",
+      "collateral_wstusr": 11.985478034055717,
+      "stored_debt_usdc_est": 573.104951,
+      "accrued_debt_at_liquidate_usdc_est": 1120.141351,
+      "health_factor_after_accrual_est": 0.011092273322301761
+    },
+    {
+      "borrower": "0x31fe0d16804dcd997a40d955542465088c6f680a",
+      "borrow_shares_raw": "971458387545",
+      "collateral_wstusr_raw": "1864086299802152742",
+      "collateral_wstusr": 1.8640862998021528,
+      "stored_debt_usdc_est": 88.646378,
+      "accrued_debt_at_liquidate_usdc_est": 173.260541,
+      "health_factor_after_accrual_est": 0.011153325591166411
+    },
+    {
+      "borrower": "0x586e8ada709a04323f6f34b7f949f51761b6a0a4",
+      "borrow_shares_raw": "79450353910964",
+      "collateral_wstusr_raw": "85748654530166757122",
+      "collateral_wstusr": 85.74865453016675,
+      "stored_debt_usdc_est": 7249.910227,
+      "accrued_debt_at_liquidate_usdc_est": 14170.047256,
+      "health_factor_after_accrual_est": 0.006273270979895016
+    },
+    {
+      "borrower": "0x0e60f082aecb4a7b8b6be4657a602c8aaf2e0f0a",
+      "borrow_shares_raw": "955482800289",
+      "collateral_wstusr_raw": "6763352100597750106",
+      "collateral_wstusr": 6.76335210059775,
+      "stored_debt_usdc_est": 87.188593,
+      "accrued_debt_at_liquidate_usdc_est": 170.41128,
+      "health_factor_after_accrual_est": 0.041143543322911307
+    },
+    {
+      "borrower": "0x2b7f75403ef2cb31eb769a18ca167eb12fe00ca6",
+      "borrow_shares_raw": "4107887779309",
+      "collateral_wstusr_raw": "7884044229180138013",
+      "collateral_wstusr": 7.884044229180138,
+      "stored_debt_usdc_est": 374.848143,
+      "accrued_debt_at_liquidate_usdc_est": 732.645748,
+      "health_factor_after_accrual_est": 0.011155603002070132
+    },
+    {
+      "borrower": "0x14856b00a8bcdf901f1a6a0f7901de79d9cd70db",
+      "borrow_shares_raw": "3595041687440875",
+      "collateral_wstusr_raw": "3850858474551416291532",
+      "collateral_wstusr": 3850.8584745514163,
+      "stored_debt_usdc_est": 328050.514697,
+      "accrued_debt_at_liquidate_usdc_est": 641179.152647,
+      "health_factor_after_accrual_est": 0.006226101502953173
+    },
+    {
+      "borrower": "0x50bfdaca63635abd3dccb634136dd017e2aab979",
+      "borrow_shares_raw": "15777253498699464",
+      "collateral_wstusr_raw": "17523904050210282399571",
+      "collateral_wstusr": 17523.90405021028,
+      "stored_debt_usdc_est": 1439687.375208,
+      "accrued_debt_at_liquidate_usdc_est": 2813888.379856,
+      "health_factor_after_accrual_est": 0.006455977862728567
+    },
+    {
+      "borrower": "0xe08d97e151473a848c3d9ca3f323cb720472d015",
+      "borrow_shares_raw": "3847025731900616533",
+      "collateral_wstusr_raw": "4059319784023603813926881",
+      "collateral_wstusr": 4059319.784023604,
+      "stored_debt_usdc_est": 351044266.276909,
+      "accrued_debt_at_liquidate_usdc_est": 686120750.03382,
+      "health_factor_after_accrual_est": 0.006133251075778066
+    },
+    {
+      "borrower": "0xf1d2d880c5dde7cc912636c2b4d080b3fe5f7b50",
+      "borrow_shares_raw": "1034184308357801822",
+      "collateral_wstusr_raw": "1091246314633414069575349",
+      "collateral_wstusr": 1091246.3146334141,
+      "stored_debt_usdc_est": 94370169.846303,
+      "accrued_debt_at_liquidate_usdc_est": 184447768.945153,
+      "health_factor_after_accrual_est": 0.006133204075092651
+    },
+    {
+      "borrower": "0x4aa7dce38f9ffa321039a0594147147469ec6d67",
+      "borrow_shares_raw": "2925642990575041",
+      "collateral_wstusr_raw": "3249552606394154614100",
+      "collateral_wstusr": 3249.5526063941547,
+      "stored_debt_usdc_est": 266967.332321,
+      "accrued_debt_at_liquidate_usdc_est": 521791.249375,
+      "health_factor_after_accrual_est": 0.006456019188139015
+    },
+    {
+      "borrower": "0xe7a3adc257f29516bc73a46e36b37678e1e779c8",
+      "borrow_shares_raw": "284724253988729466",
+      "collateral_wstusr_raw": "308292666010578750712544",
+      "collateral_wstusr": 308292.66601057875,
+      "stored_debt_usdc_est": 25981322.662829,
+      "accrued_debt_at_liquidate_usdc_est": 50780845.337121,
+      "health_factor_after_accrual_est": 0.006293631331007426
+    },
+    {
+      "borrower": "0x35b5c3b1dc4cd7c2d740ad5ddb7dc1b6aa56a66d",
+      "borrow_shares_raw": "5064195666346498",
+      "collateral_wstusr_raw": "5624881949459150501427",
+      "collateral_wstusr": 5624.88194945915,
+      "stored_debt_usdc_est": 462112.025203,
+      "accrued_debt_at_liquidate_usdc_est": 903204.181896,
+      "health_factor_after_accrual_est": 0.006456029475082532
+    },
+    {
+      "borrower": "0x322d1f56935bbaa1398c8a0d8834cc9017a1f123",
+      "borrow_shares_raw": "17154887262325442",
+      "collateral_wstusr_raw": "18595210016583034624656",
+      "collateral_wstusr": 18595.210016583034,
+      "stored_debt_usdc_est": 1565397.590697,
+      "accrued_debt_at_liquidate_usdc_est": 3059590.690432,
+      "health_factor_after_accrual_est": 0.006300511213824742
+    },
+    {
+      "borrower": "0x695624c9aaec6a1a8b37c349eab06e92ad8e9be4",
+      "borrow_shares_raw": "9284603823103",
+      "collateral_wstusr_raw": "10312557137471463893",
+      "collateral_wstusr": 10.312557137471464,
+      "stored_debt_usdc_est": 847.227746,
+      "accrued_debt_at_liquidate_usdc_est": 1655.918048,
+      "health_factor_after_accrual_est": 0.006456030303111479
+    },
+    {
+      "borrower": "0xddf2a073a422453b2409f181e7b54d4f5f8e789c",
+      "borrow_shares_raw": "352876283856967",
+      "collateral_wstusr_raw": "392560141644448248946",
+      "collateral_wstusr": 392.56014164444827,
+      "stored_debt_usdc_est": 32200.251516,
+      "accrued_debt_at_liquidate_usdc_est": 62935.825602,
+      "health_factor_after_accrual_est": 0.0064661578151895315
+    },
+    {
+      "borrower": "0x14873676ee63b4bf6c1c927da879e5f6a8af1d03",
+      "borrow_shares_raw": "139730476792687",
+      "collateral_wstusr_raw": "155200955772954853930",
+      "collateral_wstusr": 155.20095577295487,
+      "stored_debt_usdc_est": 12750.521084,
+      "accrued_debt_at_liquidate_usdc_est": 24921.065317,
+      "health_factor_after_accrual_est": 0.006456034164750049
+    },
+    {
+      "borrower": "0xba25a7beab8e2e7521fe55952501bdc5675d97d9",
+      "borrow_shares_raw": "18506903463488947",
+      "collateral_wstusr_raw": "19695623186609064294335",
+      "collateral_wstusr": 19695.623186609067,
+      "stored_debt_usdc_est": 1688770.182515,
+      "accrued_debt_at_liquidate_usdc_est": 3300724.084032,
+      "health_factor_after_accrual_est": 0.006185837922956177
+    },
+    {
+      "borrower": "0xdf90937e07c60108b505fe3c542ab782e0a19ae5",
+      "borrow_shares_raw": "9324671384168709",
+      "collateral_wstusr_raw": "9862869838305826024591",
+      "collateral_wstusr": 9862.869838305825,
+      "stored_debt_usdc_est": 850883.943195,
+      "accrued_debt_at_liquidate_usdc_est": 1663064.135723,
+      "health_factor_after_accrual_est": 0.006147978437821321
+    },
+    {
+      "borrower": "0x9f86f172f11dd569deda287599fd5fe340bb2b28",
+      "borrow_shares_raw": "95989142057893",
+      "collateral_wstusr_raw": "102410546735020575449",
+      "collateral_wstusr": 102.41054673502057,
+      "stored_debt_usdc_est": 8759.088266,
+      "accrued_debt_at_liquidate_usdc_est": 17119.756075,
+      "health_factor_after_accrual_est": 0.00620133430523665
+    },
+    {
+      "borrower": "0xe5bfb3e6e01f4afb79576be890661c110acb8250",
+      "borrow_shares_raw": "502799261618018",
+      "collateral_wstusr_raw": "567323238972984962936",
+      "collateral_wstusr": 567.323238972985,
+      "stored_debt_usdc_est": 45880.846706,
+      "accrued_debt_at_liquidate_usdc_est": 89674.733298,
+      "health_factor_after_accrual_est": 0.006558409226954036
+    },
+    {
+      "borrower": "0xc5d263c097b36df802ce9e030ff6c96c202fa028",
+      "borrow_shares_raw": "937034930712780",
+      "collateral_wstusr_raw": "989014043350288185008",
+      "collateral_wstusr": 989.0140433502881,
+      "stored_debt_usdc_est": 85505.209129,
+      "accrued_debt_at_liquidate_usdc_est": 167121.083735,
+      "health_factor_after_accrual_est": 0.006134924848058709
+    },
+    {
+      "borrower": "0x3c9870cdd46d0c28491a9cf52ad00012216e4b8d",
+      "borrow_shares_raw": "170451184916498",
+      "collateral_wstusr_raw": "189325304363874136297",
+      "collateral_wstusr": 189.32530436387412,
+      "stored_debt_usdc_est": 15553.811,
+      "accrued_debt_at_liquidate_usdc_est": 30400.133244,
+      "health_factor_after_accrual_est": 0.006456114269258772
+    },
+    {
+      "borrower": "0x51fdbc5ca4949eec514232e13b9d4ed091e5a8a8",
+      "borrow_shares_raw": "7298493833728",
+      "collateral_wstusr_raw": "8106686591542394764",
+      "collateral_wstusr": 8.106686591542395,
+      "stored_debt_usdc_est": 665.993574,
+      "accrued_debt_at_liquidate_usdc_est": 1301.693416,
+      "health_factor_after_accrual_est": 0.00645613654671717
+    },
+    {
+      "borrower": "0x811e8f6d80f38a2f0f8b606cb743a950638f0ad4",
+      "borrow_shares_raw": "54849733663631",
+      "collateral_wstusr_raw": "60500000000000000000",
+      "collateral_wstusr": 60.5,
+      "stored_debt_usdc_est": 5005.083369,
+      "accrued_debt_at_liquidate_usdc_est": 9782.502906,
+      "health_factor_after_accrual_est": 0.006411260466157305
+    },
+    {
+      "borrower": "0x948fbd7146b70c13dac566eac4bf68fb67b834da",
+      "borrow_shares_raw": "37563068759371940",
+      "collateral_wstusr_raw": "44913991181886917795524",
+      "collateral_wstusr": 44913.991181886915,
+      "stored_debt_usdc_est": 3427660.959582,
+      "accrued_debt_at_liquidate_usdc_est": 6699409.545675,
+      "health_factor_after_accrual_est": 0.006949973580030139
+    },
+    {
+      "borrower": "0x339c0db4a0030c88b4a48aafe56cdba23c8d4338",
+      "borrow_shares_raw": "3346353554673640",
+      "collateral_wstusr_raw": "3568745011661648933230",
+      "collateral_wstusr": 3568.7450116616487,
+      "stored_debt_usdc_est": 305357.517774,
+      "accrued_debt_at_liquidate_usdc_est": 596825.384289,
+      "health_factor_after_accrual_est": 0.006198780585525733
+    }
+  ],
+  "exit_quote_estimates": {
+    "paraswap_block_26557660": {
+      "input_wstusr": 434839.6416440733,
+      "output_usdc": 629.814113,
+      "service_error": "ESTIMATED_LOSS_GREATER_THAN_MAX_IMPACT"
+    },
+    "paraswap_block_26557669": {
+      "input_wstusr": 4059319.784023604,
+      "output_usdc": 679.934,
+      "service_error": "ESTIMATED_LOSS_GREATER_THAN_MAX_IMPACT"
+    }
+  },
+  "limitations": "Debt estimates accrue stored totals using on-chain IRM borrowRateView and Morpho Taylor compounding at this pinned block. ParaSwap quotes are later off-chain estimates and not guaranteed execution. This is not a simulated liquidation."
+}

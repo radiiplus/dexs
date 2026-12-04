@@ -1,0 +1,43 @@
+{
+  "chain": "Ethereum",
+  "block": 26558113,
+  "block_hex": "0x1953ea1",
+  "stUSDS": "0x99CD4Ec3f88A45940936F469E4bB72A2A701EEB9",
+  "Curve_USDS_stUSDS": "0x2C7C98A3b1582D83c43987202aEFf638312478aE",
+  "USDS": "0xdC035D45d973E3EC169d2276DDab16f1e407384F",
+  "state": {
+    "convertToAssets_1e18": 1.1032990833045913,
+    "maxDeposit": 0,
+    "maxMint": 0,
+    "cap_USDS": 122000000,
+    "totalSupply_shares": 170269786.24405938
+  },
+  "sampled_gross_route_quotes": {
+    "input_USDS_100": {
+      "output_USDS": 100.0051138987,
+      "delta": 0.0051138987
+    },
+    "input_USDS_1000": {
+      "output_USDS": 1000.04752412,
+      "delta": 0.04752412
+    },
+    "input_USDS_6600": {
+      "output_USDS": 6600.166534330225,
+      "delta": 0.166534330225
+    },
+    "input_USDS_10000": {
+      "output_USDS": "approximately 10000.12",
+      "delta": "approximately 0.12"
+    },
+    "input_USDS_100000": {
+      "output_USDS": 99969.223336,
+      "delta": -30.776664
+    },
+    "input_USDS_300000": {
+      "output_USDS": 299717.655,
+      "delta": -282.345
+    }
+  },
+  "method": "ERC4626 previewDeposit and Curve get_dy read-only calls at pinned block; rough size scan in 500 USDS increments; route assumes deposit execution but maxDeposit=0 makes it unreachable at this state. No tx simulation or tx submission.",
+  "caveat": "This is the retained coarse screen, not a continuous optimum or gas measurement; deposit cap is decisive."
+}

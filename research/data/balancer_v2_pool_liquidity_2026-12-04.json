@@ -1,0 +1,3392 @@
+{
+  "block": 26558010,
+  "pools": [
+    {
+      "pool": "0xae8535c23afedda9304b03c68a3563b75fc8f92b",
+      "providers": [
+        "0xbb6881874825e60e1160416d6c426eae65f2459e",
+        "0xf951e335afb289353dc249e82926178eac7ded78"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xbb6881874825e60e1160416d6c426eae65f2459e",
+          "symbol": "bb-a-WETH",
+          "amount": 32.841283167681304,
+          "usd": 0.0
+        },
+        {
+          "token": "0xf951e335afb289353dc249e82926178eac7ded78",
+          "symbol": "swETH",
+          "amount": 166.9942293332421,
+          "usd": 295202.65813417686
+        }
+      ],
+      "tvl": 295202.65813417686
+    },
+    {
+      "pool": "0x4cbde5c4b4b53ebe4af4adb85404725985406163",
+      "providers": [
+        "0xaae054b9b822554dd1d9d1f48f892b4585d3bbf0",
+        "0xbb6881874825e60e1160416d6c426eae65f2459e"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xa35b1b31ce002fbf2058d22f30f95d405200a15b",
+          "symbol": "ETHx",
+          "amount": 104.43977814342466,
+          "usd": 179777.52131123707
+        },
+        {
+          "token": "0xbb6881874825e60e1160416d6c426eae65f2459e",
+          "symbol": "bb-a-WETH",
+          "amount": 90.50829753371073,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 179777.52131123707
+    },
+    {
+      "pool": "0x02d928e68d8f10c0358566152677db51e1e2dc8c",
+      "providers": [
+        "0x60d604890feaa0b5460b28a424407c24fe89374a",
+        "0xf951e335afb289353dc249e82926178eac7ded78"
+      ],
+      "configuredTokens": [
+        1,
+        2,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x60d604890feaa0b5460b28a424407c24fe89374a",
+          "symbol": "bb-a-WETH",
+          "amount": 1.7753318322530052,
+          "usd": 0.0
+        },
+        {
+          "token": "0xf951e335afb289353dc249e82926178eac7ded78",
+          "symbol": "swETH",
+          "amount": 9.225536281528921,
+          "usd": 16308.364929101794
+        }
+      ],
+      "tvl": 16308.364929101794
+    },
+    {
+      "pool": "0x4216d5900a6109bba48418b5e2ab6cc4e61cf477",
+      "providers": [
+        "0x20edb9299ae83d9f22be16279a4a2b422f34d020",
+        "0x3a2228c7b3bc3a32aea9338d0a890a5ebd7bc977",
+        "0x6984f8e8ce474b69a2f32be7dec4d003d644b4b7",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768",
+        "0x9d09c1e832102a23215e27e85b37b139aee95ff4"
+      ],
+      "configuredTokens": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "assets": [
+        {
+          "token": "0x5fd13359ba15a84b76f7f87568309040176167cd",
+          "symbol": "amphrETH",
+          "amount": 0.9381419147917601,
+          "usd": 1827.135191360762
+        },
+        {
+          "token": "0x7a4effd87c2f3c55ca251080b1343b605f327e3a",
+          "symbol": "rstETH",
+          "amount": 0.943721987009226,
+          "usd": 1838.0029994803144
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.6595080179788538,
+          "usd": 1284.6567855034916
+        },
+        {
+          "token": "0x84631c0d0081fde56deb72f6de77abbbf6a9f93a",
+          "symbol": "Re7LRT",
+          "amount": 0.7677720815463984,
+          "usd": 0.0
+        },
+        {
+          "token": "0xbeef69ac7870777598a04b2bd4771c71212e6abc",
+          "symbol": "steakLRT",
+          "amount": 0.708902716513724,
+          "usd": 1380.6671434952511
+        }
+      ],
+      "tvl": 6330.46211983982
+    },
+    {
+      "pool": "0xdb1f2e1655477d08fb0992f82eede0053b8cd382",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x63a0964a36c34e81959da5894ad888800e17405b",
+          "symbol": "ShezETH",
+          "amount": 0.3532553074296189,
+          "usd": 0.0
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 1.0580370620585822,
+          "usd": 2060.95218562046
+        }
+      ],
+      "tvl": 2060.95218562046
+    },
+    {
+      "pool": "0x1d13531bf6344c102280ce4c458781fbf14dad14",
+      "providers": [
+        "0x7c53f86d9a6b01821f916802a7606e9255dfe4e2"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.26428929218175884,
+          "usd": 514.8095599773249
+        },
+        {
+          "token": "0xd11c452fc99cf405034ee446803b6f6c1f6d5ed8",
+          "symbol": "tETH",
+          "amount": 0.3639057888168871,
+          "usd": 715.0286999811536
+        }
+      ],
+      "tvl": 1229.8382599584784
+    },
+    {
+      "pool": "0x0195538979e579d49999f780c04fc4bf68778b6f",
+      "providers": [
+        "0xd2c59781f1db84080a0592ce83fe265642a4a8eb"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x80ac24aa929eaf5013f6436cda2a7ba190f5cc0b",
+          "symbol": "syrupUSDC",
+          "amount": 506.806787,
+          "usd": 606.0629887321936
+        },
+        {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "amount": 387.027313,
+          "usd": 386.95127266013844
+        }
+      ],
+      "tvl": 993.0142613923321
+    },
+    {
+      "pool": "0x01536b22ea06e4a315e3daaf05a12683ed4dc14c",
+      "providers": [
+        "0xd8689e8740c23d73136744817347fd6ac464e842"
+      ],
+      "configuredTokens": [
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x571f54d23cdf2211c83e9a0cbd92aca36c48fa02",
+          "symbol": "paUSD",
+          "amount": 64.64118803005526,
+          "usd": 64.64118803005526
+        },
+        {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "amount": 458.976324,
+          "usd": 458.88614763649
+        },
+        {
+          "token": "0xaf4ce7cd4f8891ecf1799878c3e9a35b8be57e09",
+          "symbol": "wUSK",
+          "amount": 377.3875458020152,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 523.5273356665452
+    },
+    {
+      "pool": "0xc2b021133d1b0cf07dba696fd5dd89338428225b",
+      "providers": [
+        "0xc443c15033fcb6cf72cc24f1bda0db070ddd9786"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f",
+          "symbol": "GHO",
+          "amount": 476.3429851146713,
+          "usd": 475.7076027414316
+        },
+        {
+          "token": "0xc443c15033fcb6cf72cc24f1bda0db070ddd9786",
+          "symbol": "bb-a-USD",
+          "amount": 124.91415236700213,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 475.7076027414316
+    },
+    {
+      "pool": "0xf1bbc5d95cd5ae25af9916b8a193748572050eb0",
+      "providers": [
+        "0x746df66bc1bb361b9e8e2a794c299c3427976e6c",
+        "0xc276db339e551ecbe0ac323a7c4a5c6ca61813fe"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
+          "symbol": "rsETH",
+          "amount": 0.03745694417602043,
+          "usd": 63.35425285219736
+        },
+        {
+          "token": "0xe1b4d34e8754600962cd944b535180bd758e6c2e",
+          "symbol": "agETH",
+          "amount": 0.2167401440537707,
+          "usd": 366.80357282303993
+        }
+      ],
+      "tvl": 430.1578256752373
+    },
+    {
+      "pool": "0xd7f6a3c844d431f083e576a9972e56192a6635f3",
+      "providers": [
+        "0xc7177b6e18c1abd725f5b75792e5f7a3ba5dbc2c",
+        "0xd2c59781f1db84080a0592ce83fe265642a4a8eb"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x80ac24aa929eaf5013f6436cda2a7ba190f5cc0b",
+          "symbol": "syrupUSDC",
+          "amount": 63.180364,
+          "usd": 75.55400049334361
+        },
+        {
+          "token": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+          "symbol": "sDAI",
+          "amount": 120.19065437683841,
+          "usd": 142.29637663273044
+        }
+      ],
+      "tvl": 217.85037712607405
+    },
+    {
+      "pool": "0xe7e2c68d3b13d905bbb636709cf4dfd21076b9d2",
+      "providers": [
+        "0xf951e335afb289353dc249e82926178eac7ded78"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.12274048264155354,
+          "usd": 191.3867047815572
+        },
+        {
+          "token": "0xf951e335afb289353dc249e82926178eac7ded78",
+          "symbol": "swETH",
+          "amount": 3e-18,
+          "usd": 5.303225015250513e-15
+        }
+      ],
+      "tvl": 191.3867047815572
+    },
+    {
+      "pool": "0x09b03b7cbb19b3dae94f884cf60dbc3c99a3947b",
+      "providers": [
+        "0xd02011c6c8aee310d0aa42aa98bfe9dca547fcc0"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+          "symbol": "PYUSD",
+          "amount": 57.800657,
+          "usd": 57.799691179921865
+        },
+        {
+          "token": "0xb45ad160634c528cc3d2926d9807104fa3157305",
+          "symbol": "sDOLA",
+          "amount": 68.92130444269124,
+          "usd": 98.46461581362742
+        }
+      ],
+      "tvl": 156.26430699354927
+    },
+    {
+      "pool": "0xeb567dde03f3da7fe185bdacd5ab495ab220769d",
+      "providers": [
+        "0x00f8e64a8651e3479a0b20f46b1d462fe29d6abc",
+        "0x60d604890feaa0b5460b28a424407c24fe89374a"
+      ],
+      "configuredTokens": [
+        0,
+        1,
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x60d604890feaa0b5460b28a424407c24fe89374a",
+          "symbol": "bb-a-WETH",
+          "amount": 0.07272795856912245,
+          "usd": 0.0
+        },
+        {
+          "token": "0xe95a203b1a91a908f9b9ce46459d101078c2c3cb",
+          "symbol": "ankrETH",
+          "amount": 0.07269100663781235,
+          "usd": 140.28895284910794
+        }
+      ],
+      "tvl": 140.28895284910794
+    },
+    {
+      "pool": "0x740a691bd31c4176bcb6b8a7a40f1a723537d99d",
+      "providers": [
+        "0x3f032432f239d86d36ccf01fb0c86399a33bd004",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.0172464391521144,
+          "usd": 33.59436804185638
+        },
+        {
+          "token": "0xfe18ae03741a5b84e39c295ac9c856ed7991c38e",
+          "symbol": "CDCETH",
+          "amount": 0.05377800486019951,
+          "usd": 88.98151348398774
+        }
+      ],
+      "tvl": 122.57588152584412
+    },
+    {
+      "pool": "0x2ab8df7429f4fce60eb2c1233f0326767765e2f3",
+      "providers": [
+        "0x64c04442c4bc85c49782525abe92c8a6fb714b50",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.009774224359868591,
+          "usd": 19.039228189248966
+        },
+        {
+          "token": "0x917cee801a67f933f2e6b33fc0cd1ed2d5909d88",
+          "symbol": "weETHs",
+          "amount": 0.04729812687059693,
+          "usd": 78.72110913130969
+        }
+      ],
+      "tvl": 97.76033732055865
+    },
+    {
+      "pool": "0x632aafc2d3d2ca1764e702aa25c065c273cd08ed",
+      "providers": [
+        "0x1a9dba2dc3e82f53d040701f97dc0438d26a4320",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        0,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x5e362eb2c0706bd1d134689ec75176018385430b",
+          "symbol": "DVstETH",
+          "amount": 0.04942018247861774,
+          "usd": 81.72440530846814
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.004346308806951032,
+          "usd": 8.466182288207232
+        }
+      ],
+      "tvl": 90.19058759667537
+    },
+    {
+      "pool": "0xe0fcbf4d98f0ad982db260f86cf28b49845403c5",
+      "providers": [
+        "0x60d604890feaa0b5460b28a424407c24fe89374a",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        0,
+        1,
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x60d604890feaa0b5460b28a424407c24fe89374a",
+          "symbol": "bb-a-WETH",
+          "amount": 0.035734041402531225,
+          "usd": 0.0
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.043708545317150835,
+          "usd": 85.1399494705841
+        }
+      ],
+      "tvl": 85.1399494705841
+    },
+    {
+      "pool": "0x49f5bac6b54a983bee731abbf5441d7c726beb99",
+      "providers": [
+        "0xed29fbe335a0602bf100825b533b12133fe523a3"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x68749665ff8d2d112fa859aa293f07a622782f38",
+          "symbol": "XAUt",
+          "amount": 0.006486,
+          "usd": 24.1947258
+        },
+        {
+          "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "symbol": "USDT",
+          "amount": 59.176439,
+          "usd": 59.097734336129996
+        }
+      ],
+      "tvl": 83.29246013612999
+    },
+    {
+      "pool": "0xb757ddbc72155c0a41058e148969ba29ba071a2e",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768",
+        "0xd4580a56e715f14ed9d340ff30147d66230d44ba"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x6dc3ce9c57b20131347fdc9089d740daf6eb34c5",
+          "symbol": "balETH",
+          "amount": 0.046690291556218746,
+          "usd": 0.6026148772634586
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.03764552643580132,
+          "usd": 73.32978472015162
+        }
+      ],
+      "tvl": 73.93239959741508
+    },
+    {
+      "pool": "0xbd482ffb3e6e50dc1c437557c3bea2b68f3683ee",
+      "providers": [
+        "0x1a867225414678c2c6faf54b1123dcf86e09cae7",
+        "0x47b584e4c7c4a030060450ec9e51d52d919b1fcb",
+        "0xbacd5f6a91e8d040f2989af877ac06b5a26f1c85",
+        "0xf8bbc8c2ced9c24992b6ec9bbd0eddaf3bce70eb"
+      ],
+      "configuredTokens": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "assets": [
+        {
+          "token": "0x4fabb145d64652a948d72533023f6e7a623c7c53",
+          "symbol": "BUSD",
+          "amount": 33.80796356065923,
+          "usd": 33.81013237904176
+        },
+        {
+          "token": "0x6b175474e89094c44da98b954eedeac495271d0f",
+          "symbol": "DAI",
+          "amount": 26.963158249916983,
+          "usd": 26.95859781185084
+        },
+        {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "amount": 11.616432,
+          "usd": 11.614149687078951
+        },
+        {
+          "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "symbol": "USDT",
+          "amount": 0.348188,
+          "usd": 0.34772490996
+        }
+      ],
+      "tvl": 72.73060478793154
+    },
+    {
+      "pool": "0x41503c9d499ddbd1dcdf818a1b05e9774203bf46",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768",
+        "0xbb6881874825e60e1160416d6c426eae65f2459e"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.034130700651556226,
+          "usd": 66.48324962050123
+        },
+        {
+          "token": "0xbb6881874825e60e1160416d6c426eae65f2459e",
+          "symbol": "bb-a-WETH",
+          "amount": 0.041457825989807955,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 66.48324962050123
+    },
+    {
+      "pool": "0x48a5bfb5bd44345db0b31fa4b5a204890695c9b4",
+      "providers": [
+        "0xc7177b6e18c1abd725f5b75792e5f7a3ba5dbc2c",
+        "0xd2c59781f1db84080a0592ce83fe265642a4a8eb"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x80ac24aa929eaf5013f6436cda2a7ba190f5cc0b",
+          "symbol": "syrupUSDC",
+          "amount": 20.062617,
+          "usd": 23.991805028469983
+        },
+        {
+          "token": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+          "symbol": "sDAI",
+          "amount": 16.374731668755366,
+          "usd": 19.386407344880322
+        }
+      ],
+      "tvl": 43.37821237335031
+    },
+    {
+      "pool": "0x848a5564158d84b8a8fb68ab5d004fae11619a54",
+      "providers": [
+        "0x387dbc0fb00b26fb085aa658527d5be98302c84c",
+        "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+        "0xfae103dc9cf190ed75350761e95403b7b8afa6c0"
+      ],
+      "configuredTokens": [
+        1,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0xbf5495efe5db9ce00f80364c8b423567e58d2110",
+          "symbol": "ezETH",
+          "amount": 0.007898405765398863,
+          "usd": 13.387969907722283
+        },
+        {
+          "token": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+          "symbol": "weETH",
+          "amount": 0.006145004961886116,
+          "usd": 10.623710372466336
+        },
+        {
+          "token": "0xfae103dc9cf190ed75350761e95403b7b8afa6c0",
+          "symbol": "rswETH",
+          "amount": 0.011283396904017586,
+          "usd": 19.11009001881353
+        }
+      ],
+      "tvl": 43.12177029900215
+    },
+    {
+      "pool": "0xda17f3663c5d04c0b316cfa1a04aa53ebbc8c12c",
+      "providers": [
+        "0xdddf909076b641c51f22acd4b134c54adad51e68"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "symbol": "WBTC",
+          "amount": 0.00029147,
+          "usd": 14.80565720804746
+        },
+        {
+          "token": "0x657e8c867d8b37dcc18fa4caead9c45eb088c642",
+          "symbol": "eBTC",
+          "amount": 0.0004857,
+          "usd": 24.929233677662182
+        }
+      ],
+      "tvl": 39.734890885709646
+    },
+    {
+      "pool": "0x8296057edb832feac03269e9fce8304ebcbabcaf",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.019371620392719103,
+          "usd": 37.73401218073188
+        },
+        {
+          "token": "0xf4edfad26ee0d23b69ca93112ecce52704e0006f",
+          "symbol": "baoETH",
+          "amount": 0.48384743054991036,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 37.73401218073188
+    },
+    {
+      "pool": "0xdd59f89b5b07b7844d72996fc9d83d81acc82196",
+      "providers": [
+        "0x2c3b8c5e98a6e89aaaf21deebf5ff9d08c4a9ff7"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.005717923590615093,
+          "usd": 8.915840402847394
+        },
+        {
+          "token": "0xf1376bcef0f78459c0ed0ba5ddce976f1ddf51f4",
+          "symbol": "uniETH",
+          "amount": 0.006360767800555847,
+          "usd": 11.295664749848877
+        }
+      ],
+      "tvl": 20.21150515269627
+    },
+    {
+      "pool": "0xa34bd98e54411494c55f6b12626204350d2d447f",
+      "providers": [
+        "0x388bed0f17ad5752ebc5b4034226d4c5d33baa9e",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x270b7748cdf8243bfe68face7230ef0fce695389",
+          "symbol": "hETH",
+          "amount": 0.02362518863527024,
+          "usd": 0.0
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.01036613430353723,
+          "usd": 20.192210571284672
+        }
+      ],
+      "tvl": 20.192210571284672
+    },
+    {
+      "pool": "0x4c81255cc9ed7062180ea99962fe05ac0d57350b",
+      "providers": [
+        "0x7311e4bb8a72e7b300c5b8bde4de6cdaa822a5b1",
+        "0xbb6881874825e60e1160416d6c426eae65f2459e"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xbb6881874825e60e1160416d6c426eae65f2459e",
+          "symbol": "bb-a-WETH",
+          "amount": 0.009324641263741903,
+          "usd": 0.0
+        },
+        {
+          "token": "0xbe9895146f7af43049ca1c1ae358b0541ea49704",
+          "symbol": "cbETH",
+          "amount": 0.01102833175245408,
+          "usd": 19.643663820322736
+        }
+      ],
+      "tvl": 19.643663820322736
+    },
+    {
+      "pool": "0x5aee1e99fe86960377de9f88689616916d5dcabe",
+      "providers": [
+        "0x1a8f81c256aee9c640e14bb0453ce247ea0dfe6f",
+        "0x302013e7936a39c358d07a3df55dc94ec417e3a1",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        1,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.001268667825277398,
+          "usd": 2.471240206127145
+        },
+        {
+          "token": "0xac3e018457b222d93114458476f3e3416abbe38f",
+          "symbol": "sfrxETH",
+          "amount": 0.003454637192193106,
+          "usd": 6.280576201880256
+        },
+        {
+          "token": "0xae78736cd615f374d3085123a210448e74fc6393",
+          "symbol": "rETH",
+          "amount": 0.004647151450478673,
+          "usd": 8.383130502018505
+        }
+      ],
+      "tvl": 17.134946910025903
+    },
+    {
+      "pool": "0x79af734562f741946566d5126bbded4cb699e355",
+      "providers": [
+        "0x3a244e6b3cfed21593a5e5b347b593c0b48c7da1"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7945b0a6674b175695e5d1d08ae1e6f13744abb0",
+          "symbol": "BaoUSD",
+          "amount": 675.6283172464125,
+          "usd": 0.0
+        },
+        {
+          "token": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+          "symbol": "sUSDe",
+          "amount": 13.26661135928082,
+          "usd": 16.727891107953532
+        }
+      ],
+      "tvl": 16.727891107953532
+    },
+    {
+      "pool": "0xdb3575310dd8f6c9e51be290fed9a2db32743fde",
+      "providers": [
+        "0x00f8e64a8651e3479a0b20f46b1d462fe29d6abc",
+        "0x8bc73134a736437da780570308d3b37b67174ddb"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xe95a203b1a91a908f9b9ce46459d101078c2c3cb",
+          "symbol": "ankrETH",
+          "amount": 0.008152060784931055,
+          "usd": 15.732951350894552
+        },
+        {
+          "token": "0xfa2629b9cf3998d52726994e0fcdb750224d8b9d",
+          "symbol": "InankrETH",
+          "amount": 0.000666388226628369,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 15.732951350894552
+    },
+    {
+      "pool": "0x70d5e3234f6329c1d5a26796dcf4e109d69a3488",
+      "providers": [
+        "0x1a8f81c256aee9c640e14bb0453ce247ea0dfe6f",
+        "0x2c3b8c5e98a6e89aaaf21deebf5ff9d08c4a9ff7",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        1,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.002129734416173697,
+          "usd": 4.148513277279947
+        },
+        {
+          "token": "0xae78736cd615f374d3085123a210448e74fc6393",
+          "symbol": "rETH",
+          "amount": 0.002843279594694914,
+          "usd": 5.1290740467687135
+        },
+        {
+          "token": "0xf1376bcef0f78459c0ed0ba5ddce976f1ddf51f4",
+          "symbol": "uniETH",
+          "amount": 0.002584957989568249,
+          "usd": 4.590455076831244
+        }
+      ],
+      "tvl": 13.868042400879904
+    },
+    {
+      "pool": "0xd3f8ab9c5928fdf53153e7757131ad7815fe3146",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x38d64ce1bdf1a9f24e0ec469c9cade61236fb4a0",
+          "symbol": "vETH",
+          "amount": 0.001132923552266607,
+          "usd": 0.0
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.00709932812707898,
+          "usd": 13.828793285816023
+        }
+      ],
+      "tvl": 13.828793285816023
+    },
+    {
+      "pool": "0xbe19d87ea6cd5b05bbc34b564291c371dae96747",
+      "providers": [
+        "0x79c58f70905f734641735bc61e45c19dd9ad60bc"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f",
+          "symbol": "GHO",
+          "amount": 12.328313209685978,
+          "usd": 12.31186877122463
+        },
+        {
+          "token": "0x79c58f70905f734641735bc61e45c19dd9ad60bc",
+          "symbol": "USDC-DAI-USDT",
+          "amount": 6.681818285804496,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 12.31186877122463
+    },
+    {
+      "pool": "0xabc7d08ef73fe3fb67efd900f4471cca788b0899",
+      "providers": [
+        "0x1a8f81c256aee9c640e14bb0453ce247ea0dfe6f"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xae78736cd615f374d3085123a210448e74fc6393",
+          "symbol": "rETH",
+          "amount": 0.006367926815350822,
+          "usd": 11.48728680122753
+        },
+        {
+          "token": "0xf4edfad26ee0d23b69ca93112ecce52704e0006f",
+          "symbol": "baoETH",
+          "amount": 0.15039457927978014,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 11.48728680122753
+    },
+    {
+      "pool": "0xea912e1afa137c15f1638142e32f978e92fbce39",
+      "providers": [
+        "0x94b12d8895079e17f8c34f4d40c9989507d68eee"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x6b175474e89094c44da98b954eedeac495271d0f",
+          "symbol": "DAI",
+          "amount": 1.5748489003710944,
+          "usd": 1.5745825368832898
+        },
+        {
+          "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "symbol": "USDT",
+          "amount": 9.412871,
+          "usd": 9.40035188157
+        }
+      ],
+      "tvl": 10.974934418453289
+    },
+    {
+      "pool": "0x42ed016f826165c2e5976fe5bc3df540c5ad0af7",
+      "providers": [
+        "0x1a8f81c256aee9c640e14bb0453ce247ea0dfe6f",
+        "0x302013e7936a39c358d07a3df55dc94ec417e3a1",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        1,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.000508026635762457,
+          "usd": 0.9895859444572774
+        },
+        {
+          "token": "0xac3e018457b222d93114458476f3e3416abbe38f",
+          "symbol": "sfrxETH",
+          "amount": 0.001843477059789414,
+          "usd": 3.351465727454714
+        },
+        {
+          "token": "0xae78736cd615f374d3085123a210448e74fc6393",
+          "symbol": "rETH",
+          "amount": 0.003626951809834325,
+          "usd": 6.542762952828125
+        }
+      ],
+      "tvl": 10.883814624740115
+    },
+    {
+      "pool": "0x1d1b44a4c5a047bdc9b3f06842566e5ea9c1966d",
+      "providers": [
+        "0x94b12d8895079e17f8c34f4d40c9989507d68eee"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "amount": 0.881133,
+          "usd": 0.8809598813323177
+        },
+        {
+          "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "symbol": "USDT",
+          "amount": 8.404878,
+          "usd": 8.39369951226
+        }
+      ],
+      "tvl": 9.274659393592318
+    },
+    {
+      "pool": "0x8f34d5389d6d36082812644dd2f9fb80c51beeae",
+      "providers": [
+        "0x748d749c6cd0cca8f53f66a3a0d75a91e2978d65"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x583019ff0f430721ada9cfb4fac8f06ca104d0b4",
+          "symbol": "st-yETH",
+          "amount": 0.058000305876335666,
+          "usd": 2.394477220692987
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.003689025406677961,
+          "usd": 5.7522212822105505
+        }
+      ],
+      "tvl": 8.146698502903538
+    },
+    {
+      "pool": "0x81b7f92c7b7d9349b989b4982588761bfa1aa627",
+      "providers": [
+        "0x1a867225414678c2c6faf54b1123dcf86e09cae7",
+        "0x47b584e4c7c4a030060450ec9e51d52d919b1fcb",
+        "0xbacd5f6a91e8d040f2989af877ac06b5a26f1c85",
+        "0xf8bbc8c2ced9c24992b6ec9bbd0eddaf3bce70eb"
+      ],
+      "configuredTokens": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "assets": [
+        {
+          "token": "0x4fabb145d64652a948d72533023f6e7a623c7c53",
+          "symbol": "BUSD",
+          "amount": 3.560721061507069,
+          "usd": 3.5609494857148563
+        },
+        {
+          "token": "0x6b175474e89094c44da98b954eedeac495271d0f",
+          "symbol": "DAI",
+          "amount": 1.3150003347450394,
+          "usd": 1.3147779209785222
+        },
+        {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "amount": 2.636305,
+          "usd": 2.6357870377749966
+        },
+        {
+          "token": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "symbol": "USDT",
+          "amount": 0.044886,
+          "usd": 0.04482630162
+        }
+      ],
+      "tvl": 7.556340746088375
+    },
+    {
+      "pool": "0xc5b3f108024da9776d024fd9cefa4b48e021f1a2",
+      "providers": [
+        "0xc7177b6e18c1abd725f5b75792e5f7a3ba5dbc2c"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x7945b0a6674b175695e5d1d08ae1e6f13744abb0",
+          "symbol": "BaoUSD",
+          "amount": 334.2908711447498,
+          "usd": 0.0
+        },
+        {
+          "token": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+          "symbol": "sDAI",
+          "amount": 6.1891564568359225,
+          "usd": 7.327479351760115
+        }
+      ],
+      "tvl": 7.327479351760115
+    },
+    {
+      "pool": "0x7e765515e8f8e6751bfc58937460eb4f4fe8e8a4",
+      "providers": [
+        "0xb3351000db2a9a3638d6bbf1c229befeb98377db",
+        "0xfae103dc9cf190ed75350761e95403b7b8afa6c0"
+      ],
+      "configuredTokens": [
+        0,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x32bd822d615a3658a68b6fdd30c2fcb2c996d678",
+          "symbol": "mswETH",
+          "amount": 0.003336426744510905,
+          "usd": 5.875107129787564
+        },
+        {
+          "token": "0xfae103dc9cf190ed75350761e95403b7b8afa6c0",
+          "symbol": "rswETH",
+          "amount": 0.000686421195631778,
+          "usd": 1.1625551197861546
+        }
+      ],
+      "tvl": 7.037662249573718
+    },
+    {
+      "pool": "0xc5dc1316ab670a2eed5716d7f19ced321191f382",
+      "providers": [
+        "0x3fcb7085b8f2f473f80bf6d879cae99ea4de9344",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x3fcb7085b8f2f473f80bf6d879cae99ea4de9344",
+          "symbol": "bb-ma3-weth",
+          "amount": 0.8028381397826608,
+          "usd": 0.0
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.003152420134931853,
+          "usd": 6.140604521396263
+        }
+      ],
+      "tvl": 6.140604521396263
+    },
+    {
+      "pool": "0x8e85e97ed19c0fa13b2549309965291fbbc0048b",
+      "providers": [
+        "0x1a8f81c256aee9c640e14bb0453ce247ea0dfe6f",
+        "0x302013e7936a39c358d07a3df55dc94ec417e3a1",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        0,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.000851156402919369,
+          "usd": 1.6579689992035413
+        },
+        {
+          "token": "0xac3e018457b222d93114458476f3e3416abbe38f",
+          "symbol": "sfrxETH",
+          "amount": 0.000806759813517018,
+          "usd": 1.4667000334676845
+        },
+        {
+          "token": "0xae78736cd615f374d3085123a210448e74fc6393",
+          "symbol": "rETH",
+          "amount": 0.000871040587321607,
+          "usd": 1.5712952319037805
+        }
+      ],
+      "tvl": 4.695964264575006
+    },
+    {
+      "pool": "0xc9c5ff67bb2fae526ae2467c359609d6bcb4c532",
+      "providers": [
+        "0xa6aed7922366611953546014a3f9e93f058756a2"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x93ef1ea305d11a9b2a3ebb9bb4fcc34695292e7d",
+          "symbol": "qETH",
+          "amount": 0.002435663749512065,
+          "usd": 0.0
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.002545436682157325,
+          "usd": 3.969046954547842
+        }
+      ],
+      "tvl": 3.969046954547842
+    },
+    {
+      "pool": "0x5b3240b6be3e7487d61cd1afdfc7fe4fa1d81e64",
+      "providers": [
+        "0xa13a9247ea42d743238089903570127dda72fe44"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x865377367054516e17014ccded1e7d814edc9ce4",
+          "symbol": "DOLA",
+          "amount": 3.6985022004522814,
+          "usd": 3.6800060074307734
+        },
+        {
+          "token": "0xa13a9247ea42d743238089903570127dda72fe44",
+          "symbol": "bb-a-USD",
+          "amount": 68.77053374360847,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 3.6800060074307734
+    },
+    {
+      "pool": "0xd6abbfd427398ea463b4f15f405624bab520db03",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768",
+        "0x7311e4bb8a72e7b300c5b8bde4de6cdaa822a5b1"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.000199299827295985,
+          "usd": 0.38821647122669317
+        },
+        {
+          "token": "0xbe9895146f7af43049ca1c1ae358b0541ea49704",
+          "symbol": "cbETH",
+          "amount": 0.001694507810281424,
+          "usd": 3.0182572045561167
+        }
+      ],
+      "tvl": 3.40647367578281
+    },
+    {
+      "pool": "0xb819feef8f0fcdc268afe14162983a69f6bf179e",
+      "providers": [
+        "0x3a244e6b3cfed21593a5e5b347b593c0b48c7da1"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+          "symbol": "sUSDe",
+          "amount": 1.521763398737619,
+          "usd": 1.9187938605244648
+        },
+        {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "amount": 0.817958,
+          "usd": 0.8177972935014577
+        }
+      ],
+      "tvl": 2.7365911540259225
+    },
+    {
+      "pool": "0x93d199263632a4ef4bb438f1feb99e57b4b5f0bd",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.000588501535956586,
+          "usd": 1.1463431388791638
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.000307067397638993,
+          "usd": 0.4788038641790299
+        }
+      ],
+      "tvl": 1.6251470030581938
+    },
+    {
+      "pool": "0xa468570db143321bc034bbd74a6cc2694d15b252",
+      "providers": [
+        "0xe3e123ed9fec48a6f40a8ac7be9afeddad80f146"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "amount": 1.399202,
+          "usd": 1.3989270948652945
+        },
+        {
+          "token": "0xb88a5ac00917a02d82c7cd6cebd73e2852d43574",
+          "symbol": "SWEEP",
+          "amount": 1.7904524502886374,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 1.3989270948652945
+    },
+    {
+      "pool": "0x58aadfb1afac0ad7fca1148f3cde6aedf5236b6d",
+      "providers": [
+        "0x746df66bc1bb361b9e8e2a794c299c3427976e6c"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
+          "symbol": "rsETH",
+          "amount": 0.000387279603764441,
+          "usd": 0.655040353160971
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.000324593876254748,
+          "usd": 0.5061325410467074
+        }
+      ],
+      "tvl": 1.1611728942076782
+    },
+    {
+      "pool": "0x4edcb2b46377530bc18bb4d2c7fe46a992c73e10",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768",
+        "0x7311e4bb8a72e7b300c5b8bde4de6cdaa822a5b1"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 0.000376347848471698,
+          "usd": 0.733088611614588
+        },
+        {
+          "token": "0xbe9895146f7af43049ca1c1ae358b0541ea49704",
+          "symbol": "cbETH",
+          "amount": 0.000230947617862898,
+          "usd": 0.41136388233819776
+        }
+      ],
+      "tvl": 1.1444524939527858
+    },
+    {
+      "pool": "0xb9debddf1d894c79d2b2d09f819ff9b856fca552",
+      "providers": [
+        "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.000319004694083723,
+          "usd": 0.49741744448594016
+        },
+        {
+          "token": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+          "symbol": "weETH",
+          "amount": 0.000262398273924595,
+          "usd": 0.45364377762102864
+        }
+      ],
+      "tvl": 0.9510612221069688
+    },
+    {
+      "pool": "0xa7cbc1346c8bf4237487157c8bb97abc55a4fb81",
+      "providers": [
+        "0x4e4c0ea425bacc68cd2acbf1cdaa234be9dd8742"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.00051380056371909,
+          "usd": 0.8011586290749371
+        },
+        {
+          "token": "0xf0a949b935e367a94cdfe0f2a54892c2bc7b2131",
+          "symbol": "ultraETHs",
+          "amount": 0.000462420507347182,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.8011586290749371
+    },
+    {
+      "pool": "0x596192bb6e41802428ac943d2f1476c1af25cc0e",
+      "providers": [
+        "0x387dbc0fb00b26fb085aa658527d5be98302c84c"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xbf5495efe5db9ce00f80364c8b423567e58d2110",
+          "symbol": "ezETH",
+          "amount": 0.000266222903491723,
+          "usd": 0.45125362339670233
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.000177026112944871,
+          "usd": 0.27603316923357507
+        }
+      ],
+      "tvl": 0.7272867926302774
+    },
+    {
+      "pool": "0x74e5e53056526b2609d82e85486005ef2a2db001",
+      "providers": [
+        "0x4b697c8c3220fcbdd02dffa46db5a896ae7a0843"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7d1afa7b718fb893db30a3abc0cfc608aacfebb0",
+          "symbol": "MATIC",
+          "amount": 9.450986957393098,
+          "usd": 0.6286080233756389
+        },
+        {
+          "token": "0xa43a7c62d56df036c187e1966c03e2799d8987ed",
+          "symbol": "TruMATIC",
+          "amount": 102.82742214523962,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.6286080233756389
+    },
+    {
+      "pool": "0xdacf5fa19b1f720111609043ac67a9818262850c",
+      "providers": [
+        "0x8023518b2192fb5384dadc596765b3dd1cdfe471"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 7.1629725844171e-05,
+          "usd": 0.11169075515009493
+        },
+        {
+          "token": "0xf1c9acdc66974dfb6decb12aa385b9cd01190e38",
+          "symbol": "osETH",
+          "amount": 0.000244790353178223,
+          "usd": 0.41281502231936273
+        }
+      ],
+      "tvl": 0.5245057774694577
+    },
+    {
+      "pool": "0x3de1b8854ec4f1a6e45fc56b8008abb14eb103fb",
+      "providers": [
+        "0xc7177b6e18c1abd725f5b75792e5f7a3ba5dbc2c"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x0e573ce2736dd9637a0b21058352e1667925c7a8",
+          "symbol": "USDV",
+          "amount": 3.779881,
+          "usd": 0.0
+        },
+        {
+          "token": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+          "symbol": "sDAI",
+          "amount": 0.3589485646874994,
+          "usd": 0.42496715254088285
+        }
+      ],
+      "tvl": 0.42496715254088285
+    },
+    {
+      "pool": "0xdd36fda7329291db8666540186cb36fcf0e36eac",
+      "providers": [
+        "0xc7177b6e18c1abd725f5b75792e5f7a3ba5dbc2c"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+          "symbol": "sDAI",
+          "amount": 0.07069435578576834,
+          "usd": 0.08369661292599206
+        },
+        {
+          "token": "0x865377367054516e17014ccded1e7d814edc9ce4",
+          "symbol": "DOLA",
+          "amount": 0.33102868562834936,
+          "usd": 0.32937321264680314
+        }
+      ],
+      "tvl": 0.4130698255727952
+    },
+    {
+      "pool": "0x386ab93f2efe7270e35b6b3d031aacbbc1bcc8fc",
+      "providers": [
+        "0x746df66bc1bb361b9e8e2a794c299c3427976e6c"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
+          "symbol": "rsETH",
+          "amount": 0.000133690132916559,
+          "usd": 0.22612198274470716
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 7.7506172607333e-05,
+          "usd": 0.12085377746857705
+        }
+      ],
+      "tvl": 0.3469757602132842
+    },
+    {
+      "pool": "0xb91159aa527d4769cb9faf3e4adb760c7e8c8ea7",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768",
+        "0xaae054b9b822554dd1d9d1f48f892b4585d3bbf0"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 6.3033592564266e-05,
+          "usd": 0.12278324174209379
+        },
+        {
+          "token": "0xa35b1b31ce002fbf2058d22f30f95d405200a15b",
+          "symbol": "ETHx",
+          "amount": 0.000125594548024044,
+          "usd": 0.2161923065650374
+        }
+      ],
+      "tvl": 0.33897554830713117
+    },
+    {
+      "pool": "0x264062ca46a1322c2e6464471764089e01f22f19",
+      "providers": [
+        "0xd02011c6c8aee310d0aa42aa98bfe9dca547fcc0"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x865377367054516e17014ccded1e7d814edc9ce4",
+          "symbol": "DOLA",
+          "amount": 0.12148896373198713,
+          "usd": 0.12088139796579805
+        },
+        {
+          "token": "0xb45ad160634c528cc3d2926d9807104fa3157305",
+          "symbol": "sDOLA",
+          "amount": 0.11461556431235669,
+          "usd": 0.16374584894373811
+        }
+      ],
+      "tvl": 0.28462724690953617
+    },
+    {
+      "pool": "0x05ff47afada98a98982113758878f9a8b9fdda0a",
+      "providers": [
+        "0x1a8f81c256aee9c640e14bb0453ce247ea0dfe6f",
+        "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xae78736cd615f374d3085123a210448e74fc6393",
+          "symbol": "rETH",
+          "amount": 0.000103067241191753,
+          "usd": 0.18592596832721794
+        },
+        {
+          "token": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+          "symbol": "weETH",
+          "amount": 4.3510388285484e-05,
+          "usd": 0.07522235802990403
+        }
+      ],
+      "tvl": 0.261148326357122
+    },
+    {
+      "pool": "0x6ae5a7857aad26722cb02cc168e38c52e0e4e45d",
+      "providers": [
+        "0x67560a970ffab46d65cb520dd3c2ff4e684f29c2"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "amount": 0.214394,
+          "usd": 0.2143518774105168
+        },
+        {
+          "token": "0xc4cafefbc3dfea629c589728d648cb6111db3136",
+          "symbol": "TBY-feb1924",
+          "amount": 12.667368,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.2143518774105168
+    },
+    {
+      "pool": "0xbfce47224b4a938865e3e2727dc34e0faa5b1d82",
+      "providers": [
+        "0x2c3b8c5e98a6e89aaaf21deebf5ff9d08c4a9ff7"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 4.195895761886e-05,
+          "usd": 0.06542573779992583
+        },
+        {
+          "token": "0xf1376bcef0f78459c0ed0ba5ddce976f1ddf51f4",
+          "symbol": "uniETH",
+          "amount": 5.6201435352193e-05,
+          "usd": 0.0998043934480993
+        }
+      ],
+      "tvl": 0.16523013124802513
+    },
+    {
+      "pool": "0x793f2d5cd52dfafe7a1a1b0b3988940ba2d6a63d",
+      "providers": [
+        "0xa84c362e57489ce8f4e392e479d32e06779af836"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x4bc3263eb5bb2ef7ad9ab6fb68be80e43b43801f",
+          "symbol": "vETH",
+          "amount": 5.7356065428575e-05,
+          "usd": 0.0
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 8.9921042058383e-05,
+          "usd": 0.14021202752099518
+        }
+      ],
+      "tvl": 0.14021202752099518
+    },
+    {
+      "pool": "0x9001cbbd96f54a658ff4e6e65ab564ded76a5431",
+      "providers": [
+        "0x60d604890feaa0b5460b28a424407c24fe89374a",
+        "0x7311e4bb8a72e7b300c5b8bde4de6cdaa822a5b1"
+      ],
+      "configuredTokens": [
+        0,
+        2,
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x60d604890feaa0b5460b28a424407c24fe89374a",
+          "symbol": "bb-a-WETH",
+          "amount": 5.4560847852902e-05,
+          "usd": 0.0
+        },
+        {
+          "token": "0xbe9895146f7af43049ca1c1ae358b0541ea49704",
+          "symbol": "cbETH",
+          "amount": 5.9065209819439e-05,
+          "usd": 0.1052069479966178
+        }
+      ],
+      "tvl": 0.1052069479966178
+    },
+    {
+      "pool": "0x6a9603e481fb8f2c09804ea9adab49a338855b90",
+      "providers": [
+        "0xd5fd7cee66c6502f38fa2be0ad61f6cfb6449ca3"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xba485b556399123261a5f9c95d413b4f93107407",
+          "symbol": "graviAURA",
+          "amount": 9.7980610745915,
+          "usd": 0.0
+        },
+        {
+          "token": "0xc0c293ce456ff0ed870add98a0828dd4d2903dbf",
+          "symbol": "AURA",
+          "amount": 8.10383108159188,
+          "usd": 0.08663449214966754
+        }
+      ],
+      "tvl": 0.08663449214966754
+    },
+    {
+      "pool": "0xfcf77141908aa22bfeac216123c5feb2531f373e",
+      "providers": [
+        "0x1a8f81c256aee9c640e14bb0453ce247ea0dfe6f",
+        "0x76d7e52af0f4031ab297cc0622cbbb3b782876f4"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x304a2050df259dca35335c90ce983adc5f2dc50c",
+          "symbol": "sWETH",
+          "amount": 0.000868881437097715,
+          "usd": 0.0
+        },
+        {
+          "token": "0xae78736cd615f374d3085123a210448e74fc6393",
+          "symbol": "rETH",
+          "amount": 4.0088570621108e-05,
+          "usd": 0.072316928496384
+        }
+      ],
+      "tvl": 0.072316928496384
+    },
+    {
+      "pool": "0xed0df9cd16d806e8a523805e53cf0c56e6db4d1d",
+      "providers": [
+        "0xc7177b6e18c1abd725f5b75792e5f7a3ba5dbc2c"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+          "symbol": "sDAI",
+          "amount": 0.052595111259455526,
+          "usd": 0.06226851662984275
+        },
+        {
+          "token": "0xd60eea80c83779a8a5bfcdac1f3323548e6bb62d",
+          "symbol": "ShezUSD",
+          "amount": 718939.3897879622,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.06226851662984275
+    },
+    {
+      "pool": "0x7761b6e0daa04e70637d81f1da7d186c205c2ade",
+      "providers": [
+        "0x746df66bc1bb361b9e8e2a794c299c3427976e6c",
+        "0xaae054b9b822554dd1d9d1f48f892b4585d3bbf0"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
+          "symbol": "rsETH",
+          "amount": 8.129498425341e-06,
+          "usd": 0.013750141933102925
+        },
+        {
+          "token": "0xa35b1b31ce002fbf2058d22f30f95d405200a15b",
+          "symbol": "ETHx",
+          "amount": 8.043115246278e-06,
+          "usd": 0.013845024839202174
+        }
+      ],
+      "tvl": 0.0275951667723051
+    },
+    {
+      "pool": "0x50359088f666a9e70dc00b565ecd9f853a572c7c",
+      "providers": [
+        "0x8023518b2192fb5384dadc596765b3dd1cdfe471"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 8.890677577118e-06,
+          "usd": 0.013863050300437992
+        },
+        {
+          "token": "0xf1c9acdc66974dfb6decb12aa385b9cd01190e38",
+          "symbol": "osETH",
+          "amount": 4.139431471666e-06,
+          "usd": 0.006980746884748121
+        }
+      ],
+      "tvl": 0.020843797185186114
+    },
+    {
+      "pool": "0xb54e6aadbf1ac1a3ef2a56e358706f0f8e320a03",
+      "providers": [
+        "0x12589a727aefac3fbe5025f890f1cb97c269bec2"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x4bc3263eb5bb2ef7ad9ab6fb68be80e43b43801f",
+          "symbol": "vETH",
+          "amount": 4.945755339987e-06,
+          "usd": 0.0
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 1.2914826372237e-05,
+          "usd": 0.02013782257502379
+        }
+      ],
+      "tvl": 0.02013782257502379
+    },
+    {
+      "pool": "0xdfe6e7e18f6cc65fa13c8d8966013d4fda74b6ba",
+      "providers": [
+        "0x00f8e64a8651e3479a0b20f46b1d462fe29d6abc",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        0,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 1.4633e-14,
+          "usd": 2.8503645489986044e-11
+        },
+        {
+          "token": "0xe95a203b1a91a908f9b9ce46459d101078c2c3cb",
+          "symbol": "ankrETH",
+          "amount": 8.270689027593e-06,
+          "usd": 0.01596189620543887
+        }
+      ],
+      "tvl": 0.015961896233942514
+    },
+    {
+      "pool": "0x156c02f3f7fef64a3a9d80ccf7085f23cce91d76",
+      "providers": [
+        "0x12589a727aefac3fbe5025f890f1cb97c269bec2"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x4bc3263eb5bb2ef7ad9ab6fb68be80e43b43801f",
+          "symbol": "vETH",
+          "amount": 6.182699869201e-06,
+          "usd": 0.0
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 7.783925825299e-06,
+          "usd": 0.012137315105062902
+        }
+      ],
+      "tvl": 0.012137315105062902
+    },
+    {
+      "pool": "0x402b3983f9069f9bf8bfd12068e550dd9c977a49",
+      "providers": [
+        "0x3e47f17725628fde5330c2310b799545ef40c93e",
+        "0x4e4c0ea425bacc68cd2acbf1cdaa234be9dd8742"
+      ],
+      "configuredTokens": [
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 4.108295771951e-06,
+          "usd": 0.006405980921208423
+        },
+        {
+          "token": "0xcbc632833687dacdcc7dfac96f6c5989381f4b47",
+          "symbol": "ultraETH",
+          "amount": 4.108295771951e-06,
+          "usd": 0.0
+        },
+        {
+          "token": "0xf0a949b935e367a94cdfe0f2a54892c2bc7b2131",
+          "symbol": "ultraETHs",
+          "amount": 4.108295771952e-06,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.006405980921208423
+    },
+    {
+      "pool": "0x51c72451eddfcc08aae540fd36434bb7ba340d33",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768",
+        "0xcc701e2d472dfa2857bf9ae24c263daa39fd2c61"
+      ],
+      "configuredTokens": [
+        0,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x49446a0874197839d15395b908328a74ccc96bc0",
+          "symbol": "mstETH",
+          "amount": 1.422509189178e-06,
+          "usd": 0.002406977496750482
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 1.658853536177e-06,
+          "usd": 0.0032312836134079786
+        }
+      ],
+      "tvl": 0.005638261110158461
+    },
+    {
+      "pool": "0x2e848426aec6dbf2260535a5bea048ed94d9ff3d",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768",
+        "0xde76434352633349f119bce523d092743fef20e9"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 1.477195639534e-06,
+          "usd": 0.002877431888787696
+        },
+        {
+          "token": "0xa2e3356610840701bdf5611a53974510ae27e2e1",
+          "symbol": "wBETH",
+          "amount": 1.43267806104e-06,
+          "usd": 0.0024590628776114515
+        }
+      ],
+      "tvl": 0.005336494766399148
+    },
+    {
+      "pool": "0x63e0d47a6964ad1565345da9bfa66659f4983f02",
+      "providers": [
+        "0x71f80e2cfafa5ec2f0bf12f71fa7ea57c3d0c7af",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 8.96909517934e-07,
+          "usd": 0.0017470915694515832
+        },
+        {
+          "token": "0xd9a442856c234a39a81a089c06451ebaa4306a72",
+          "symbol": "pufETH",
+          "amount": 1.60663783466e-06,
+          "usd": 0.0027222410434396137
+        }
+      ],
+      "tvl": 0.004469332612891197
+    },
+    {
+      "pool": "0x38fe2b73612527eff3c5ac3bf2dcb73784ad9274",
+      "providers": [
+        "0x1acb59d7c5d23c0310451bcd7ba5ae46d18c108c",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 8.74984383362e-07,
+          "usd": 0.0017043835626750835
+        },
+        {
+          "token": "0xf1617882a71467534d14eee865922de1395c9e89",
+          "symbol": "saETH",
+          "amount": 1.016219991894e-06,
+          "usd": 0.0016581958918717456
+        }
+      ],
+      "tvl": 0.003362579454546829
+    },
+    {
+      "pool": "0x35c5c8c7b77942f9d44b535fa590d8b503b2b00c",
+      "providers": [
+        "0xc7177b6e18c1abd725f5b75792e5f7a3ba5dbc2c"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+          "symbol": "sDAI",
+          "amount": 0.000983534365059604,
+          "usd": 0.0011644281093848908
+        },
+        {
+          "token": "0xa48f322f8b3edff967629af79e027628b9dd1298",
+          "symbol": "DUSD",
+          "amount": 0.001200668062529621,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0011644281093848908
+    },
+    {
+      "pool": "0x47a4f5440ab097cf3ec7abeedf1afecc5749a4e2",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 2.77012650859e-07,
+          "usd": 0.0005395934118995568
+        },
+        {
+          "token": "0xfc87753df5ef5c368b5fba8d4c5043b77e8c5b39",
+          "symbol": "aETH",
+          "amount": 2.97377861591e-07,
+          "usd": 0.00046452260474766236
+        }
+      ],
+      "tvl": 0.0010041160166472192
+    },
+    {
+      "pool": "0xdedb11a6a23263469567c2881a9b9f8629ee0041",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768",
+        "0xad4bfafae75ecd3fed5cfad4e4e9847cd47a1879"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x6733f0283711f225a447e759d859a70b0c0fd2bc",
+          "symbol": "svETH",
+          "amount": 1.44389655467e-07,
+          "usd": 0.0002828512088907934
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 1.25145840582e-07,
+          "usd": 0.00024377179488113422
+        }
+      ],
+      "tvl": 0.0005266230037719276
+    },
+    {
+      "pool": "0x2ba7aa2213fa2c909cd9e46fed5a0059542b36b0",
+      "providers": [
+        "0xa13a9247ea42d743238089903570127dda72fe44"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x0000000000085d4780b73119b644ae5ecd22b376",
+          "symbol": "TUSD",
+          "amount": 0.000414101427485347,
+          "usd": 0.0004136305726905334
+        },
+        {
+          "token": "0xa13a9247ea42d743238089903570127dda72fe44",
+          "symbol": "bb-a-USD",
+          "amount": 0.0011700462337806,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0004136305726905334
+    },
+    {
+      "pool": "0xe3e0022d25194431a98e8bf5034d2617c96e1d44",
+      "providers": [
+        "0x343281bb5029c4b698fe736d800115ac64d5de39",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 2.10237472184e-07,
+          "usd": 0.0004095219282336868
+        },
+        {
+          "token": "0x7fa768e035f956c41d6aeaa3bd857e7e5141cad5",
+          "symbol": "InstETH",
+          "amount": 2.09350207821e-07,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0004095219282336868
+    },
+    {
+      "pool": "0x6aa5a6b9257ca6e18b2da94e1a5fbe57ce2947ca",
+      "providers": [
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768",
+        "0xc29783738a475112cafe58433dd9d19f3a406619"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 2.05700129563e-07,
+          "usd": 0.0004006836308554603
+        },
+        {
+          "token": "0xf073bac22dab7faf4a3dd6c6189a70d54110525c",
+          "symbol": "InETH",
+          "amount": 2.13993911165e-07,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0004006836308554603
+    },
+    {
+      "pool": "0x37b18b10ce5635a84834b26095a0ae5639dcb752",
+      "providers": [
+        "0xaae054b9b822554dd1d9d1f48f892b4585d3bbf0"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xa35b1b31ce002fbf2058d22f30f95d405200a15b",
+          "symbol": "ETHx",
+          "amount": 3.1827e-14,
+          "usd": 5.478543972886613e-11
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 3.7139024261e-08,
+          "usd": 5.7910115058556296e-05
+        }
+      ],
+      "tvl": 5.7910169843996024e-05
+    },
+    {
+      "pool": "0x40c806394d03d350420d13cd7d1de1c806f34956",
+      "providers": [
+        "0xa6aed7922366611953546014a3f9e93f058756a2"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x93ef1ea305d11a9b2a3ebb9bb4fcc34695292e7d",
+          "symbol": "qETH",
+          "amount": 1.5685e-14,
+          "usd": 0.0
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 1.4147201364e-08,
+          "usd": 2.205943949922569e-05
+        }
+      ],
+      "tvl": 2.205943949922569e-05
+    },
+    {
+      "pool": "0x623729861bc3837c503708f995b93d317c3c1d7c",
+      "providers": [
+        "0x67560a970ffab46d65cb520dd3c2ff4e684f29c2"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "amount": 1e-06,
+          "usd": 9.998035272e-07
+        },
+        {
+          "token": "0xc4cafefbc3dfea629c589728d648cb6111db3136",
+          "symbol": "TBY-feb1924",
+          "amount": 1e-06,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 9.998035272e-07
+    },
+    {
+      "pool": "0xd7edb56f63b2a0191742aea32df1f98ca81ed9c6",
+      "providers": [
+        "0x3fcb7085b8f2f473f80bf6d879cae99ea4de9344",
+        "0x72d07d7dca67b8a406ad1ec34ce969c90bfee768"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x3fcb7085b8f2f473f80bf6d879cae99ea4de9344",
+          "symbol": "bb-ma3-weth",
+          "amount": 4.61814e-13,
+          "usd": 0.0
+        },
+        {
+          "token": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "symbol": "wstETH",
+          "amount": 4.75195e-13,
+          "usd": 9.25633145535018e-10
+        }
+      ],
+      "tvl": 9.25633145535018e-10
+    },
+    {
+      "pool": "0x481c5fc05d63a58aa2f0f2aa417c021b5d419cb2",
+      "providers": [
+        "0x1a8f81c256aee9c640e14bb0453ce247ea0dfe6f",
+        "0x60d604890feaa0b5460b28a424407c24fe89374a"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x60d604890feaa0b5460b28a424407c24fe89374a",
+          "symbol": "bb-a-WETH",
+          "amount": 6.0833e-13,
+          "usd": 0.0
+        },
+        {
+          "token": "0xae78736cd615f374d3085123a210448e74fc6393",
+          "symbol": "rETH",
+          "amount": 3.63565e-13,
+          "usd": 6.558453868880089e-10
+        }
+      ],
+      "tvl": 6.558453868880089e-10
+    },
+    {
+      "pool": "0xe8c56405bc405840154d9b572927f4197d110de1",
+      "providers": [
+        "0x1a8f81c256aee9c640e14bb0453ce247ea0dfe6f",
+        "0xbb6881874825e60e1160416d6c426eae65f2459e"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xae78736cd615f374d3085123a210448e74fc6393",
+          "symbol": "rETH",
+          "amount": 2.09818e-13,
+          "usd": 3.78496740296971e-10
+        },
+        {
+          "token": "0xbb6881874825e60e1160416d6c426eae65f2459e",
+          "symbol": "bb-a-WETH",
+          "amount": 7.75057e-13,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 3.78496740296971e-10
+    },
+    {
+      "pool": "0xf57c794f42da72b38c8f610ff3b5e8502e48cbde",
+      "providers": [
+        "0xfebb0bbf162e64fb9d0dfe186e517d84c395f016"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x865377367054516e17014ccded1e7d814edc9ce4",
+          "symbol": "DOLA",
+          "amount": 6.8077e-13,
+          "usd": 6.773654722639581e-13
+        },
+        {
+          "token": "0xfebb0bbf162e64fb9d0dfe186e517d84c395f016",
+          "symbol": "bb-a-USD",
+          "amount": 3.22007e-13,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 6.773654722639581e-13
+    },
+    {
+      "pool": "0x133d241f225750d2c92948e464a5a80111920331",
+      "providers": [
+        "0x50cf90b954958480b8df7958a9e965752f627124"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x50cf90b954958480b8df7958a9e965752f627124",
+          "symbol": "bb-euler-USD-BPT",
+          "amount": 1.5875097203e-08,
+          "usd": 0.0
+        },
+        {
+          "token": "0x865377367054516e17014ccded1e7d814edc9ce4",
+          "symbol": "DOLA",
+          "amount": 6.7781e-14,
+          "usd": 6.744202752107664e-14
+        }
+      ],
+      "tvl": 6.744202752107664e-14
+    },
+    {
+      "pool": "0x9b532ab955417afd0d012eb9f7389457cd0ea712",
+      "providers": [
+        "0x2f4eb100552ef93840d5adc30560e5513dfffacb",
+        "0x82698aecc9e28e9bb27608bd52cf57f704bd1b83",
+        "0xae37d54ae477268b9997d4161b96b8200755935c"
+      ],
+      "configuredTokens": [
+        0,
+        1,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x2f4eb100552ef93840d5adc30560e5513dfffacb",
+          "symbol": "bb-a-USDT",
+          "amount": 103.45857662243328,
+          "usd": 0.0
+        },
+        {
+          "token": "0x82698aecc9e28e9bb27608bd52cf57f704bd1b83",
+          "symbol": "bb-a-USDC",
+          "amount": 220.94592488026635,
+          "usd": 0.0
+        },
+        {
+          "token": "0xae37d54ae477268b9997d4161b96b8200755935c",
+          "symbol": "bb-a-DAI",
+          "amount": 212.02404173046878,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xa13a9247ea42d743238089903570127dda72fe44",
+      "providers": [
+        "0x2f4eb100552ef93840d5adc30560e5513dfffacb",
+        "0x82698aecc9e28e9bb27608bd52cf57f704bd1b83",
+        "0xae37d54ae477268b9997d4161b96b8200755935c"
+      ],
+      "configuredTokens": [
+        0,
+        1,
+        3,
+        0,
+        1,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x2f4eb100552ef93840d5adc30560e5513dfffacb",
+          "symbol": "bb-a-USDT",
+          "amount": 48.72312701076513,
+          "usd": 0.0
+        },
+        {
+          "token": "0x82698aecc9e28e9bb27608bd52cf57f704bd1b83",
+          "symbol": "bb-a-USDC",
+          "amount": 1618.1709289232329,
+          "usd": 0.0
+        },
+        {
+          "token": "0xae37d54ae477268b9997d4161b96b8200755935c",
+          "symbol": "bb-a-DAI",
+          "amount": 86.8494974531694,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xac976bb42cb0c85635644e8c7c74d0e0286aa61c",
+      "providers": [
+        "0xa13a9247ea42d743238089903570127dda72fe44"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x586aa273f262909eef8fa02d90ab65f5015e0516",
+          "symbol": "FIAT",
+          "amount": 7.20716e-13,
+          "usd": 0.0
+        },
+        {
+          "token": "0xa13a9247ea42d743238089903570127dda72fe44",
+          "symbol": "bb-a-USD",
+          "amount": 2.79611e-13,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x9fb771d530b0ceba5160f7bfe2dd1e8b8aa13403",
+      "providers": [
+        "0x6a1eb2e9b45e772f55bd9a34659a04b6f75da687",
+        "0x82698aecc9e28e9bb27608bd52cf57f704bd1b83"
+      ],
+      "configuredTokens": [
+        0,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x6a1eb2e9b45e772f55bd9a34659a04b6f75da687",
+          "symbol": "bb-a-FRAX",
+          "amount": 0.0,
+          "usd": 0.0
+        },
+        {
+          "token": "0x82698aecc9e28e9bb27608bd52cf57f704bd1b83",
+          "symbol": "bb-a-USDC",
+          "amount": 0.0,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x4c8d2e60863e8d7e1033eda2b3d84e92a6418020",
+      "providers": [
+        "0x6a1eb2e9b45e772f55bd9a34659a04b6f75da687",
+        "0x82698aecc9e28e9bb27608bd52cf57f704bd1b83"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x6a1eb2e9b45e772f55bd9a34659a04b6f75da687",
+          "symbol": "bb-a-FRAX",
+          "amount": 6.0,
+          "usd": 0.0
+        },
+        {
+          "token": "0x82698aecc9e28e9bb27608bd52cf57f704bd1b83",
+          "symbol": "bb-a-USDC",
+          "amount": 13.98441142986773,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x53bc3cba3832ebecbfa002c12023f8ab1aa3a3a0",
+      "providers": [
+        "0x454ed96955d04d2f5cdd05e0fd1c77975bfe5307",
+        "0xa13a9247ea42d743238089903570127dda72fe44"
+      ],
+      "configuredTokens": [
+        0,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x454ed96955d04d2f5cdd05e0fd1c77975bfe5307",
+          "symbol": "bb-a-TUSD",
+          "amount": 9.93222613843615,
+          "usd": 0.0
+        },
+        {
+          "token": "0xa13a9247ea42d743238089903570127dda72fe44",
+          "symbol": "bb-a-USD",
+          "amount": 10.067534331245781,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x50cf90b954958480b8df7958a9e965752f627124",
+      "providers": [
+        "0x3c640f0d3036ad85afa2d5a9e32be651657b874f",
+        "0xd4e7c1f3da1144c9e2cfd1b015eda7652b4a4399",
+        "0xeb486af868aeb3b6e53066abc9623b1041b42bc0"
+      ],
+      "configuredTokens": [
+        0,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x3c640f0d3036ad85afa2d5a9e32be651657b874f",
+          "symbol": "bb-e-USDT",
+          "amount": 4114.810065240711,
+          "usd": 0.0
+        },
+        {
+          "token": "0xd4e7c1f3da1144c9e2cfd1b015eda7652b4a4399",
+          "symbol": "bb-e-USDC",
+          "amount": 34884.60837227494,
+          "usd": 0.0
+        },
+        {
+          "token": "0xeb486af868aeb3b6e53066abc9623b1041b42bc0",
+          "symbol": "bb-e-DAI",
+          "amount": 31342.948232905896,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x3dbb8d974b82e82ce79c20c0f5995f4f1f533ede",
+      "providers": [
+        "0x50cf90b954958480b8df7958a9e965752f627124"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x50cf90b954958480b8df7958a9e965752f627124",
+          "symbol": "bb-euler-USD-BPT",
+          "amount": 818.382856965993,
+          "usd": 0.0
+        },
+        {
+          "token": "0xc56c2b7e71b54d38aab6d52e94a04cbfa8f604fa",
+          "symbol": "ZUSD",
+          "amount": 0.001786,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x00c2a4be503869fa751c2dbcb7156cc970b5a8da",
+      "providers": [
+        "0xd4e7c1f3da1144c9e2cfd1b015eda7652b4a4399",
+        "0xf71d0774b214c4cf51e33eb3d30ef98132e4dbaa"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xd4e7c1f3da1144c9e2cfd1b015eda7652b4a4399",
+          "symbol": "bb-e-USDC",
+          "amount": 6.999791779383985,
+          "usd": 0.0
+        },
+        {
+          "token": "0xf71d0774b214c4cf51e33eb3d30ef98132e4dbaa",
+          "symbol": "bb-e-FRAX",
+          "amount": 3.0,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x483006684f422a9448023b2382615c57c5ecf18f",
+      "providers": [
+        "0x3bb22fc9033b802f2ac47c18885f63476f158afc",
+        "0x50cf90b954958480b8df7958a9e965752f627124"
+      ],
+      "configuredTokens": [
+        0,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x3bb22fc9033b802f2ac47c18885f63476f158afc",
+          "symbol": "bb-a-TUSD",
+          "amount": 19.676212368228448,
+          "usd": 0.0
+        },
+        {
+          "token": "0x50cf90b954958480b8df7958a9e965752f627124",
+          "symbol": "bb-euler-USD-BPT",
+          "amount": 9.450475009138522,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x60683b05e9a39e3509d8fdb9c959f23170f8a0fa",
+      "providers": [
+        "0x2ff1a9dbdacd55297452cfd8a4d94724bc22a5f7",
+        "0xbc0f2372008005471874e426e86ccfae7b4de79d",
+        "0xdba274b4d04097b90a72b62467d828cefd708037"
+      ],
+      "configuredTokens": [
+        0,
+        2,
+        3,
+        0,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x2ff1a9dbdacd55297452cfd8a4d94724bc22a5f7",
+          "symbol": "bb-i-USDT",
+          "amount": 5.505459663849135,
+          "usd": 0.0
+        },
+        {
+          "token": "0xbc0f2372008005471874e426e86ccfae7b4de79d",
+          "symbol": "bb-i-USDC",
+          "amount": 35.40291180088437,
+          "usd": 0.0
+        },
+        {
+          "token": "0xdba274b4d04097b90a72b62467d828cefd708037",
+          "symbol": "bb-i-DAI",
+          "amount": 7.819408083218772,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x20b156776114e8a801e9767d90c6ccccc8adf398",
+      "providers": [
+        "0x8e6ec57a822c2f527f2df7c7d7d361df3e7530a1",
+        "0x9b1c8407a360443a9e5eca004713e4088fab8ac0",
+        "0xd6e355036f41dc261b3f1ed3bbc6003e87aadb4f"
+      ],
+      "configuredTokens": [
+        1,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x8e6ec57a822c2f527f2df7c7d7d361df3e7530a1",
+          "symbol": "bb-yv-DAI",
+          "amount": 2.803220318341055,
+          "usd": 0.0
+        },
+        {
+          "token": "0x9b1c8407a360443a9e5eca004713e4088fab8ac0",
+          "symbol": "bb-yv-USDC",
+          "amount": 3.196796,
+          "usd": 0.0
+        },
+        {
+          "token": "0xd6e355036f41dc261b3f1ed3bbc6003e87aadb4f",
+          "symbol": "bb-yv-USDT",
+          "amount": 3.0,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x99c88ad7dc566616548adde8ed3effa730eb6c34",
+      "providers": [
+        "0x4a82b580365cff9b146281ab72500957a849abdc",
+        "0xe03af00fabe8401560c1ff7d242d622a5b601573"
+      ],
+      "configuredTokens": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x4a82b580365cff9b146281ab72500957a849abdc",
+          "symbol": "bb-g-USDC",
+          "amount": 0.5826485229730858,
+          "usd": 0.0
+        },
+        {
+          "token": "0xe03af00fabe8401560c1ff7d242d622a5b601573",
+          "symbol": "bb-g-DAI",
+          "amount": 152.64344562757,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x779d01f939d78a918a3de18cc236ee89221dfd4e",
+      "providers": [
+        "0xbfa413a2ff0f20456d57b643746133f54bfe0cd2",
+        "0xdc063deafce952160ec112fa382ac206305657e6",
+        "0xfd11ccdbdb7ab91cb9427a6d6bf570c95876d195"
+      ],
+      "configuredTokens": [
+        1,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0xbfa413a2ff0f20456d57b643746133f54bfe0cd2",
+          "symbol": "bb-s-USDC",
+          "amount": 1.1176834741716823,
+          "usd": 0.0
+        },
+        {
+          "token": "0xdc063deafce952160ec112fa382ac206305657e6",
+          "symbol": "bb-s-USDT",
+          "amount": 3.0,
+          "usd": 0.0
+        },
+        {
+          "token": "0xfd11ccdbdb7ab91cb9427a6d6bf570c95876d195",
+          "symbol": "bb-s-DAI",
+          "amount": 624.5397870457066,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xcaa052584b462198a5a9356c28bce0634d65f65c",
+      "providers": [
+        "0x159cb00338fb63f263fd6f621df619cef71da954",
+        "0x335d1709d4da9aca59d16328db5cd4ea66bfe06b",
+        "0x7337224d59cb16c2dc6938cd45a7b2c60c865d6a"
+      ],
+      "configuredTokens": [
+        0,
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x159cb00338fb63f263fd6f621df619cef71da954",
+          "symbol": "bb-ma2-USDC",
+          "amount": 21239253523.81028,
+          "usd": 0.0
+        },
+        {
+          "token": "0x335d1709d4da9aca59d16328db5cd4ea66bfe06b",
+          "symbol": "bb-ma2-DAI",
+          "amount": 8249.197143144644,
+          "usd": 0.0
+        },
+        {
+          "token": "0x7337224d59cb16c2dc6938cd45a7b2c60c865d6a",
+          "symbol": "bb-ma2-USDT",
+          "amount": 18.895641816038342,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xfebb0bbf162e64fb9d0dfe186e517d84c395f016",
+      "providers": [
+        "0x6667c6fa9f2b3fc1cc8d85320b62703d938e4385",
+        "0xa1697f9af0875b63ddc472d6eebada8c1fab8568",
+        "0xcbfa4532d8b2ade2c261d3dd5ef2a2284f792692"
+      ],
+      "configuredTokens": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x6667c6fa9f2b3fc1cc8d85320b62703d938e4385",
+          "symbol": "bb-a-DAI",
+          "amount": 4703.146046029259,
+          "usd": 0.0
+        },
+        {
+          "token": "0xa1697f9af0875b63ddc472d6eebada8c1fab8568",
+          "symbol": "bb-a-USDT",
+          "amount": 11402.559374409033,
+          "usd": 0.0
+        },
+        {
+          "token": "0xcbfa4532d8b2ade2c261d3dd5ef2a2284f792692",
+          "symbol": "bb-a-USDC",
+          "amount": 4947.114657425135,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x04248aabca09e9a1a3d5129a7ba05b7f17de7684",
+      "providers": [
+        "0x60d604890feaa0b5460b28a424407c24fe89374a",
+        "0xa6aed7922366611953546014a3f9e93f058756a2"
+      ],
+      "configuredTokens": [
+        1,
+        2,
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x60d604890feaa0b5460b28a424407c24fe89374a",
+          "symbol": "bb-a-WETH",
+          "amount": 0.05093757580452312,
+          "usd": 0.0
+        },
+        {
+          "token": "0x93ef1ea305d11a9b2a3ebb9bb4fcc34695292e7d",
+          "symbol": "qETH",
+          "amount": 0.05009106821637484,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xc5afabc9964316f9b87b839fd382109b24cd571d",
+      "providers": [
+        "0x79c58f70905f734641735bc61e45c19dd9ad60bc"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x79c58f70905f734641735bc61e45c19dd9ad60bc",
+          "symbol": "USDC-DAI-USDT",
+          "amount": 0.0,
+          "usd": 0.0
+        },
+        {
+          "token": "0xb40b6608b2743e691c9b54ddbdee7bf03cd79f1c",
+          "symbol": "UZD",
+          "amount": 0.0,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xec3626fee40ef95e7c0cbb1d495c8b67b34d3983",
+      "providers": [
+        "0xfebb0bbf162e64fb9d0dfe186e517d84c395f016"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xb40b6608b2743e691c9b54ddbdee7bf03cd79f1c",
+          "symbol": "UZD",
+          "amount": 945.8443969851118,
+          "usd": 0.0
+        },
+        {
+          "token": "0xfebb0bbf162e64fb9d0dfe186e517d84c395f016",
+          "symbol": "bb-a-USD",
+          "amount": 0.11166630419967168,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x0bbc7b78ff8453c40718e290b33f1d00ee67274e",
+      "providers": [
+        "0x6a20d9443a1030c31f10481e6406486103b19020"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x1a44e35d5451e0b78621a1b3e7a53dfaa306b1d0",
+          "symbol": "B-baoETH-ETH-BPT",
+          "amount": 0.001376498299660241,
+          "usd": 0.0
+        },
+        {
+          "token": "0xa1e3f062ce5825c1e19207cd93cefdad82a8a631",
+          "symbol": "bETH",
+          "amount": 0.002792988885300475,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xbf2ef8bdc2fc0f3203b3a01778e3ec5009aeef33",
+      "providers": [
+        "0x2b218683178d029bab6c9789b1073aa6c96e5176"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x183015a9ba6ff60230fdeadc3f43b3d788b13e21",
+          "symbol": "R",
+          "amount": 10.75753802544074,
+          "usd": 0.0
+        },
+        {
+          "token": "0x2b218683178d029bab6c9789b1073aa6c96e5176",
+          "symbol": "bb-s-DAI",
+          "amount": 1.2145362421134311,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xc443c15033fcb6cf72cc24f1bda0db070ddd9786",
+      "providers": [
+        "0xc50d4347209f285247bda8a09fc1c12ce42031c3",
+        "0xcfae6e251369467f465f13836ac8135bd42f8a56",
+        "0xfa24a90a3f2bbe5feea92b95cd0d14ce709649f9"
+      ],
+      "configuredTokens": [
+        1,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0xc50d4347209f285247bda8a09fc1c12ce42031c3",
+          "symbol": "bb-a-USDC",
+          "amount": 40.89879947979619,
+          "usd": 0.0
+        },
+        {
+          "token": "0xcfae6e251369467f465f13836ac8135bd42f8a56",
+          "symbol": "bb-a-USDT",
+          "amount": 96.04380187526081,
+          "usd": 0.0
+        },
+        {
+          "token": "0xfa24a90a3f2bbe5feea92b95cd0d14ce709649f9",
+          "symbol": "bb-a-DAI",
+          "amount": 29.663011490936803,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x9b692f571b256140a39a34676bffa30634c586e1",
+      "providers": [
+        "0x2ff1a9dbdacd55297452cfd8a4d94724bc22a5f7",
+        "0xbc0f2372008005471874e426e86ccfae7b4de79d",
+        "0xdba274b4d04097b90a72b62467d828cefd708037"
+      ],
+      "configuredTokens": [
+        0,
+        2,
+        3
+      ],
+      "assets": [
+        {
+          "token": "0x2ff1a9dbdacd55297452cfd8a4d94724bc22a5f7",
+          "symbol": "bb-i-USDT",
+          "amount": 0.004052767693184024,
+          "usd": 0.0
+        },
+        {
+          "token": "0xbc0f2372008005471874e426e86ccfae7b4de79d",
+          "symbol": "bb-i-USDC",
+          "amount": 6.824740735020745,
+          "usd": 0.0
+        },
+        {
+          "token": "0xdba274b4d04097b90a72b62467d828cefd708037",
+          "symbol": "bb-i-DAI",
+          "amount": 24.581037877804288,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x1bd2f176a812e312077bca87e37c08432bb09f3e",
+      "providers": [
+        "0xa6aed7922366611953546014a3f9e93f058756a2",
+        "0xbb6881874825e60e1160416d6c426eae65f2459e"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x93ef1ea305d11a9b2a3ebb9bb4fcc34695292e7d",
+          "symbol": "qETH",
+          "amount": 0.004110870084821494,
+          "usd": 0.0
+        },
+        {
+          "token": "0xbb6881874825e60e1160416d6c426eae65f2459e",
+          "symbol": "bb-a-WETH",
+          "amount": 0.00331563061537153,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xe2d16b0a39f3fbb4389a0e8f1efcbecfb3d1e6e1",
+      "providers": [
+        "0xc443c15033fcb6cf72cc24f1bda0db070ddd9786"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xa48f322f8b3edff967629af79e027628b9dd1298",
+          "symbol": "DUSD",
+          "amount": 4.5e-13,
+          "usd": 0.0
+        },
+        {
+          "token": "0xc443c15033fcb6cf72cc24f1bda0db070ddd9786",
+          "symbol": "bb-a-USD",
+          "amount": 5.5003e-13,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xd5d99b7e9697ba8bb1da48f07ba81900c7572cea",
+      "providers": [
+        "0x79c58f70905f734641735bc61e45c19dd9ad60bc"
+      ],
+      "configuredTokens": [
+        0
+      ],
+      "assets": [
+        {
+          "token": "0x79c58f70905f734641735bc61e45c19dd9ad60bc",
+          "symbol": "USDC-DAI-USDT",
+          "amount": 0.000257638178063705,
+          "usd": 0.0
+        },
+        {
+          "token": "0xa48f322f8b3edff967629af79e027628b9dd1298",
+          "symbol": "DUSD",
+          "amount": 0.000295821427262666,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x31122d87e415cfaa59e1dde0609322ea45b07b15",
+      "providers": [
+        "0xd2c59781f1db84080a0592ce83fe265642a4a8eb"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x80ac24aa929eaf5013f6436cda2a7ba190f5cc0b",
+          "symbol": "syrupUSDC",
+          "amount": 0.0,
+          "usd": 0.0
+        },
+        {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "symbol": "USDC",
+          "amount": 0.0,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x08540c048e255427a77b9b48e851b704a15f3ffc",
+      "providers": [
+        "0xc7177b6e18c1abd725f5b75792e5f7a3ba5dbc2c"
+      ],
+      "configuredTokens": [
+        2
+      ],
+      "assets": [
+        {
+          "token": "0x7945b0a6674b175695e5d1d08ae1e6f13744abb0",
+          "symbol": "BaoUSD",
+          "amount": 0.0,
+          "usd": 0.0
+        },
+        {
+          "token": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+          "symbol": "sDAI",
+          "amount": 0.0,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x86d1563bab6e5efa163433fb74d9fb57d7ef38f5",
+      "providers": [
+        "0x387dbc0fb00b26fb085aa658527d5be98302c84c"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xbf5495efe5db9ce00f80364c8b423567e58d2110",
+          "symbol": "ezETH",
+          "amount": 0.0,
+          "usd": 0.0
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.0,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xa0d8a1729ec666ac776d9b7727cd6a520a96e206",
+      "providers": [
+        "0x746df66bc1bb361b9e8e2a794c299c3427976e6c"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
+          "symbol": "rsETH",
+          "amount": 0.0,
+          "usd": 0.0
+        },
+        {
+          "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "symbol": "WETH",
+          "amount": 0.0,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0x5ca4a252bef692bd1ad63954e19995112b2d86b2",
+      "providers": [
+        "0x746df66bc1bb361b9e8e2a794c299c3427976e6c",
+        "0xc276db339e551ecbe0ac323a7c4a5c6ca61813fe"
+      ],
+      "configuredTokens": [
+        1,
+        2
+      ],
+      "assets": [
+        {
+          "token": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
+          "symbol": "rsETH",
+          "amount": 0.0,
+          "usd": 0.0
+        },
+        {
+          "token": "0xe1b4d34e8754600962cd944b535180bd758e6c2e",
+          "symbol": "agETH",
+          "amount": 0.0,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    },
+    {
+      "pool": "0xfe6517a5c3defc09bee9b52546dad91526a2836b",
+      "providers": [
+        "0x479306411084bd75b8ce9dd488e64f212b8336b2"
+      ],
+      "configuredTokens": [
+        1
+      ],
+      "assets": [
+        {
+          "token": "0x786f4782d1a5c602ea30bc4a95154110b9e231ea",
+          "symbol": "ShezBTC",
+          "amount": 3.16665052e-10,
+          "usd": 0.0
+        },
+        {
+          "token": "0xdf217efd8f3ecb5e837aedf203c28c1f06854017",
+          "symbol": "stBTC",
+          "amount": 1.09298391918e-07,
+          "usd": 0.0
+        }
+      ],
+      "tvl": 0.0
+    }
+  ],
+  "evidence": {
+    "source": "Ethereum read-only JSON-RPC via publicnode",
+    "block_tag": "0x1953e3a",
+    "balance_reads": "Vault.getPoolTokens(poolId) for every distinct TokenRateProviderSet recipient pool",
+    "price_source": "DeFiLlama coins.llama.fi token prices, fetched during scan; not pinned to the Ethereum block",
+    "coverage": "All TokenRateProviderSet logs from Balancer V2 deployment era through block 26558010. Log query was split into bounded block ranges."
+  }
+}

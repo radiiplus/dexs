@@ -1,0 +1,69 @@
+{
+  "block_number": 26558155,
+  "block_hex": "0x1953ecb",
+  "path": [
+    "crvUSD",
+    "scrvUSD via convertToShares preview",
+    "Curve SaveDola coin 0 scrvUSD to coin 1 sDOLA",
+    "sDOLA convertToAssets preview",
+    "Curve crvUSD/DOLA coin 0 DOLA to coin 1 crvUSD"
+  ],
+  "addresses": {
+    "scrvUSD": "0x0655977FEb2f289A4aB78af67BAB0d17aAb84367",
+    "sDOLA": "0xb45ad160634c528Cc3D2926d9807104FA3157305",
+    "SaveDola": "0x76A962BA6770068bCF454D34dDE17175611e6637",
+    "crvUSD-DOLA": "0x8272E1A3dBef607C04AA6e5BD3a1A134c8ac063B"
+  },
+  "quotes": [
+    {
+      "input_crvUSD": 100,
+      "scrvUSD_shares": 89.47307433034351,
+      "sDOLA_out": 69.82851882507585,
+      "DOLA_out": 100.16577559330719,
+      "crvUSD_out": 99.863860796288,
+      "gross_delta": -0.1361392037120055
+    },
+    {
+      "input_crvUSD": 500,
+      "scrvUSD_shares": 447.3653716517176,
+      "sDOLA_out": 349.14243847148975,
+      "DOLA_out": 500.8286546882419,
+      "crvUSD_out": 497.91198109286245,
+      "gross_delta": -2.0880189071375526
+    },
+    {
+      "input_crvUSD": 1000,
+      "scrvUSD_shares": 894.7307433034352,
+      "sDOLA_out": 698.2844879593049,
+      "DOLA_out": 1001.6567513974213,
+      "crvUSD_out": 978.542551275239,
+      "gross_delta": -21.45744872476098
+    },
+    {
+      "input_crvUSD": 2000,
+      "scrvUSD_shares": 1789.4614866068705,
+      "sDOLA_out": 1396.5674213620641,
+      "DOLA_out": 2003.3112728554895,
+      "crvUSD_out": 1158.6627768980302,
+      "gross_delta": -841.3372231019698
+    },
+    {
+      "input_crvUSD": 5000,
+      "scrvUSD_shares": 4473.653716517176,
+      "sDOLA_out": 3491.406917542131,
+      "DOLA_out": 5008.261491032215,
+      "crvUSD_out": 1162.8928374508262,
+      "gross_delta": -3837.107162549174
+    },
+    {
+      "input_crvUSD": 10000,
+      "scrvUSD_shares": 8947.307433034352,
+      "sDOLA_out": 6982.775211842689,
+      "DOLA_out": 10016.467578813537,
+      "crvUSD_out": 1163.3369103320435,
+      "gross_delta": -8836.663089667956
+    }
+  ],
+  "basis": "on-chain view calls pinned to block; ERC-4626 conversion preview used; no tx simulation or transactions",
+  "discovery": "Curve API factory-stable-ng returned SaveDola with ~7.3m USD TVL; factory-crvusd returned crvUSD/DOLA pool ~2.9k USD API TVL"
+}

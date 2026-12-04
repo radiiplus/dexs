@@ -1,0 +1,114 @@
+{
+  "chain": "ethereum",
+  "block_number": 26557593,
+  "block_hash": "0x65cc118aebe83c976d8791b631a9f068df2a8802cb6a48f75df9a770fbc4a0cc",
+  "block_timestamp_utc": "2026-12-04T15:09:35+00:00",
+  "market_id": "0x1cfdc0154ae6b9f1887a8250f2582d55606e1a2008e65108fb83dd50a928593e",
+  "market_params": {
+    "loan_token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "collateral_token": "0x29fD7180E5cCEd14Ad148c7997e6B6857a8BE86e",
+    "oracle": "0x89C3Dd5E0c78136EfE412e57CC05A7835EF9F501",
+    "irm": "0x870aC11D48B15DB9a138Cf899d20F13F79Ba00BC",
+    "lltv": 0.86
+  },
+  "oracle_price_raw_1e36": "1000000722509110994000000000000000000",
+  "market_state_stored_raw": {
+    "total_supply_assets": "19322571820189",
+    "total_supply_shares": "425038584188681069",
+    "total_borrow_assets": "19322411234938",
+    "total_borrow_shares": "423638291989263208",
+    "last_update": 1791488015
+  },
+  "interest_accrual_before_liquidate": {
+    "borrow_rate_per_second_wad": "253662523920",
+    "elapsed_seconds": 4908960,
+    "taylor_compounded_interest_factor_wad": "2342304678103404588",
+    "interest_usdc_est": 45258974.227833,
+    "total_borrow_assets_after_accrue_usdc_est": 64581385.462771
+  },
+  "borrowers_active": [
+    {
+      "borrower": "0xb47f11484e19f1914d32fd393b17671221c10f1f",
+      "borrow_shares_raw": "980000000000",
+      "collateral_pt_raw": "1500000",
+      "collateral_pt": 1.5,
+      "stored_debt_usdc_est": 44.698422,
+      "accrued_debt_at_liquidate_usdc_est": 149.395744,
+      "health_factor_after_accrual_est": 0.008634790372855288,
+      "max_repay_if_seizing_all_collateral_usdc_est": 1.4370010382455922,
+      "currently_liquidatable_by_morpho_health_check": true
+    },
+    {
+      "borrower": "0xddd1a9c78c62ac90a460e19d8de9d9122cf54a0b",
+      "borrow_shares_raw": "29554790616148996",
+      "collateral_pt_raw": "37409713683",
+      "collateral_pt": 37409.713683,
+      "stored_debt_usdc_est": 1348012.748249,
+      "accrued_debt_at_liquidate_usdc_est": 4505469.314614,
+      "health_factor_after_accrual_est": 0.0071407382373782835,
+      "max_repay_if_seizing_all_collateral_usdc_est": 35838.5316019609,
+      "currently_liquidatable_by_morpho_health_check": true
+    },
+    {
+      "borrower": "0x971b34b997843b82051b3e781d6a6d5a21bbdda0",
+      "borrow_shares_raw": "112501334752423292",
+      "collateral_pt_raw": "142189875374",
+      "collateral_pt": 142189.875374,
+      "stored_debt_usdc_est": 5131257.243906,
+      "accrued_debt_at_liquidate_usdc_est": 17150225.090858,
+      "health_factor_after_accrual_est": 0.007130132725640835,
+      "max_repay_if_seizing_all_collateral_usdc_est": 136217.99902696625,
+      "currently_liquidatable_by_morpho_health_check": true
+    },
+    {
+      "borrower": "0x774a9d67975c2bd5aa52dd89873a2be0c607f888",
+      "borrow_shares_raw": "242244365587448115",
+      "collateral_pt_raw": "292169509722",
+      "collateral_pt": 292169.509722,
+      "stored_debt_usdc_est": 11048919.183505,
+      "accrued_debt_at_liquidate_usdc_est": 36928854.275015,
+      "health_factor_after_accrual_est": 0.00680405511721314,
+      "max_repay_if_seizing_all_collateral_usdc_est": 279898.59254281316,
+      "currently_liquidatable_by_morpho_health_check": true
+    },
+    {
+      "borrower": "0x2b9ad8b3d8b302d5874a0e6b58ac15ce7435eb7b",
+      "borrow_shares_raw": "39078012172081099",
+      "collateral_pt_raw": "50314475436",
+      "collateral_pt": 50314.475436,
+      "stored_debt_usdc_est": 1782372.924524,
+      "accrued_debt_at_liquidate_usdc_est": 5957233.363759,
+      "health_factor_after_accrual_est": 0.007263519405080008,
+      "max_repay_if_seizing_all_collateral_usdc_est": 48201.3022935429,
+      "currently_liquidatable_by_morpho_health_check": true
+    },
+    {
+      "borrower": "0x7dd59fb8144769b44b8da57bbdf4c87a63526376",
+      "borrow_shares_raw": "237998600060677",
+      "collateral_pt_raw": "295356044",
+      "collateral_pt": 295.356044,
+      "stored_debt_usdc_est": 10855.267125,
+      "accrued_debt_at_liquidate_usdc_est": 36281.610093,
+      "health_factor_after_accrual_est": 0.00700096772747136,
+      "max_repay_if_seizing_all_collateral_usdc_est": 282.95129458674063,
+      "currently_liquidatable_by_morpho_health_check": true
+    },
+    {
+      "borrower": "0xe08d97e151473a848c3d9ca3f323cb720472d015",
+      "borrow_shares_raw": "20810261101029",
+      "collateral_pt_raw": "25078956",
+      "collateral_pt": 25.078956,
+      "stored_debt_usdc_est": 949.16921,
+      "accrued_debt_at_liquidate_usdc_est": 3172.412691,
+      "health_factor_after_accrual_est": 0.006798585128660304,
+      "max_repay_if_seizing_all_collateral_usdc_est": 24.025657206743684,
+      "currently_liquidatable_by_morpho_health_check": true
+    }
+  ],
+  "provenance": {
+    "borrower_discovery": "Routescan logs through pinned block 26,557,593; 19 unique historical borrower addresses; no new Morpho Borrow logs in blocks 26,557,472-26,557,593; position() read at pinned block",
+    "debt_estimate": "position.borrowShares converted against market totals. Liquidation accrues interest first; projected accrual uses on-chain AdaptiveCurveIrm.borrowRateView at the pinned block and Morpho MathLib.wTaylorCompounded from stored lastUpdate to block.timestamp. Approximation corresponds to the rate view at this block; a transaction mined later would accrue for additional time.",
+    "health_formula": "collateral * Morpho oracle price * LLTV / post-accrual debt using both token decimals 6, oracle 1e36",
+    "limitations": "No state-changing transaction was sent and no eth_call of a full liquidate execution was performed. Exact realized amounts will accrue slightly further if executed in a later block."
+  }
+}

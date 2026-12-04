@@ -1,0 +1,107 @@
+{
+  "block": 26558082,
+  "block_hex": "0x1953e82",
+  "chain": "Ethereum mainnet",
+  "read_method": "Read-only eth_call via publicnode; all on-chain values below use the pinned block. Curve quote data are get_dy views. PSM conversion output is calculated from the verified LitePSM wrapper formula and its tin/tout getters; no transaction was submitted.",
+  "tokens": {
+    "USDS": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
+    "sUSDS": "0xa3931d71877c0e7a3148cb7eb4463524fec27fbd",
+    "frxUSD": "0xcacd6fd266af91b8aed52accc382b4e165586e29",
+    "FRAX": "0x853d955acef822db058eb8505911ed77f175b99e",
+    "USDC": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  },
+  "pools": {
+    "Curve_sUSDS_frxUSD": "0x81a2612f6dea269a6dd1f6deab45c5424ee2c4b7",
+    "Curve_frxUSD_FRAX": "0xbbaf8b2837cbbc7146f5bc978d6f84db0be1cacc",
+    "Curve_FRAX_USDC": "0xdcef968d416a41cdac0ed8702fac8128a64241a2",
+    "Sky_LitePSM_USDS_USDC_Wrapper": "0xa188eec8f81263234da3622a406892f3d630f98c",
+    "Sky_LitePSM_DAI_USDC": "0xf6e72db5454dd049d0788e411b06cfaf16853042"
+  },
+  "sUSDS_convertToAssets_per_share": 1.118615504558529,
+  "PSM_tin": 0,
+  "PSM_tout": 0,
+  "PSM_USDC_pocket_balance": 2635743253.765247,
+  "quotes": [
+    {
+      "route": "USDS -> sUSDS previewDeposit -> Curve sUSDS/frxUSD -> Curve frxUSD/FRAX -> Curve FRAX/USDC -> Sky PSM sellGem -> USDS",
+      "input_USDS": 1000,
+      "sUSDS": 893.9622201952745,
+      "frxUSD": 999.8545750570815,
+      "FRAX": 1005.0405483792983,
+      "USDC": 999.393687,
+      "USDS_out": 999.393687,
+      "gross_USDS": -0.606313
+    },
+    {
+      "route": "USDS -> LitePSM buyGem -> USDC -> Curve FRAX/USDC -> Curve FRAX/frxUSD -> Curve frxUSD/sUSDS -> sUSDS previewRedeem",
+      "input_USDS": 1000,
+      "USDC": 1000,
+      "FRAX": 1005.3891982209832,
+      "frxUSD": 999.7053705953664,
+      "sUSDS": 893.6473609226348,
+      "USDS_out": 999.6477935358711,
+      "gross_USDS": -0.3522064641289
+    },
+    {
+      "route": "forward same as above",
+      "input_USDS": 10000,
+      "sUSDS": 8939.622201952745,
+      "frxUSD": 9998.416544188814,
+      "FRAX": 10049.242268874754,
+      "USDC": 9989.935959,
+      "USDS_out": 9989.935959,
+      "gross_USDS": -10.064041
+    },
+    {
+      "route": "reverse same as above",
+      "input_USDS": 10000,
+      "USDC": 10000,
+      "FRAX": 10051.34210297295,
+      "frxUSD": 9993.417953459022,
+      "sUSDS": 8933.109808140323,
+      "USDS_out": 9992.715135309632,
+      "gross_USDS": -7.284864690368
+    },
+    {
+      "route": "forward same as above",
+      "input_USDS": 100000,
+      "sUSDS": 89396.22201952746,
+      "frxUSD": 99970.11072226097,
+      "FRAX": 100393.3542076589,
+      "USDC": 99211.824609,
+      "USDS_out": 99211.824609,
+      "gross_USDS": -788.175391
+    },
+    {
+      "route": "reverse same as above",
+      "input_USDS": 100000,
+      "USDC": 100000,
+      "FRAX": 100345.74356863849,
+      "frxUSD": 99628.51850947802,
+      "sUSDS": 89046.24133944388,
+      "USDS_out": 99608.50618496255,
+      "gross_USDS": -391.49381503745
+    },
+    {
+      "route": "forward same as above",
+      "input_USDS": 300000,
+      "sUSDS": 268188.66605858237,
+      "frxUSD": 299712.2522114412,
+      "FRAX": 300632.64899732213,
+      "USDC": 186367.068891,
+      "USDS_out": 186367.068891,
+      "gross_USDS": -113632.931109
+    },
+    {
+      "route": "reverse same as above",
+      "input_USDS": 300000,
+      "USDC": 300000,
+      "FRAX": 300579.0066021695,
+      "frxUSD": 295969.481363914,
+      "sUSDS": 264403.6332098507,
+      "USDS_out": 295766.00357014535,
+      "gross_USDS": -4233.99642985465
+    }
+  ],
+  "costs": "Gas and flashloan fees excluded because every tested route loses gross output before these costs."
+}

@@ -1,0 +1,73 @@
+{
+  "block": 26558043,
+  "block_hex": "0x1953e5b",
+  "assets": {
+    "wstETH": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+    "WETH": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "stETH": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+    "MorphoBlue": "0xbbbbbbbb9c9cc5e90e3b3af64bdaf62c37eeffcb"
+  },
+  "venues": {
+    "UniswapV3Pool": "0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa",
+    "UniswapV3Fee": 100,
+    "UniswapQuoterV2": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+    "CurveStETHPool": "0xdc24316b9ae028f1497c275eb9192a3ea0f67022",
+    "CurveCoins": [
+      "ETH",
+      "stETH"
+    ]
+  },
+  "wstETH_stEthPerToken": 1.2509232048134502,
+  "morpho_blue_weth_balance": 0,
+  "quotes": [
+    {
+      "route": "WETH -> Uniswap wstETH -> unwrap stETH -> Curve ETH -> WETH",
+      "input_WETH": 1,
+      "wstETH_out": 0.7999469390493099,
+      "stETH_after_unwrap": 1.0006721886762726,
+      "WETH_out": 0.999799605410976,
+      "gross_WETH": -0.000200394589024
+    },
+    {
+      "route": "WETH -> Uniswap wstETH -> unwrap stETH -> Curve ETH -> WETH",
+      "input_WETH": 100,
+      "wstETH_out": 79.99206437757633,
+      "stETH_after_unwrap": 100.0639295308416,
+      "WETH_out": 99.97570681860974,
+      "gross_WETH": -0.024293181390263
+    },
+    {
+      "route": "WETH -> Uniswap wstETH -> unwrap stETH -> Curve ETH -> WETH",
+      "input_WETH": 1000,
+      "wstETH_out": 799.7005275323705,
+      "stETH_after_unwrap": 1000.3639467917998,
+      "WETH_out": 999.388433928011,
+      "gross_WETH": -0.611566071989044
+    },
+    {
+      "route": "WETH -> Curve stETH -> wrap wstETH -> Uniswap WETH",
+      "input_WETH": 1,
+      "stETH_out": 1.0006723991828408,
+      "wstETH_out": 0.7999471073302782,
+      "WETH_out": 0.9997995564011781,
+      "gross_WETH": -0.000200443598822
+    },
+    {
+      "route": "WETH -> Curve stETH -> wrap wstETH -> Uniswap WETH",
+      "input_WETH": 100,
+      "stETH_out": 100.06628308921628,
+      "wstETH_out": 79.99394583469984,
+      "WETH_out": 99.97542545589812,
+      "gross_WETH": -0.024574544101892
+    },
+    {
+      "route": "WETH -> Curve stETH -> wrap wstETH -> Uniswap WETH",
+      "input_WETH": 1000,
+      "stETH_out": 1000.5805327083702,
+      "wstETH_out": 799.8736683900485,
+      "WETH_out": 816.9790281585452,
+      "gross_WETH": -183.020971841455
+    }
+  ],
+  "costs": "Gas and flash fee excluded because gross return is negative at all tested sizes; Morpho Blue has no WETH token balance at the same block."
+}

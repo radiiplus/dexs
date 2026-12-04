@@ -1,0 +1,66 @@
+{
+  "chain": "Ethereum",
+  "block": 26558193,
+  "assets": [
+    "DAI",
+    "sDAI",
+    "sUSDe",
+    "sUSDS",
+    "USDS"
+  ],
+  "pools": {
+    "sDAI-sUSDe": "0x167478921b907422F8E88B43C4Af2B8BEa278d3A",
+    "sUSDe-sUSDS": "0x3CEf1AFC0E8324b57293a6E7cE663781bbEFBB79"
+  },
+  "token_addresses": {
+    "sDAI": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+    "sUSDe": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+    "sUSDS": "0xa3931d71877C0E7a3148CB7Eb4463524FEc27fbD"
+  },
+  "forward": "DAI -> sDAI convertToShares -> Curve sDAI/sUSDe -> Curve sUSDe/sUSDS -> sUSDS convertToAssets -> USDS (assume/convert 1:1 into DAI)",
+  "reverse": "USDS -> sUSDS convertToShares -> Curve sUSDS/sUSDe -> Curve sUSDe/sDAI -> sDAI convertToAssets -> DAI",
+  "quote_method": "all ERC4626 conversion and Curve get_dy calls were read-only eth_call pinned to block; no tx simulation; no transactions sent",
+  "quotes": [
+    {
+      "input": 1,
+      "forward_output": 0.9996921976673256,
+      "reverse_output": 0.9995023081619716
+    },
+    {
+      "input": 10,
+      "forward_output": 9.996919448927532,
+      "reverse_output": 9.995020578544237
+    },
+    {
+      "input": 100,
+      "forward_output": 99.96894143494265,
+      "reverse_output": 99.94995573727513
+    },
+    {
+      "input": 500,
+      "forward_output": 499.839066140253,
+      "reverse_output": 499.74423710060296
+    },
+    {
+      "input": 1000,
+      "forward_output": 999.6639439459492,
+      "reverse_output": 999.4746859324046
+    },
+    {
+      "input": 5000,
+      "forward_output": 4997.730812683123,
+      "reverse_output": 4996.831310083794
+    },
+    {
+      "input": 10000,
+      "forward_output": 9993.834722412841,
+      "reverse_output": 9992.320266133434
+    },
+    {
+      "input": 50000,
+      "forward_output": 48148.74850649179,
+      "reverse_output": 49816.15615103153
+    }
+  ],
+  "limitations": "DAI/USDS 1:1 converter cost was not included; route is gross negative by direct view outputs even before that final conversion."
+}

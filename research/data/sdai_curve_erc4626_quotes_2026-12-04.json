@@ -1,0 +1,76 @@
+{
+  "block": 26558052,
+  "block_hex": "0x1953e64",
+  "chain": "Ethereum mainnet",
+  "reads": "Read-only eth_call via ethereum-rpc.publicnode.com; all calls used block tag 26558052.",
+  "assets": {
+    "DAI": "0x6b175474e89094c44da98b954eedeac495271d0f",
+    "sDAI": "0x83f20f44975d03b1b09e64809b757c47f942beea",
+    "FRAX": "0x853d955acef822db058eb8505911ed77f175b99e",
+    "USDC": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+  },
+  "pools": {
+    "sDAI_FRAX": "0xce6431d21e3fb1036ce9973a3312368ed96f5ce7",
+    "FRAX_USDC": "0xdcef968d416a41cdac0ed8702fac8128a64241a2",
+    "DAI_USDC_USDT": "0xbebc44782c7db0a1a60cb6fe97d0b483032ff1c7"
+  },
+  "sDAI_convertToAssets_per_share": 1.183783713265569,
+  "quotes": [
+    {
+      "route": "DAI -> sDAI previewDeposit -> Curve sDAI/FRAX -> Curve FRAX/USDC -> Curve 3pool USDC/DAI",
+      "input_DAI": 1000,
+      "sDAI_minted": 844.7489087693342,
+      "FRAX_out": 1005.0419181641112,
+      "USDC_out": 999.411895,
+      "DAI_out": 999.2516712671053,
+      "gross_DAI": -0.7483287328947
+    },
+    {
+      "route": "DAI -> sDAI previewDeposit -> Curve sDAI/FRAX -> Curve FRAX/USDC -> Curve 3pool USDC/DAI",
+      "input_DAI": 100000,
+      "sDAI_minted": 84474.89087693342,
+      "FRAX_out": 100075.84949346022,
+      "USDC_out": 98907.402538,
+      "DAI_out": 98890.95056789304,
+      "gross_DAI": -1109.04943210695
+    },
+    {
+      "route": "DAI -> sDAI previewDeposit -> Curve sDAI/FRAX -> Curve FRAX/USDC -> Curve 3pool USDC/DAI",
+      "input_DAI": 1000000,
+      "sDAI_minted": 844748.9087693343,
+      "FRAX_out": 179734.9875068362,
+      "USDC_out": 169973.88026,
+      "DAI_out": 169944.86455887445,
+      "gross_DAI": -830055.1354411255
+    },
+    {
+      "route": "DAI -> Curve 3pool USDC/DAI -> Curve FRAX/USDC -> Curve sDAI/FRAX -> sDAI previewRedeem",
+      "input_DAI": 1000,
+      "USDC_out": 999.860195,
+      "FRAX_out": 1005.2319647307804,
+      "sDAI_out": 844.3760228340764,
+      "DAI_out": 999.5585884278355,
+      "gross_DAI": -0.4414115721644
+    },
+    {
+      "route": "DAI -> Curve 3pool USDC/DAI -> Curve FRAX/USDC -> Curve sDAI/FRAX -> sDAI previewRedeem",
+      "input_DAI": 100000,
+      "USDC_out": 99985.410957,
+      "FRAX_out": 100330.21263861752,
+      "sDAI_out": 21349.159413541347,
+      "DAI_out": 25272.787325124675,
+      "gross_DAI": -74727.2126748753
+    },
+    {
+      "route": "DAI -> Curve 3pool USDC/DAI -> Curve FRAX/USDC -> Curve sDAI/FRAX -> sDAI previewRedeem",
+      "input_DAI": 1000000,
+      "USDC_out": 999798.710176,
+      "FRAX_out": 1000178.7113772983,
+      "sDAI_out": 21377.40774125238,
+      "DAI_out": 25306.227235554055,
+      "gross_DAI": -974693.772764446
+    }
+  ],
+  "costs": "Flashloan fees and gas excluded because both tested directions lose before these costs.",
+  "caveat": "Curve API and DeFiLlama prices were used for discovery. The pool swaps and sDAI previews above were on-chain view calls, not transaction simulations; exact execution still depends on pool state and transaction ordering."
+}

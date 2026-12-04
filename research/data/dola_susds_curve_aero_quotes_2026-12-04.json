@@ -1,0 +1,91 @@
+{
+  "chain": "Ethereum",
+  "block": 26558183,
+  "block_hex": "0x1953ee7",
+  "routes": [
+    "USDS -> Sky sUSDS ERC4626 shares -> Curve DOLA/sUSDS -> Aerodrome Slipstream DOLA/USDC -> Sky LitePSM USDC/USDS",
+    "USDS -> LitePSM USDC -> Aerodrome Slipstream USDC/DOLA -> Curve DOLA/sUSDS -> Sky sUSDS redemption"
+  ],
+  "addresses": {
+    "sUSDS": "0xa3931d71877C0E7a3148CB7Eb4463524FEc27fbD",
+    "Curve_DOLA_sUSDS": "0x8b83c4aa949254895507d09365229BC3a8c7f710",
+    "DOLA": "0x865377367054516e17014CcdED1e7d814EDC9ce4",
+    "USDC": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "Aerodrome_Slipstream_DOLA_USDC": "0x8751b7494b206c73a49ba034225ef36466569545",
+    "Slipstream_factory": "0xf4fd2e6c5b60c5b365cd1b96dd6245e6d60414c2"
+  },
+  "pool_state": {
+    "slot0_sqrtPriceX96": "79026502220876122819049",
+    "active_liquidity": "2943565218708212295490",
+    "fee": 100,
+    "tick_spacing": 1,
+    "spot_USDC_per_DOLA": 0.9949158571159312
+  },
+  "quote_method": "Curve and ERC4626 on-chain eth_call at pinned block; concentrated-liquidity outputs computed from on-chain sqrtPriceX96, active liquidity and fee using V3 swap equations within current active range; no transaction simulated or submitted",
+  "quotes": [
+    {
+      "input_USDS": 1,
+      "forward_USDC": 0.999665,
+      "forward_delta": -0.000335,
+      "reverse_USDS": 0.9998033008345514,
+      "reverse_delta": -0.0001966991654486
+    },
+    {
+      "input_USDS": 10,
+      "forward_USDC": 9.996657,
+      "forward_delta": -0.003343,
+      "reverse_USDS": 9.998032492393472,
+      "reverse_delta": -0.001967507606528
+    },
+    {
+      "input_USDS": 100,
+      "forward_USDC": 99.966521,
+      "forward_delta": -0.033479,
+      "reverse_USDS": 99.98027328405617,
+      "reverse_delta": -0.019726715943833
+    },
+    {
+      "input_USDS": 500,
+      "forward_USDC": 499.831482,
+      "forward_delta": -0.168518,
+      "reverse_USDS": 499.90021835408805,
+      "reverse_delta": -0.099781645911947
+    },
+    {
+      "input_USDS": 1000,
+      "forward_USDC": 999.660161,
+      "forward_delta": -0.339839,
+      "reverse_USDS": 999.7975641832469,
+      "reverse_delta": -0.202435816753109
+    },
+    {
+      "input_USDS": 5000,
+      "forward_USDC": 4998.189104,
+      "forward_delta": -1.810896,
+      "reverse_USDS": 4998.872444227061,
+      "reverse_delta": -1.127555772938649
+    },
+    {
+      "input_USDS": 10000,
+      "forward_USDC": 9996.101285,
+      "forward_delta": -3.898715,
+      "reverse_USDS": 9997.454037980937,
+      "reverse_delta": -2.545962019063154
+    },
+    {
+      "input_USDS": 50000,
+      "forward_USDC": 49969.874109,
+      "forward_delta": -30.125891,
+      "reverse_USDS": 49975.13031493104,
+      "reverse_delta": -24.86968506895937
+    },
+    {
+      "input_USDS": 100000,
+      "forward_USDC": 99915.196685,
+      "forward_delta": -84.803315,
+      "reverse_USDS": 99917.11843165391,
+      "reverse_delta": -82.88156834608526
+    }
+  ],
+  "caveat": "For sizes crossing initialized ticks the one-range output approximation is not a transaction-grade quote; all sampled gross deltas remain negative. The best small-size result is already negative before flash fee and gas."
+}

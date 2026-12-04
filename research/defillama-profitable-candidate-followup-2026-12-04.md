@@ -1,0 +1,96 @@
+# Morpho PT-reUSD Liquidation Candidate Follow-up
+
+**Snapshot:** Ethereum block `26,557,066` (`0x1953a8a`), 2026-12-04 13:23:59 UTC. Read-only RPC and quote requests only; no transaction was submitted.
+
+## Conclusion
+
+The strongest position-level liquidation candidate found in this pass is a Morpho Blue USDC / PT-reUSD-10DEC2026 position. Its borrower is real, its debt and collateral were read from Morpho storage at the same pinned block as the market state and oracle, and a full-position liquidation has positive modeled proceeds at the quoted size.
+
+It is **not currently executable**: the position's Morpho health factor is `1.00199353`, so Morpho rejects liquidation. It needs roughly a `0.199%` decline in the oracle price, more debt, or a collateral reduction that passes Morpho's health check. The route economics are therefore a **near-liquidation monitor with positive conditional PnL**, not a presently executable liquidation. This report does not claim that the market will reach the trigger.
+
+At the pinned state, repaying all of the borrow would seize about `4.3803m` PT. The on-chain Pendle RouterStatic quote converts that exact PT amount into `3.9101m` reUSD. ParaSwap quoted `4.3628m` USDC for those reUSD at block `26,557,079`. Against about `4.2615m` USDC of debt, this is `~$101.2k` before gas. A further `1.5%` adverse route haircut leaves `~$35.8k`; budgeting `5.3m` gas at 10 gwei and the pinned Chainlink ETH price costs about `$84`, leaving approximately `$35.7k` in this stress case. Morpho Blue's USDC flash loan has no protocol fee in the inspected implementation, and the Morpho contract held about `$166.0m` USDC at the snapshot.
+
+The positive model depends on the oracle price staying near the quoted liquidation value and on both swaps remaining available at execution. A cross-protocol token unit mismatch initially looked like a much larger edge: PT sells for about `0.893` reUSD, while reUSD was then quoted around `1.116` USDC. Composing both legs yields about `0.996` USDC per PT, close to the oracle's `0.99835`; the apparent 10% dislocation is not a profit source.
+
+## Market and borrower evidence
+
+| Field | Pinned value |
+|---|---:|
+| Morpho market ID | `0x1e9d614631a7df0ec07fb05b2c8cb2491575fd1a63a33bf187a6afb295a4fc64` |
+| Loan token | USDC, `0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48` |
+| Collateral | PT-reUSD-10DEC2026, `0xeCfaFdC7741323a945A163ed068B5a3C43483957` |
+| Oracle / IRM | `0x217d6DdCDB95112C51657F6270e8C079CFDB51f0` / `0x870aC11D48B15DB9a138Cf899d20F13F79Ba00BC` |
+| LLTV / market fee | `91.5%` / `0%` |
+| Borrower | `0x92ee32937f3a86bb897e3b15de55078f18cb7cb2` |
+| Debt after interest accrual to block timestamp | `4,261,516.673356 USDC` |
+| Collateral | `4,674,412.596653 PT` |
+| Morpho oracle price | `0.9983457469366566 USDC/PT` |
+| Health factor | `1.0019935314` |
+| Oracle-price fall to liquidation threshold | `0.1989565%` |
+| PT maturity | 2026-12-10 00:00 UTC (`expiry()` = `1796860800`) |
+
+The position values use the public Morpho `market(bytes32)` and `position(bytes32,address)` storage getters at block `26,557,066`. The position's borrow shares were converted with the accrued market borrow assets. The AdaptiveCurveIRM `borrowRateView` result was applied for the `144` seconds since `lastUpdate`, using Morpho's Taylor-compounded accrual formula. Health uses Morpho's floor-rounded collateral value and LLTV check. This accounts for the fact that `liquidate` accrues interest before checking eligibility.
+
+Borrow-event logs were queried from market creation block `25,325,379` through block `26,557,043` using Routescan's Etherscan-compatible API. The retrieved history yielded 398 distinct `onBehalf` addresses; at the pinned block, 211 had nonzero debt and collateral. Those accounts account for about `$104.098m` of the market's `$104.261m` total debt, leaving `$163.7k` unreconciled. The event-derived inventory is therefore incomplete. No under-1 health factor was found among the queried live positions, but the remaining market debt prevents a complete market-wide negative finding. The highlighted borrower's position itself is directly confirmed by storage reads.
+
+## Source trace and oracle behavior
+
+### Morpho liquidation and flash loan
+
+The Morpho Blue repository was inspected at commit [`e9df9fba6288dec1323ad10d57e915f9089098ec`](https://github.com/morpho-org/morpho-blue/tree/e9df9fba6288dec1323ad10d57e915f9089098ec).
+
+- `src/Morpho.sol:347-378`: `liquidate` accrues market interest, calls the configured oracle, rejects a healthy account with `ErrorsLib.HEALTHY_POSITION`, then computes the liquidation incentive as `min(1.15, 1 / (1 - 0.3 * (1 - LLTV)))`. For `LLTV = 0.915`, the factor is `1.026167265264238` (about `2.6167%`).
+- `src/Morpho.sol:380-416`: repaid shares/assets and seized collateral are removed from the position, collateral is transferred to the liquidator, optional `onMorphoLiquidate` callback runs, and the loan token is pulled back from the liquidator. The function has no Aave-style close-factor cap. The borrower can be fully repaid if the caller supplies the full debt shares and the collateral covers the calculated seizure.
+- `src/Morpho.sol:422-430`: `flashLoan` transfers the requested token amount, calls `onMorphoFlashLoan`, then pulls back exactly the principal. This implementation charges no flash-loan fee.
+- `src/Morpho.sol:483-505,527-538` and `src/libraries/MathLib.sol:38-43`: interest accrual and the health check use the market state, oracle price, LLTV, and documented rounding described above.
+- `src/libraries/ConstantsLib.sol:8-14`: oracle scale `1e36`, liquidation cursor `0.3e18`, and maximum incentive `1.15e18`.
+
+At the snapshot, Morpho Blue held `166,011,262.755714` USDC in its core contract, versus the `4.2615m` needed for the loan-token flash leg. The individual market had `16,301,275.780813` USDC of accounting liquidity (`totalSupplyAssets - totalBorrowAssets`). Core token balance is the relevant amount for the public Morpho `flashLoan` function; it is not inferred from aggregate TVL.
+
+### Oracle composition
+
+The market's Morpho oracle is a verified `MorphoChainlinkOracleV2`. Its immutable getters show no vault conversions, the Ojo feed at `0x77ee147391eac11c92817e771860ff4aad265d89` as `BASE_FEED_1`, and zero for the other feeds. The Morpho oracle returns the Ojo feed's price scaled to Morpho's `1e36` convention.
+
+The verified Ojo source at [Routescan](https://routescan.io/address/0x77ee147391eac11c92817e771860ff4aad265d89#code) identifies `OjoPTFeed`:
+
+- `initialize` stores two feeds only if both are nonzero and have equal decimals (`src/OjoPTFeed.sol:19-30`).
+- `latestRoundData` reads both feed answers, checks 24-hour staleness for nonzero update timestamps, and returns the lower answer (`src/OjoPTFeed.sol:72-96`).
+- The deployed `FEED_1` is Pendle's `PendleChainlinkOracle` for market `0x13285bcbc27f92b47b4edb99d744c07b48c977c0`; its `twapDuration` is `900` seconds and `baseOracleType` is `1` (`PT_TO_ASSET`). The observed answer at the snapshot is `0.998345746936656623`.
+- `FEED_2` is a `ChainlinkCurrentTimestampAdapter` wrapping `PendleSparkLinearDiscountOracle` `0x8e42d93eac7dfef8d061dd18a2acfc839e724309`. The linear oracle's immutable annual discount is `6%`; with about six days to maturity it returned `0.999105477549467276`. The wrapper makes its `updatedAt` the current block time. Ojo therefore selects the lower Pendle TWAP answer.
+
+The Pendle source is from [`pendle-finance/pendle-core-v2-public` commit `82e69f0b2279c85f250a87cb0fe16a2b432ebb72`](https://github.com/pendle-finance/pendle-core-v2-public/tree/82e69f0b2279c85f250a87cb0fe16a2b432ebb72): `contracts/oracles/PtYtLpOracle/chainlink/PendleChainlinkOracle.sol:34-42,58-98,108-117` and `contracts/oracles/internal/PendleSparkLinearDiscountOracle.sol:10-46`. The oracle's 15-minute average resists one-block flash-loan price manipulation. Sustained market pressure could affect the TWAP, but no manipulation-cost model is claimed here.
+
+### Exit path and quote evidence
+
+At block `26,557,066`, a read-only `eth_call` to Pendle RouterStatic's `swapExactPtForTokenStatic(market, exactPtIn, reUSD)` returned `3,910,108.3559435317` reUSD for the full `4,380,274.9939` PT seizure. This call used the deployed Pendle RouterStatic at `0x263833d47eA3fA4a30f269323aba6a107f9eB14C` and the source interface `contracts/interfaces/IPActionMarketCoreStatic.sol:124-136`. The static AMM response includes a `193.1585` reUSD fee and `0.06115%` price impact.
+
+ParaSwap's sell quote at block `26,557,079` routed the resulting reUSD through Fluid to USDT and then split USDT-to-USDC over Metric, Aerodrome CL, Uniswap V3/V4, Pancake, and Titan routes. It quoted `4,362,751.047093 USDC`, with estimated swap-route gas cost `$0.59`. The estimate is an off-chain aggregator quote, not a transaction simulation or guarantee of fill.
+
+| Component | Amount |
+|---|---:|
+| USDC debt repaid | `4,261,516.67` |
+| PT collateral seized | `4,380,274.99` |
+| Pendle static quote | `3,910,108.36` reUSD |
+| ParaSwap estimate | `4,362,751.05` USDC |
+| Gross spread before gas | `101,234.37` USDC (`2.38%` of debt) |
+| 1.5% adverse haircut on final quote | `65,441.27` USDC |
+| Spread after that haircut | `35,793.11` USDC |
+| Conservative gas budget | `$84` (5.3m gas at 10 gwei, using block-pinned ETH/USD) |
+| Stress-case modeled net | `~$35,709` |
+
+The 1.5% haircut is an analyst stress allowance, not a fee observed on-chain. The exact future route, output, and gas price are unknown. Morpho's market fee is zero and its flash-loan fee is zero; no second lender or fee is needed. A fallback flash source could materially increase costs and was not used in this estimate.
+
+## Reachability, counterevidence, and interpretation
+
+- The current health check blocks liquidation. The 0.199% price move is a threshold distance, not proof that the position will cross it.
+- The account itself cannot arbitrarily withdraw collateral or borrow past the limit: Morpho checks health after those actions. A permissionless liquidator can only act after the oracle marks it unhealthy.
+- A single flash loan cannot directly move this oracle in the same transaction because the active market-derived feed uses a 15-minute TWAP. Sustained selling or natural repricing could change the average; potential manipulation costs and arb response are unmodeled.
+- PT-to-reUSD at `~0.893` is not PT-to-USDC. The reUSD-to-USDC aggregator leg was quoted near `1.116`; combined realization was `~0.996` USDC/PT, only about `0.24%` below the Morpho price. Treating the first leg alone as a 10% underpricing would be incorrect.
+- The user can see a profitable estimated liquidation margin only if health crosses while roughly similar output routes remain. A sharp depeg could lower both the oracle and sell proceeds, or make the exit route unavailable, changing the result.
+- No live transaction or state-changing operation was attempted. ParaSwap and Pendle API quotes are not guaranteed execution. The pinning is exact for all chain state and the RouterStatic quote; the aggregator route quote was 13 blocks later and is labeled separately.
+
+## Candidate status and next work
+
+**Classification:** Near-liquidation / monitor, with positive conditional liquidation economics at the quoted size. **Currently executable:** no.
+
+This is the first borrower-verified positive-margin candidate from the expanded DeFiLlama-led search, but it does not yet meet a stricter “execute now” criterion. Before any future action, refresh the exact position/oracle state and recompute the complete path at the same block. Continue screening other DeFiLlama lending markets for a currently unhealthy borrower; also reconcile the `$163.7k` gap between this market's queried borrower debt and aggregate debt, and re-quote all routes if the oracle approaches the trigger. No transaction is authorized or proposed by this report.

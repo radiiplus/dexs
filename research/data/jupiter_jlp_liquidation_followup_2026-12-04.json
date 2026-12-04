@@ -1,6 +1,6 @@
 {
   "candidate_id": "JLP-01",
-  "observed_utc": "2026-12-04T21:55:18Z",
+  "observed_utc": "2026-12-04T22:08:02Z",
   "classification": "near-liquidation / monitor; conditional liquidation route is positive in current quotes, but borrower is not liquidatable and liquidation sizing is not transaction-simulated",
   "borrower_api": {
     "endpoint": "https://lite-api.jup.ag/lend/v1/borrow/positions?market=main&users=<owner>",
@@ -133,7 +133,8 @@
       "route_labels": [
         "Whirlpool USDC to JupUSD"
       ]
-    }
+    },
+    "observed_utc": "2026-12-04T21:55:18Z"
   },
   "conditional_economics": {
     "gross_at_router_quotes_usd": 1743.926454,
@@ -145,6 +146,38 @@
     "Jupiter Lend program source is not published; the public repository contains Anchor IDLs and reference code, not the deployed Rust liquidation implementation. No deployed bytecode-to-source equivalence test is available for Solana.",
     "Jupiter official docs describe liquidations and no-fee flashloans, but the exact deployed liquidation calculation and this bundle were not simulated.",
     "Jupiter quotes are off-chain estimates, with route updateContextSlot values at 477532298-477532299; quotes are not fill guarantees.",
-    "No transactions or simulations were submitted."
-  ]
+    "No transactions or simulations were submitted.",
+    "A read-only official SDK check at slot 477535819 decoded position debt and collateral and calculated 65,221.2252 JupUSD, closely matching the API value 65,221.2223; the SDK does not expose an account-context slot for each call, and API oracle prices remain unpinned."
+  ],
+  "latest_recheck": {
+    "observed_utc": "2026-12-04T22:08:02Z",
+    "confirmed_slot_before_and_after_sdk_reads": 477535819,
+    "api_snapshot_unpinned": {
+      "supply_jlp": 22204.262612,
+      "debt_jupusd": 65221.222344,
+      "oracle_jlp_usd": 3.30746042,
+      "jupusd_usd": 0.998859297644,
+      "estimated_hf": 1.014565919944701,
+      "relative_jlp_decline_to_hf_1_pct": 1.4356799946025123,
+      "reported_liquidated": false,
+      "oracle_timestamp_ms": 1796422069095,
+      "token_price_updated_at": "2026-12-04T22:06:06Z"
+    },
+    "official_sdk_onchain_position_read": {
+      "package": "@jup-ag/lend 1.0.0 getCurrentPosition",
+      "read_sdk": "@jup-ag/lend-read 0.0.14 getVaultByVaultId",
+      "tick": 690,
+      "tick_id": 1,
+      "collateral_raw": "22204262612385",
+      "debt_raw_before_dust": "62458904057507",
+      "dust_debt_raw": "45321571182",
+      "borrow_exchange_price_raw": "1044984482954",
+      "computed_debt_jupusd": 65221.22522377916,
+      "user_liquidation_status": false,
+      "vault_threshold": 900,
+      "vault_max_limit": 950,
+      "vault_penalty": 300,
+      "note": "SDK account reads bracketed by getSlot returning the same confirmed slot; API oracle prices are not slot-pinned."
+    }
+  }
 }

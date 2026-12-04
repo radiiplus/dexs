@@ -64,7 +64,13 @@
     "timestamp_utc": "2026-12-04T20:34:23Z",
     "rpc": "https://ethereum-rpc.publicnode.com",
     "borrower": "0x92ee32937f3a86bb897e3b15de55078f18cb7cb2",
-    "direct_calls": ["Morpho.idToMarketParams", "Morpho.market", "Morpho.position", "AdaptiveCurveIRM.borrowRateView", "Morpho oracle.price"],
+    "direct_calls": [
+      "Morpho.idToMarketParams",
+      "Morpho.market",
+      "Morpho.position",
+      "AdaptiveCurveIRM.borrowRateView",
+      "Morpho oracle.price"
+    ],
     "oracle_price_usdc_per_pt": 0.9984217032756764,
     "borrow_rate_per_second_wad": "2469407252",
     "elapsed_seconds_since_market_update": 72,
@@ -5847,5 +5853,77 @@
     "Routescan Etherscan-compatible logs API: Ethereum Morpho Borrow event filtered by topic1 market id",
     "Morpho Read API: https://api.morpho.org/v0/blue/markets/1:0x1e9d614631a7df0ec07fb05b2c8cb2491575fd1a63a33bf187a6afb295a4fc64/users/{address}/position",
     "Ethereum RPC eth_call at block 26557384 for market state, oracle and nearest account storage"
-  ]
+  ],
+  "latest_direct_chain_recheck_2026_12_04_210435_utc": {
+    "block": 26559364,
+    "block_hash": "0xf5be5cd4872e7a13064ebe72ecfc8e9adc7146e33335705fe7d98ef60943c535",
+    "timestamp_utc": "2026-12-04T20:44:35Z",
+    "rpc": "https://ethereum-rpc.publicnode.com",
+    "borrow_event_incremental_scan": {
+      "from_block": 26557385,
+      "through_block": 26559364,
+      "borrow_event_count": 2,
+      "new_on_behalf_addresses": 1,
+      "unique_addresses_after_merge": 407
+    },
+    "position_reads": 407,
+    "nonzero_debt_positions": 215,
+    "material_liquidatable_positions": 0,
+    "market_parameters": {
+      "lltv": 0.915,
+      "oracle": "0x217d6ddcdb95112c51657f6270e8c079cfdb51f0",
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc"
+    },
+    "market_state": {
+      "borrow_assets_raw": 104868517059372,
+      "borrow_shares_raw": 100643649823983891607,
+      "last_update": 1796418107,
+      "fee_raw": 0
+    },
+    "oracle_price_usdc_per_pt": 0.9984273408396303,
+    "current_borrow_rate_per_second_wad": 1261683725,
+    "lead_position": {
+      "address": "0x92ee32937f3a86bb897e3b15de55078f18cb7cb2",
+      "borrow_shares_raw": 4090111535177610670,
+      "collateral_pt": 4674412.596653,
+      "debt_usdc_approx": 4261809.96396,
+      "health_factor": 1.002006462,
+      "liquidatable": false
+    },
+    "other_near_positions": [
+      {
+        "address": "0x86ab7f4b12bd1df7d4ec5bd784ed0bfc5f0513a0",
+        "debt_usdc_approx": 1061933.767828,
+        "collateral_pt": 1169162.93334,
+        "health_factor": 1.005808188
+      },
+      {
+        "address": "0x6554874f13f5e953aee06ff38b501cf233e8f438",
+        "debt_usdc_approx": 1156347.993133,
+        "collateral_pt": 1273352.636214,
+        "health_factor": 1.00599935
+      },
+      {
+        "address": "0x0a5a553be537672aed63f29c2ac7898e60836b70",
+        "debt_usdc_approx": 494409.687037,
+        "collateral_pt": 544521.527188,
+        "health_factor": 1.006156742
+      },
+      {
+        "address": "0x304856144a8cc390cd59c76f7df2dcd8174ba549",
+        "debt_usdc_approx": 366783.048838,
+        "collateral_pt": 404889.034215,
+        "health_factor": 1.008473099
+      }
+    ],
+    "new_borrower": {
+      "address": "0xb1c9f2643f55a564baf02945c37af1a1e307506a",
+      "debt_usdc_approx": 3e-06,
+      "collateral_pt": 5e-06,
+      "health_factor_rounded": 1.0,
+      "material": false
+    },
+    "calculation": "At fixed block, read Morpho market/position, oracle price and AdaptiveCurveIRM.borrowRateView; convert borrower borrow shares pro rata against borrow assets/shares and apply current LLTV. Market lastUpdate equaled block timestamp in scan, so stored state already reflected current timestamp. Oracle collateral scaling uses 36-decimal Morpho price.",
+    "limitations": "Borrow event logs were scanned incrementally from the prior dataset boundary and all discovered onBehalf addresses re-read; no downstream PT/reUSD exit quotes or flashloan economics refreshed in this check."
+  }
 }

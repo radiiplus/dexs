@@ -147,37 +147,76 @@
     "Jupiter official docs describe liquidations and no-fee flashloans, but the exact deployed liquidation calculation and this bundle were not simulated.",
     "Jupiter quotes are off-chain estimates, with route updateContextSlot values at 477532298-477532299; quotes are not fill guarantees.",
     "No transactions or simulations were submitted.",
-    "A read-only official SDK check at slot 477535819 decoded position debt and collateral and calculated 65,221.2252 JupUSD, closely matching the API value 65,221.2223; the SDK does not expose an account-context slot for each call, and API oracle prices remain unpinned."
+    "Official SDK position/debt read and a non-persisting Oracle.get_exchange_rate_liquidate RPC simulation were performed around slots 477536466\u2013477536469. The position debt reconstruction closely matches the API debt. The API oracle debt-side mark still has no returned slot.",
+    "The latest JLP exit and repay quotes are context-pinned to Jupiter router slot 477536544; the flashloan fee and reserve balance were decoded from direct accounts at slot 477536600. They are close in time but not one common slot."
   ],
   "latest_recheck": {
-    "observed_utc": "2026-12-04T22:08:02Z",
-    "confirmed_slot_before_and_after_sdk_reads": 477535819,
-    "api_snapshot_unpinned": {
-      "supply_jlp": 22204.262612,
-      "debt_jupusd": 65221.222344,
-      "oracle_jlp_usd": 3.30746042,
-      "jupusd_usd": 0.998859297644,
-      "estimated_hf": 1.014565919944701,
-      "relative_jlp_decline_to_hf_1_pct": 1.4356799946025123,
-      "reported_liquidated": false,
-      "oracle_timestamp_ms": 1796422069095,
-      "token_price_updated_at": "2026-12-04T22:06:06Z"
+    "observed_utc": "2026-12-04T22:10:38Z",
+    "oracle_price_read": {
+      "method": "Non-persisting Solana simulateTransaction for Oracle.get_exchange_rate_liquidate with oracle+Chainlink feed accounts",
+      "slot": 477536469,
+      "oracle_nonce": 68,
+      "liquidation_price_raw": "3310221000000000",
+      "liquidation_price_usd": 3.310221,
+      "simulation_error": null
     },
-    "official_sdk_onchain_position_read": {
-      "package": "@jup-ag/lend 1.0.0 getCurrentPosition",
-      "read_sdk": "@jup-ag/lend-read 0.0.14 getVaultByVaultId",
+    "borrower_api_unpinned": {
+      "supply_jlp": 22204.262612,
+      "debt_jupusd": 65221.250773,
+      "jupusd_usd": 0.99883727974,
+      "estimated_hf": 1.0154346705650317,
+      "relative_jlp_decline_to_hf_1_pct": 1.5200062606138043,
+      "is_liquidated": false,
+      "token_price_updated_at": "2026-12-04T22:09:05Z"
+    },
+    "official_sdk_onchain_position": {
+      "source_package": "@jup-ag/lend 1.0.0 and @jup-ag/lend-read 0.0.14",
+      "slot_window": [
+        477536466,
+        477536469
+      ],
       "tick": 690,
       "tick_id": 1,
       "collateral_raw": "22204262612385",
-      "debt_raw_before_dust": "62458904057507",
+      "debt_raw": "62458904057507",
       "dust_debt_raw": "45321571182",
-      "borrow_exchange_price_raw": "1044984482954",
-      "computed_debt_jupusd": 65221.22522377916,
-      "user_liquidation_status": false,
-      "vault_threshold": 900,
-      "vault_max_limit": 950,
-      "vault_penalty": 300,
-      "note": "SDK account reads bracketed by getSlot returning the same confirmed slot; API oracle prices are not slot-pinned."
+      "borrow_exchange_price_raw": "1044984883672",
+      "computed_debt_jupusd": 65221.2502340251,
+      "user_liquidation_status": false
+    },
+    "quotes": {
+      "context_slot": 477536544,
+      "seized_jlp_estimate": 20270.483210771734,
+      "seized_jlp_raw": "20270483211",
+      "jlp_to_usdc": {
+        "out_usdc": 67065.48744,
+        "minimum_usdc": 66730.160003,
+        "price_impact_pct": 0.0011491659068852255,
+        "route_labels": [
+          "Perps",
+          "GoonFi V2",
+          "Whirlpool"
+        ]
+      },
+      "usdc_to_exact_repay_jupusd": {
+        "input_usdc": 65217.499307,
+        "max_input_usdc": 65543.586804,
+        "output_jupusd": 65221.250773,
+        "price_impact_pct": 0.00019915878351975844,
+        "route_labels": [
+          "Whirlpool"
+        ]
+      },
+      "gross_at_quote_usd": 1847.988133,
+      "min_output_minus_max_input_usd": 1186.573199
+    },
+    "flashloan_reserve_check": {
+      "slot": 477536600,
+      "fee_raw": 0,
+      "flashloan_admin_status": 1,
+      "jupusd_reserve": 2339130.636412,
+      "target_flash_principal": 65221.250773,
+      "capacity_multiple": 35.86
     }
   }
 }

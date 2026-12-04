@@ -12,7 +12,7 @@ Fourteen paired accounts had an account-wide health factor below 1, but none owe
 
 No artificial path to liquidate the healthy accounts was found. The direct Aave configuration uses Chainlink-derived reserve prices for WETH and wstETH and eMode parameters for correlated assets; flashloan-moving a DEX spot price does not directly change those reserve oracle answers. A further snapshot would be needed to confirm current oracle implementation/feeds and exact close factor, liquidation bonus, and available flash liquidity if an account approaches HF 1. No liquidation call or transaction was attempted.
 
-The complete opposite direction—WETH debt with wstETH collateral—was not included in this result. Blockscout's paginated holder index identified a candidate intersection, but the fixed block aged past PublicNode's historical-call window before the position calls completed. An initial result file containing zero positions due to rejected archive reads was deleted. This is explicitly unresolved, not a negative result.
+The opposite direction—WETH debt with wstETH collateral—has since been completed at Ethereum block `26,558,841`. Of 414 indexed intersections, direct Pool/Data Provider reads verified 404 live paired positions, with none liquidatable; the nearest had 551.39647 WETH debt, 464.30000 wstETH collateral, and HF 1.00066557. Its conditional Lido unwrap/Curve liquidation route models about 2.3854 WETH gross surplus if it crosses HF 1, but Aave's price-cap adapter is not flashloan spot-sensitive. Full trace and dataset: [reverse-direction screen](aave-weth-debt-wsteth-collateral-screen-2026-12-04.md) and [borrower data](data/aave_v3_weth_debt_wsteth_collateral_2026-12-04.json).
 
 ## Method and verification
 

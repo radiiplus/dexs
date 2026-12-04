@@ -71,11 +71,66 @@
     "maxImpactQuery": 100,
     "interpretation": "Aggregator quote only; not a transaction simulation. At the full amount the quoted USDC is far below the estimated Morpho repayment."
   },
-  "classification": "Rejected: no profitable or currently settleable liquidation. Morpho position is oracle-liquidatable, but Morpho holds zero wstUSR and a read-only seizure call reverts at token transfer; quoted full-size exit cannot repay the oracle-priced seizure amount.",
+  "classification": "No current profitable liquidation. A confirmed privileged Resolv blacklist/burn transaction removed 6.023m wstUSR (and 6.824m USR underlying) from Morpho core while Morpho borrower collateral accounting remained. This is a confirmed cross-protocol bad-debt mechanism, but the required action is privileged, the collateral is already gone, the target market has no idle cash, and the inspected exit is uneconomic.",
   "limitations": [
     "Borrower debt is accrued from direct market and position state using the source borrowRateView and Morpho Taylor-compounding formula at the pinned block; it remains an estimate of the next liquidation call because later block time/rate may differ.",
     "ParaSwap quote was indexed at block 26558998, not the fixed on-chain position block 26558993; it is an estimate and no swap was simulated.",
     "wstUSR totalAssets is an accounting conversion through stUSR; it is not proof that millions of USR can be withdrawn or sold. Verified source routes wstUSR redemption to stUSR.withdraw, which transfers USR from stUSR.",
-    "The direct liquidation eth_call is a read-only simulation of a 1-wei seizure; no transaction or state change occurred."
-  ]
+    "The direct liquidation eth_call is a read-only simulation of a 1-wei seizure; no transaction or state change occurred.",
+    "The origin and authorization history of the Safe transaction are not reconstructed beyond the successful on-chain Safe call and verified WstUSR role-gated source; historical hasRole eth_call is unavailable from the configured public RPC archive endpoint."
+  ],
+  "resolvBlacklistBurn": {
+    "transactionHash": "0x19388c23f35f575fe80013508735072e03f905e9c334a505f98eb3c6f2f7040e",
+    "blockNumber": 25195458,
+    "blockHex": "0x18073c2",
+    "blockTimestamp": 1779990719,
+    "timestampUTC": "2026-05-28T17:51:59Z",
+    "account": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+    "events": [
+      "AddedToBlacklist(Morpho core)",
+      "Transfer(wstUSR, Morpho core, zero)",
+      "BurnedFromBlacklist(Morpho core)",
+      "Transfer(USR, wstUSR, zero)"
+    ],
+    "wstUSRBurnRaw": "6023455924168836546314296",
+    "wstUSRBurn": 6023455.924168836,
+    "underlyingUSRBurnRaw": "6824371721819337371346598",
+    "underlyingUSRBurn": 6824371.721819337,
+    "order": "Blacklist and burn logs occur in the same successful Safe transaction; the wstUSR and USR Transfer-to-zero logs confirm both burns.",
+    "morphoPositionEventHistoryForBorrower": {
+      "supplyEvents": 59,
+      "supplyRaw": "4059320799058334521627873",
+      "withdrawEvents": 0,
+      "liquidationEvents": 1,
+      "liquidatedWstUSRRaw": "1015034730707700992",
+      "netRecordedCollateralRaw": "4059319784023603813926881",
+      "matchesCurrentPosition": true
+    },
+    "sourceControl": "WstUSR.sol:41-73 grants BLACKLISTER_ROLE in initializeV2; addToBlacklist and burnFromBlacklist both require onlyRole(BLACKLISTER_ROLE); burnFromBlacklist burns wstUSR, withdraws the corresponding USR from stUSR, then burns that USR."
+  },
+  "historicalPositionFormation": {
+    "transactionHash": "0xe289853646ff7d2de429385ef27cb2a584043baf3bd9f8213cc6550f66234bac",
+    "blockNumber": 24710130,
+    "timestampUTC": "2026-03-22T02:41:35Z",
+    "from": "0xc0ffeebabe5d496b2dde509f9fa189c25cf29671",
+    "to": "0xe08d97e151473a848c3d9ca3f323cb720472d015",
+    "receiptLogCount": 63,
+    "verifiedReceiptEvents": {
+      "morphoFlashLoanDAI": "165250.573939",
+      "morphoFlashLoanWstUSR": "25801.163589",
+      "balancerFlashBorrowWstUSR": "9.908239",
+      "fluidLiquidityLayerInteraction": true,
+      "morphoWstUSRCollateralSupplied": "171920.422597",
+      "morphoUSDCBorrowed": "165250.573939",
+      "otherObservedSystems": ["Maker DssLitePsm", "Uniswap V3", "USDT", "WETH", "other Morpho markets"]
+    },
+    "interpretation": "Receipt confirms atomic cross-protocol leverage and flash-loan settlement, but not net profitability; all asset balance deltas, Fluid debt, swap costs, and gas require full trace reconciliation.",
+    "fluidCurrentApiObservation": {
+      "observedUTC": "2026-12-04T20:16:00Z",
+      "endpoint": "/v2/borrowing/1/users/0xe08d97e151473a848c3d9ca3f323cb720472d015/nfts",
+      "response": [],
+      "blockPinned": false,
+      "interpretation": "No currently indexed Fluid borrowing NFT; API response is not a same-block on-chain debt proof."
+    }
+  }
 }

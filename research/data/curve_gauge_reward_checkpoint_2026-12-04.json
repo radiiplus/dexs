@@ -1,0 +1,44 @@
+{
+  "chain": "Ethereum",
+  "block": 26558234,
+  "block_hex": "0x1953f1a",
+  "block_timestamp_utc": "2026-12-04T17:18:11Z",
+  "discovery": "Curve factory-stable-ng pool inventory for DOLA/sUSDS returned gauge 0x8b0abcfc78a5c14520682fcd76a0e52b71126079",
+  "gauge": "0x8b0abcfc78a5c14520682fcd76a0e52b71126079",
+  "pool": "0x8b83c4aa949254895507d09365229bc3a8c7f710",
+  "onchain_reads": {
+    "version": "v6.2.0",
+    "lp_token": "0x8b83c4aa949254895507d09365229bc3a8c7f710",
+    "totalSupply_raw": "5422172529489691561903725",
+    "working_supply_raw": "3957965113621558612693862",
+    "reward_count": 1,
+    "reward_tokens_0": "0x865377367054516e17014CcdED1e7d814EDC9ce4",
+    "reward_token_symbol": "DOLA",
+    "reward_data": {
+      "token": "0x0000000000000000000000000000000000000000",
+      "distributor": "0x9d5df30f475cea915b1ed4c0cca59255c897b61b",
+      "period_finish": 1778860715,
+      "period_finish_utc": "2026-05-15T15:58:35Z",
+      "rate_raw": "7160212713758629",
+      "last_update": 1778860715,
+      "integral_raw": "13794584578009115"
+    },
+    "totalSupply_LP": 5422172.529489691,
+    "working_supply": 3957965.1136215585
+  },
+  "source": {
+    "repo": "curvefi/stableswap-ng",
+    "branch": "feat/gauge-6.2.0",
+    "commit": "e9423706384ac4549f772d43534125667ee7dc35",
+    "path": "contracts/main/LiquidityGauge.vy",
+    "relevant_functions": {
+      "_checkpoint": "249-326",
+      "_checkpoint_rewards": "330-398",
+      "deposit": "457-484",
+      "withdraw": "489-518",
+      "claim_rewards": "520-537",
+      "claimable_reward": "884-901"
+    }
+  },
+  "conclusion": "The deployed gauge reports version v6.2.0. Deposit checkpoints existing user CRV and external reward balances before increasing balance/supply. New LP capital does not earn past emissions; same-block flashloaned liquidity has no time to accrue. The gauge DOLA reward period had already ended before this snapshot. No tx simulation or transaction submission."
+}

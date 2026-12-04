@@ -1,0 +1,87 @@
+{
+  "candidate_id": "WEETH-CURVE-UNIV3-ARB-01",
+  "chain": "ethereum",
+  "block_number": 26558293,
+  "block_tag": "0x1953f55",
+  "snapshot_date_utc": "2026-12-04",
+  "route_assets": ["WETH", "weETH"],
+  "venues": {
+    "curve_stableswap_ng": {
+      "address": "0xDB74dfDD3BB46bE8Ce6C33dC9D82777BCFc3dEd5",
+      "coin_order": ["WETH", "weETH"],
+      "discovery_tvl_usd_approx": 5550000,
+      "quote_method": "pinned-block get_dy view calls"
+    },
+    "uniswap_v3_fee_500": {
+      "address": "0x7a415b19932c0105c82fdb6b720bb01b0cc2cae3",
+      "fee": 500,
+      "liquidity_raw": "2252933091886505828704283",
+      "discovery_tvl_usd_approx": 7360000
+    },
+    "uniswap_v3_fee_100": {
+      "address": "0x202a6012894ae5c288ea824cbc8a9bfb26a49b93",
+      "fee": 100,
+      "liquidity_raw": "946143575508753993531651",
+      "discovery_tvl_usd_approx": 3320000
+    }
+  },
+  "token": {
+    "weETH": "0xCd5fE23C85820F7B72D0926FC9b05b43E359b7ee",
+    "WETH": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+  },
+  "curve_weth_to_weeth": {
+    "0.1": 0.09018795934936867,
+    "1": 0.9018785440072715,
+    "10": 9.018682153391415,
+    "50": 45.09128396887724,
+    "100": 90.17791703731992,
+    "250": 225.4179162126872,
+    "500": 450.7778675974526
+  },
+  "curve_then_uniswap_v3_weth_output": {
+    "fee_500": {
+      "0.1": 0.09982220508273008,
+      "1": 0.9982205109626485,
+      "10": 9.982052963769492,
+      "50": 49.907070371370516,
+      "100": 99.8068923372878,
+      "250": 249.4717343035711,
+      "500": 498.82684218075366
+    },
+    "fee_100": {
+      "0.1": 0.09989211062196059,
+      "1": 0.9989190419613329,
+      "10": 9.98898583773944,
+      "50": 49.94056984235485,
+      "100": 99.87098045224585,
+      "250": 249.6101422134411,
+      "500": 499.031041718554
+    }
+  },
+  "reverse_route_note": "Uniswap QuoterV2 weETH output plateaus at roughly 0.03189 weETH for 0.1 WETH and 0.04037 weETH for 1 WETH and larger fee-100 inputs; fee-500 output plateaus at roughly 0.03130 weETH from 1 WETH upward. Curve outputs then remain far below WETH principal. Treat as price-limit/partial execution, not a complete repayable route.",
+  "interpretation": "Both complete Curve-to-Uniswap route directions tested were gross negative before flash financing, gas, and other execution costs. Smallest sampled loss was approximately 0.000107889 WETH for fee-100 at 0.1 WETH input.",
+  "second_curve_pool": {
+    "address": "0x13947303F63b363876868D070F14dc865C36463b",
+    "coin_order": ["weETH", "WETH"],
+    "discovery_tvl_usd_approx": 14800,
+    "same_block_pool_to_pool_quotes": {
+      "main_WETH_weETH_then_small_weETH_WETH": {
+        "0.001": {"intermediate_weETH": 0.0009018797090881, "output_WETH": 0.000999701244656834, "gross_delta_WETH": -0.000000298755343166},
+        "0.01": {"intermediate_weETH": 0.009018796985861615, "output_WETH": 0.009996913243373342, "gross_delta_WETH": -0.000003086756626658},
+        "0.1": {"intermediate_weETH": 0.09018795934936867, "output_WETH": 0.09995913478931658, "gross_delta_WETH": -0.00004086521068342},
+        "0.2": {"intermediate_weETH": 0.18037589534613876, "output_WETH": 0.19989568265775434, "gross_delta_WETH": -0.000104317342245669},
+        "0.5": {"intermediate_weETH": 0.4509395633359936, "output_WETH": 0.49956228510280537, "gross_delta_WETH": -0.00043771489719463},
+        "1": {"intermediate_weETH": 0.9018785440072715, "output_WETH": 0.9984602842728592, "gross_delta_WETH": -0.0015397157271408}
+      },
+      "small_WETH_weETH_then_main_weETH_WETH": {
+        "0.001": {"intermediate_weETH": 0.000901965668173915, "output_WETH": 0.000999933413778425, "gross_delta_WETH": -0.000000066586221575},
+        "0.01": {"intermediate_weETH": 0.00901956765782182, "output_WETH": 0.00999923532001989, "gross_delta_WETH": -0.00000076467998011},
+        "0.1": {"intermediate_weETH": 0.0901868351252577, "output_WETH": 0.0999825389921942, "gross_delta_WETH": -0.0000174610078058},
+        "0.2": {"intermediate_weETH": 0.18035424836089506, "output_WETH": 0.19994351895027354, "gross_delta_WETH": -0.00005648104972646},
+        "0.5": {"intermediate_weETH": 0.450742237216324, "output_WETH": 0.499699632847677, "gross_delta_WETH": -0.000300367152323},
+        "1": {"intermediate_weETH": 0.9010065322167137, "output_WETH": 0.9988687212456011, "gross_delta_WETH": -0.0011312787543989}
+      }
+    },
+    "quote_method": "Read-only Curve StableSwapNG get_dy calls composed across two independent pools at the same pinned block; no transaction simulation or submission."
+  }
+}

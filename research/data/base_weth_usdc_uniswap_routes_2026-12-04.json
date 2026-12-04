@@ -1,0 +1,50 @@
+{
+  "candidate_id": "BASE-WETH-USDC-UNIV3-PANCAKE-01",
+  "chain": "Base",
+  "block_number": 66077067,
+  "block_tag": "0x3f0418b",
+  "block_hash": "0xafb487aa01d4f82a5192efb365c2a2b831b182c7acdc314f9f58484d11c41c81",
+  "timestamp_utc": "2026-12-04T17:36:29Z",
+  "tokens": {
+    "WETH": "0x4200000000000000000000000000000000000006",
+    "USDC": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+  },
+  "pools": {
+    "uniswap_v3_fee_3000": {
+      "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+      "liquidity_raw": "20209829553258573853",
+      "discovery_liquidity_usd_approx": 98536316
+    },
+    "pancakeswap_v3_fee_100": {
+      "address": "0x72ab388e2e2f6facef59e3c3fa2c4e29011c2d38",
+      "liquidity_raw": "206860808188651999",
+      "discovery_liquidity_usd_approx": 2847852
+    }
+  },
+  "method": "Read-only Uniswap and PancakeSwap V3 QuoterV2 quoteExactInputSingle calls at one Base block. Pool token order, factory, fee and active liquidity were read directly; PancakeSwap factory getPool resolved the Pancake pool address. DexScreener was discovery context only. No transaction simulation or submission.",
+  "weth_to_usdc_uniswap_then_usdc_to_weth_pancake": {
+    "0.001 WETH": {"intermediate_USDC": 1.545927, "output_WETH": 0.000996261913292803, "gross_delta_WETH": -0.000003738086707197},
+    "0.01 WETH": {"intermediate_USDC": 15.459274, "output_WETH": 0.009962607279276106, "gross_delta_WETH": -0.000037392720723894},
+    "0.1 WETH": {"intermediate_USDC": 154.592716, "output_WETH": 0.09962435600337835, "gross_delta_WETH": -0.000375643996621655},
+    "1 WETH": {"intermediate_USDC": 1545.92446, "output_WETH": 0.9960717822407503, "gross_delta_WETH": -0.003928217759249675},
+    "10 WETH": {"intermediate_USDC": 15458.974332, "output_WETH": 9.94362885481148, "gross_delta_WETH": -0.05637114518851938}
+  },
+  "weth_to_usdc_pancake_then_usdc_to_weth_uniswap": {
+    "0.001 WETH": {"intermediate_USDC": 1.551416, "output_WETH": 0.000997537562614513, "gross_delta_WETH": -0.000002462437385487},
+    "0.01 WETH": {"intermediate_USDC": 15.514135, "output_WETH": 0.009975363843084282, "gross_delta_WETH": -0.000024636156915718},
+    "0.1 WETH": {"intermediate_USDC": 155.138692, "output_WETH": 0.09975191516776781, "gross_delta_WETH": -0.000248084832232195},
+    "1 WETH": {"intermediate_USDC": 1551.121112, "output_WETH": 0.9973465022811959, "gross_delta_WETH": -0.002653497718804077},
+    "10 WETH": {"intermediate_USDC": 15483.503139, "output_WETH": 9.955475461396476, "gross_delta_WETH": -0.04452453860352357}
+  },
+  "usdc_to_weth_uniswap_then_weth_to_usdc_pancake": {
+    "100 USDC": {"intermediate_WETH": 0.0642985456228878, "output_USDC": 99.7526, "gross_delta_USDC": -0.2474},
+    "1000 USDC": {"intermediate_WETH": 0.642984731244505, "output_USDC": 997.414982, "gross_delta_USDC": -2.585018},
+    "10000 USDC": {"intermediate_WETH": 6.429774814906926, "output_USDC": 9962.956714, "gross_delta_USDC": -37.043286}
+  },
+  "usdc_to_weth_pancake_then_weth_to_usdc_uniswap": {
+    "100 USDC": {"intermediate_WETH": 0.06444354245694456, "output_USDC": 99.625029, "gross_delta_USDC": -0.374971},
+    "1000 USDC": {"intermediate_WETH": 0.6443642768887643, "output_USDC": 996.139185, "gross_delta_USDC": -3.860815},
+    "10000 USDC": {"intermediate_WETH": 6.436546803113342, "output_USDC": 9950.310059, "gross_delta_USDC": -49.689941}
+  },
+  "interpretation": "All sampled cross-protocol routes are gross negative before gas and flash fees. Best tested return is 0.99753756 WETH from 1 WETH through PancakeSwap then Uniswap, a loss of 0.00246244 WETH. Larger sizes lose more."
+}

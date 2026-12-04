@@ -1,0 +1,47 @@
+{
+  "candidate_id": "CBETH-UNIV3-FEETIER-ARB-01",
+  "chain": "ethereum",
+  "block_number": 26558293,
+  "block_tag": "0x1953f55",
+  "block_hash": "0x37eb37339a433584af5eac8bd233f8049e89ea6a93ba083f7a54f9d01407faa5",
+  "token0": "cbETH",
+  "token0_address": "0xBe9895146f7AF43049ca1c1AE358B0541Ea49704",
+  "token1": "WETH",
+  "token1_address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+  "pools": {
+    "fee_500": {
+      "address": "0x840deeef2f115cf50da625f7368c24af6fe74410",
+      "liquidity_raw": "417009555354543836590",
+      "discovery_reserve_usd_approx": 97986.99
+    },
+    "fee_100": {
+      "address": "0x177622e79acece98c39f6e12fa78ac7fc8a8bf62",
+      "liquidity_raw": "23954047332727837001",
+      "discovery_reserve_usd_approx": 14410.03
+    }
+  },
+  "method": "Read-only eth_call to Uniswap V3 QuoterV2 quoteExactInputSingle at the pinned block; each route leg used the other pool, so pool state does not overlap. No transaction simulation or submission.",
+  "cbeth_to_weth_fee500_then_weth_to_cbeth_fee100": {
+    "0.0002": {"intermediate_weth": 0.000228459158700674, "output_cbeth": 0.000200061555087958, "gross_delta_cbeth": 0.000000061555087958},
+    "0.0005": {"intermediate_weth": 0.000571147457711702, "output_cbeth": 0.00050014680792644, "gross_delta_cbeth": 0.00000014680792644},
+    "0.001": {"intermediate_weth": 0.001142293451959795, "output_cbeth": 0.001000270017432143, "gross_delta_cbeth": 0.000000270017432143},
+    "0.0015": {"intermediate_weth": 0.001713437982749901, "output_cbeth": 0.001500369630187231, "gross_delta_cbeth": 0.000000369630187231},
+    "0.002": {"intermediate_weth": 0.002284581050087648, "output_cbeth": 0.002000445647861676, "gross_delta_cbeth": 0.000000445647861676},
+    "0.0025": {"intermediate_weth": 0.002855722653978658, "output_cbeth": 0.002500498072125288, "gross_delta_cbeth": 0.000000498072125288},
+    "0.003": {"intermediate_weth": 0.003426862794428557, "output_cbeth": 0.003000526904647722, "gross_delta_cbeth": 0.000000526904647722},
+    "0.004": {"intermediate_weth": 0.00456913868502752, "output_cbeth": 0.00400051380114688, "gross_delta_cbeth": 0.00000051380114688},
+    "0.005": {"intermediate_weth": 0.005711408721929533, "output_cbeth": 0.005000406350713232, "gross_delta_cbeth": 0.000000406350713232},
+    "0.01": {"intermediate_weth": 0.011422671102560226, "output_cbeth": 0.009998454361769356, "gross_delta_cbeth": -0.000001545638230644}
+  },
+  "weth_to_cbeth_fee100_then_cbeth_to_weth_fee500": {
+    "0.01": {"intermediate_cbeth": 0.008753652910154298, "output_weth": 0.009999041745493377, "gross_delta_weth": -0.000000958254506623},
+    "0.1": {"intermediate_cbeth": 0.08722996771408302, "output_weth": 0.09962020995562883, "gross_delta_weth": -0.000379790044371178},
+    "1": {"intermediate_cbeth": 0.17605457042295994, "output_weth": 0.20102247246348026, "gross_delta_weth": -0.7989775275365197}
+  },
+  "weth_to_cbeth_fee500_then_cbeth_to_weth_fee100": {
+    "0.01": {"intermediate_cbeth": 0.008745347277756934, "output_weth": 0.009980720120718031, "gross_delta_weth": -0.000019279879281969},
+    "0.1": {"intermediate_cbeth": 0.08743583024198982, "output_weth": 0.09968830793582173, "gross_delta_weth": -0.000311692064178277},
+    "1": {"intermediate_cbeth": 0.17605457042295994, "output_weth": 0.20102247246348026, "gross_delta_weth": -0.7989775275365197}
+  },
+  "interpretation": "One direction has a tiny gross quote advantage for cbETH inputs below roughly 0.008 cbETH, peaking near 0.003 cbETH at about 5.27e-7 cbETH (roughly $0.001 at discovery price). A two-swap executor's gas cost and any flash funding cost overwhelm it by orders of magnitude. At larger sizes the fee-100 pool reaches a price boundary and cannot provide a closed route. This is not a profitable candidate."
+}

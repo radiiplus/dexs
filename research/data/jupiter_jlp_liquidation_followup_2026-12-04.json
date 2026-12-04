@@ -1,0 +1,150 @@
+{
+  "candidate_id": "JLP-01",
+  "observed_utc": "2026-12-04T21:55:18Z",
+  "classification": "near-liquidation / monitor; conditional liquidation route is positive in current quotes, but borrower is not liquidatable and liquidation sizing is not transaction-simulated",
+  "borrower_api": {
+    "endpoint": "https://lite-api.jup.ag/lend/v1/borrow/positions?market=main&users=<owner>",
+    "snapshot_has_slot": false,
+    "owner": "AMomy5832Xfn9qU54RGo5KoxsRyDH1y1HAv1s5cCnCBL",
+    "position_id": 102,
+    "position_nft": "44C8Y3GgihBKb4TPT1dgPR6CMbSDTvXShpBuHuLSihFp",
+    "position_pda": "2ULWLkiYMAYS4siimBZYAz6QQvdGGKR72A3bPZtndUos",
+    "vault_id": 58,
+    "vault": "3b5bK5PspMmVmA6ZkqXcKtLTskPJGvkJZqjCezspLBu8",
+    "jlp_amount": 22204.262612,
+    "jlp_raw_in_api_units": "22204262612",
+    "jupusd_debt": 65221.086078,
+    "jupusd_debt_raw": "65221086078",
+    "is_liquidated": false,
+    "position_tick": 690,
+    "top_tick": 698,
+    "oracle_jlp_usd": 3.30683288,
+    "jupusd_usd": 0.998856781904,
+    "liquidation_threshold_pct": 90,
+    "liquidation_penalty_pct": 3,
+    "liquidation_max_limit_pct": 95,
+    "estimated_hf": 1.0143780957372661,
+    "relative_jlp_oracle_decline_to_hf_1_pct": 1.4174296347375215,
+    "oracle_timestamp_ms": 1796421306320,
+    "token_price_updated_at": "2026-12-04T21:54:06Z"
+  },
+  "direct_chain_verification": {
+    "rpc": "https://api.mainnet-beta.solana.com",
+    "commitment": "confirmed",
+    "slot": 477532459,
+    "idl_source_commit": "7960a14a5a760abc41db3ed1395dc5cb56a1f8db",
+    "idl_account_layout": "jup-ag/jupiter-lend target/idl/vaults.json Position",
+    "position_pda_owner_program": "jupr81YtYssSyPt8jbnGuiWon5f6x9TcDEFxYe3Bdzi",
+    "position_pda_data_length": 71,
+    "decoded_position": {
+      "vault_id": 58,
+      "nft_id": 102,
+      "position_mint": "44C8Y3GgihBKb4TPT1dgPR6CMbSDTvXShpBuHuLSihFp",
+      "supply_only": false,
+      "tick": 690,
+      "tick_id": 1,
+      "supply_amount_raw": "22204262612385",
+      "dust_debt_amount_raw": "45321571182"
+    },
+    "nft_token_account": "7Hpyqd84xS3omQT1cG52NcFfj8sZjDHGM88qmnuWJZUg",
+    "nft_mint_matches_position": true,
+    "nft_owner": "AMomy5832Xfn9qU54RGo5KoxsRyDH1y1HAv1s5cCnCBL",
+    "nft_amount": 1,
+    "oracle_source_feed": "AyxByfn15hAEhR4G2jR89kqEXZwbaWX4sgyTpGCxSom8",
+    "oracle_account": "2ut2BsiJP3DVdxvPvYWxuLgjHvx2nFLtxNM6j6GzdNYT",
+    "health_factor_not_decoded_from_raw_position_account": true,
+    "vault_config_account": "3b5bK5PspMmVmA6ZkqXcKtLTskPJGvkJZqjCezspLBu8",
+    "vault_config_slot": 477533235,
+    "vault_config_decoded": {
+      "vault_id": 58,
+      "collateral_factor": 850,
+      "liquidation_threshold": 900,
+      "liquidation_max_limit": 950,
+      "withdraw_gap": 50,
+      "liquidation_penalty": 300,
+      "borrow_fee": 0,
+      "oracle": "2ut2BsiJP3DVdxvPvYWxuLgjHvx2nFLtxNM6j6GzdNYT",
+      "supply_token": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+      "borrow_token": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD"
+    },
+    "historical_feed_state": {
+      "slot": 477469785,
+      "state": "FLAGGED",
+      "note": "Earlier observation only; not confirmed at latest snapshot."
+    }
+  },
+  "flashloan": {
+    "program_id": "jupgfSgfuAXv4B6R2Uxu85Z1qdzgju79s6MfZekN6XS",
+    "source_commit": "7960a14a5a760abc41db3ed1395dc5cb56a1f8db",
+    "idl": "target/idl/flashloan.json",
+    "admin_pda": "ALXWtv2P4GqH1B7Lq731joag52yRBRqmHV4naiXPTYWL",
+    "onchain_slot": 477532459,
+    "admin_status": 1,
+    "fee_raw": 0,
+    "active_flashloan": false,
+    "active_flashloan_amount_raw": "0",
+    "borrow_asset": "JupUSD",
+    "borrow_asset_reserve_pda": "2tQE8jVR5ezDw3PDa21BNzfyQ14Ug5cTf6n3swJNjkod",
+    "liquidity_token_vault": "9kGqd5zsQGaFfFPdUuEgbRM4V7x72Jdt7WTS4uRouAQ7",
+    "underlying_balance_raw": "2387936277896",
+    "underlying_balance_jupusd": 2387936.277896,
+    "planned_flash_principal_jupusd": 65221.086078,
+    "capacity_multiple": 36.61,
+    "fee_source": "FlashloanAdmin.flashloan_fee field decoded using published Anchor IDL at the stated deployed account and slot",
+    "reserve_balance_slot": 477532513
+  },
+  "conditional_liquidation_model": {
+    "repay_full_debt_jupusd": 65221.086078,
+    "collateral_multiplier_assumed": 1.03,
+    "jlp_seized_estimate": 20291.596918172505,
+    "formula": "debt * JupUSD/USD price * (1 + 300 bps) / JLP liquidation oracle price",
+    "warnings": [
+      "Full-debt liquidation acceptance and exact returned collateral amount are not yet derived from executable source; the deployed program source is not public in this repo.",
+      "Current HF is above 1; liquidation instruction should be rejected at the current state.",
+      "At risk ratio beyond the 95% liquidation max limit, official docs say debt may be protocol-absorbed, changing the path."
+    ]
+  },
+  "router_quotes": {
+    "provider": "Jupiter Swap API through lite-api.jup.ag",
+    "settings": {
+      "exit": "ExactIn, 50 bps slippage",
+      "repay_conversion": "ExactOut, 50 bps slippage"
+    },
+    "exit_jlp_to_usdc": {
+      "context_slot": 477532298,
+      "input_jlp_raw": "20291596918",
+      "output_usdc_raw": "66961737838",
+      "minimum_usdc_raw": "66626929149",
+      "price_impact_pct": "0.0049276965109083508870712505",
+      "route_labels": [
+        "GoonFi V2 JLP to JupUSD",
+        "Whirlpool JupUSD to USDC",
+        "Whirlpool JLP to SOL",
+        "BisonFi SOL to USDC",
+        "Jupiter Perps JLP to USDC"
+      ]
+    },
+    "usdc_to_jupusd_exact_out": {
+      "context_slot": 477532299,
+      "input_usdc_raw": "65217811384",
+      "output_jupusd_raw": "65221086078",
+      "max_usdc_raw": "65543900441",
+      "price_impact_pct": "0.0001997322330506664795245237",
+      "route_labels": [
+        "Whirlpool USDC to JupUSD"
+      ]
+    }
+  },
+  "conditional_economics": {
+    "gross_at_router_quotes_usd": 1743.926454,
+    "surplus_if_both_quotes_hit_stated_slippage_bounds_usd": 1083.028708,
+    "gas_flash_fee_and_liquidation_costs": "Jupiter flashloan fee read as zero; Solana base/priority fees and liquidation-specific costs not measured. The $1,083 figure is before network costs, liquidator competition and any difference between quoted collateral seizure and actual protocol computation."
+  },
+  "source_and_deployment_limits": [
+    "The Jupiter Borrow API is indexed and has no position row block/slot; read-only Solana RPC independently decoded the current Position PDA and NFT owner, but API supplies current accrued debt/oracle valuations.",
+    "Jupiter Lend program source is not published; the public repository contains Anchor IDLs and reference code, not the deployed Rust liquidation implementation. No deployed bytecode-to-source equivalence test is available for Solana.",
+    "Jupiter official docs describe liquidations and no-fee flashloans, but the exact deployed liquidation calculation and this bundle were not simulated.",
+    "Jupiter quotes are off-chain estimates, with route updateContextSlot values at 477532298-477532299; quotes are not fill guarantees.",
+    "No transactions or simulations were submitted."
+  ]
+}

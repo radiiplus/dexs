@@ -1,0 +1,2096 @@
+{
+  "discovery": "DeFiLlama protocol category Prediction Market (Polymarket) followed by public Gamma API and CLOB orderbooks",
+  "queryUTC": "2026-12-04T20:41:51.863789+00:00",
+  "marketQuery": "active=true&closed=false&limit=100&order=volume24hr&ascending=false",
+  "marketRows": 100,
+  "binaryMarketsWithTwoSidedBooks": 63,
+  "unusableOrNonbinaryRows": 37,
+  "bestBuyCompleteSetCost": 1.001,
+  "marketWithBestBuy": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+  "bestSellCompleteSetProceeds": 0.999,
+  "marketWithBestSell": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+  "positiveRawCompleteSetBuyEdges": 0,
+  "positiveRawCompleteSetSellEdges": 0,
+  "interpretation": "Top-of-book paired outcome prices showed no gross complete-set arbitrage among scanned binary markets. Orders are off-chain snapshots, not a fill guarantee. Fees and settlement gas reduce proceeds.",
+  "markets": [
+    {
+      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+      "conditionId": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+      "tokenIds": [
+        "42865728742506860386768556888821101266630139112044622335353850919229585308601",
+        "8077351031134730167836761678618167504307708651130165095377248922919635337796"
+      ],
+      "volume24h": 2789637.899976,
+      "liquidityDiscovery": "671073.11513",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416893002,
+        1796416893002
+      ],
+      "outcome0": {
+        "bestBid": 0.017,
+        "bidSize": 199992.04,
+        "bestAsk": 0.018,
+        "askSize": 69572.36
+      },
+      "outcome1": {
+        "bestBid": 0.982,
+        "bidSize": 69572.36,
+        "bestAsk": 0.983,
+        "askSize": 199992.04
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:33.002000+00:00"
+    },
+    {
+      "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+      "conditionId": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+      "tokenIds": [
+        "35090254409399344650860070211816464534198960801264823587796928404808383727584",
+        "17037715451587457598270390992151934195448806241696976473961259598235638233970"
+      ],
+      "volume24h": 2213153.217435001,
+      "liquidityDiscovery": "741610.30471",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416891932,
+        1796416891932
+      ],
+      "outcome0": {
+        "bestBid": 0.019,
+        "bidSize": 310.34,
+        "bestAsk": 0.02,
+        "askSize": 250024.99
+      },
+      "outcome1": {
+        "bestBid": 0.98,
+        "bidSize": 250024.99,
+        "bestAsk": 0.981,
+        "askSize": 310.34
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:31.932000+00:00"
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "conditionId": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+      "tokenIds": [
+        "111662129652828266889360374468657435151479595863413519836161861837506140152890",
+        "94483965432909797688470702512207472940215538148754820061518518664128018848687"
+      ],
+      "volume24h": 2024298.3058250009,
+      "liquidityDiscovery": "725937.03931",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416894049,
+        1796416894049
+      ],
+      "outcome0": {
+        "bestBid": 0.963,
+        "bidSize": 15086.37,
+        "bestAsk": 0.964,
+        "askSize": 168.57
+      },
+      "outcome1": {
+        "bestBid": 0.036,
+        "bidSize": 168.57,
+        "bestAsk": 0.037,
+        "askSize": 15086.37
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:34.049000+00:00"
+    },
+    {
+      "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+      "conditionId": "0xf17ad24eb4ad57926495b114149c765b9b95bc286eadc91cbbfa901ceb10d0b8",
+      "tokenIds": [
+        "77367448845023382525249480243608609306658725883285195065573683809293972009019",
+        "23677896678650147625251750117853328843601853501710889530409633595389256242910"
+      ],
+      "volume24h": 1316441.302,
+      "liquidityDiscovery": "844180.61931",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416888909,
+        1796416888909
+      ],
+      "outcome0": {
+        "bestBid": 0.001,
+        "bidSize": 1634626.81,
+        "bestAsk": 0.002,
+        "askSize": 695712.82
+      },
+      "outcome1": {
+        "bestBid": 0.998,
+        "bidSize": 695712.82,
+        "bestAsk": 0.999,
+        "askSize": 1634626.81
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:28.909000+00:00"
+    },
+    {
+      "question": "Will Paris Saint-Germain FC win on 2026-12-04?",
+      "conditionId": "0xdfb674d9eb1ca2f4b1c38d36562b725d6dca8364b3b1eea2dafc773608959c80",
+      "tokenIds": [
+        "56766704504589537417119461476407464198158915644205212964421261364010493123785",
+        "33748178601941852783056114873418965902944929138778460252404676407918318867810"
+      ],
+      "volume24h": 872447.7944970002,
+      "liquidityDiscovery": "190692.22916",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416907287,
+        1796416907287
+      ],
+      "outcome0": {
+        "bestBid": 0.966,
+        "bidSize": 3566.15,
+        "bestAsk": 0.969,
+        "askSize": 96.75
+      },
+      "outcome1": {
+        "bestBid": 0.031,
+        "bidSize": 96.75,
+        "bestAsk": 0.034,
+        "askSize": 3566.15
+      },
+      "completeSetBuyCostTop": 1.003,
+      "completeSetSellProceedsTop": 0.997,
+      "rawBuyEdgePerSet": -0.0029999999999998916,
+      "rawSellEdgePerSet": -0.0030000000000000027,
+      "bookSnapshotUTC": "2026-12-04T20:41:47.287000+00:00"
+    },
+    {
+      "question": "Will AS Roma win on 2026-12-04?",
+      "conditionId": "0xd3322de35d396382e6dc916e2412107288071043322233ad45bd0ce681388420",
+      "tokenIds": [
+        "67787211125477515280793519010774030200077488315546845781938309292346575695984",
+        "6797090688303711967885336284682629263616373825992142525965029415544980987825"
+      ],
+      "volume24h": 721771.1753620005,
+      "liquidityDiscovery": "306712.2819",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416906002,
+        1796416906002
+      ],
+      "outcome0": {
+        "bestBid": 0.21,
+        "bidSize": 22229.9,
+        "bestAsk": 0.22,
+        "askSize": 62258.13
+      },
+      "outcome1": {
+        "bestBid": 0.78,
+        "bidSize": 62258.13,
+        "bestAsk": 0.79,
+        "askSize": 22229.9
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:46.002000+00:00"
+    },
+    {
+      "question": "Will SC Paderborn 07 win on 2026-12-04?",
+      "conditionId": "0x9c62dab7270c2c182605237f2e28df76e3522cca453fdcd7d789e5e3645a9749",
+      "tokenIds": [
+        "30712410991552891548926790713283586981483290850750983360155578163662913092163",
+        "108044919320668742372876646921572363487975345590281039705586171867062184864037"
+      ],
+      "volume24h": 466710.12274900003,
+      "liquidityDiscovery": "254030.72127",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416908005,
+        1796416908005
+      ],
+      "outcome0": {
+        "bestBid": 0.021,
+        "bidSize": 332.88,
+        "bestAsk": 0.022,
+        "askSize": 8642.82
+      },
+      "outcome1": {
+        "bestBid": 0.978,
+        "bidSize": 8642.82,
+        "bestAsk": 0.979,
+        "askSize": 332.88
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.005000+00:00"
+    },
+    {
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "conditionId": "0x3b0107a80edd066fe987784d7ab5963c177888433efbec10689951c17320606c",
+      "tokenIds": [
+        "112007327373263623178671509828927834172092799802464528122988153704237637965568",
+        "69471008782374192790909758203453762302247599306255707151301915677252063291760"
+      ],
+      "volume24h": 401501.75122800004,
+      "liquidityDiscovery": "161720.2118",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416885251,
+        1796416885251
+      ],
+      "outcome0": {
+        "bestBid": 0.044,
+        "bidSize": 20.63,
+        "bestAsk": 0.046,
+        "askSize": 33882.14
+      },
+      "outcome1": {
+        "bestBid": 0.954,
+        "bidSize": 33882.14,
+        "bestAsk": 0.956,
+        "askSize": 20.63
+      },
+      "completeSetBuyCostTop": 1.002,
+      "completeSetSellProceedsTop": 0.998,
+      "rawBuyEdgePerSet": -0.0020000000000000018,
+      "rawSellEdgePerSet": -0.0020000000000000018,
+      "bookSnapshotUTC": "2026-12-04T20:41:25.251000+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+      "conditionId": "0x024b68f77bfc019341ee3db8f57c103334e4b9430bba4746d8c94aafd8b36fee",
+      "tokenIds": [
+        "9894510651052373088408067031031513212801618531203062911959630395716258202132",
+        "20326394798700413571801660749437036272627203479853632032510011746755865615562"
+      ],
+      "volume24h": 387142.660672,
+      "liquidityDiscovery": "129774.32495",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416908167,
+        1796416908389
+      ],
+      "outcome0": {
+        "bestBid": 0.615,
+        "bidSize": 264.0,
+        "bestAsk": 0.635,
+        "askSize": 231.99
+      },
+      "outcome1": {
+        "bestBid": 0.365,
+        "bidSize": 231.99,
+        "bestAsk": 0.385,
+        "askSize": 264.0
+      },
+      "completeSetBuyCostTop": 1.02,
+      "completeSetSellProceedsTop": 0.98,
+      "rawBuyEdgePerSet": -0.020000000000000018,
+      "rawSellEdgePerSet": -0.020000000000000018,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.167000+00:00"
+    },
+    {
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "conditionId": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
+      "tokenIds": [
+        "104615288227641223664925298123106338941144556766166776051999421272793374618107",
+        "31974660829317869547552665064188378890255329823905672028246249390064124452340"
+      ],
+      "volume24h": 375883.167446,
+      "liquidityDiscovery": "53249.60143",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416906765,
+        1796416906765
+      ],
+      "outcome0": {
+        "bestBid": 0.119,
+        "bidSize": 4.67,
+        "bestAsk": 0.121,
+        "askSize": 5.68
+      },
+      "outcome1": {
+        "bestBid": 0.879,
+        "bidSize": 5.68,
+        "bestAsk": 0.881,
+        "askSize": 4.67
+      },
+      "completeSetBuyCostTop": 1.002,
+      "completeSetSellProceedsTop": 0.998,
+      "rawBuyEdgePerSet": -0.0020000000000000018,
+      "rawSellEdgePerSet": -0.0020000000000000018,
+      "bookSnapshotUTC": "2026-12-04T20:41:46.765000+00:00"
+    },
+    {
+      "question": "Dota 2: Team Tidebound vs Froglings (BO3) - DreamLeague Group Stage",
+      "conditionId": "0x014d9c06cbeca99f3cfd060c84cc5286a5000000000000000000000000000000",
+      "tokenIds": [
+        "589436928236733862289062977801181529527399082615949073288964627052531548160",
+        "589436928236733862289062977801181529527399082615949073288964627052531548161"
+      ],
+      "volume24h": 275939.57413699996,
+      "liquidityDiscovery": "55964.5428",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416908454,
+        1796416908648
+      ],
+      "outcome0": {
+        "bestBid": 0.64,
+        "bidSize": 456.19,
+        "bestAsk": 0.65,
+        "askSize": 1087.22
+      },
+      "outcome1": {
+        "bestBid": 0.35,
+        "bidSize": 1087.22,
+        "bestAsk": 0.36,
+        "askSize": 456.19
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.454000+00:00"
+    },
+    {
+      "question": "76ers vs. Hawks",
+      "conditionId": "0xcec5af1c47b55701f76d81659ecfb8e10b069b9a6c9ccb128f8dd6dacbceb251",
+      "tokenIds": [
+        "97947644558187219768063485034639417599914368897701520893380209428671848187367",
+        "64367014743182417111741824086767724481745550306108203421150040765003944136035"
+      ],
+      "volume24h": 269912.03513,
+      "liquidityDiscovery": "292254.6134",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416907413,
+        1796416907413
+      ],
+      "outcome0": {
+        "bestBid": 0.51,
+        "bidSize": 13457.74,
+        "bestAsk": 0.52,
+        "askSize": 137087.32
+      },
+      "outcome1": {
+        "bestBid": 0.48,
+        "bidSize": 137087.32,
+        "bestAsk": 0.49,
+        "askSize": 13457.74
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:47.413000+00:00"
+    },
+    {
+      "question": "Will Deportivo Alav\u00e9s win on 2026-12-04?",
+      "conditionId": "0x141a670526f3f5af69bdb5cb290bcb02dbc1d82cba19ed2ac4ae591ca2cc77aa",
+      "tokenIds": [
+        "1864049664818041664724987663811300588409796517759545752593696780980319980109",
+        "64806316000966191789363939753956155277530269344376555155614646944642407599150"
+      ],
+      "volume24h": 254683.228698,
+      "liquidityDiscovery": "156663.7184",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416908584,
+        1796416908674
+      ],
+      "outcome0": {
+        "bestBid": 0.74,
+        "bidSize": 1860.6,
+        "bestAsk": 0.75,
+        "askSize": 18501.66
+      },
+      "outcome1": {
+        "bestBid": 0.25,
+        "bidSize": 18501.66,
+        "bestAsk": 0.26,
+        "askSize": 1860.6
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.584000+00:00"
+    },
+    {
+      "question": "Will the Iranian regime fall before 2027?",
+      "conditionId": "0xbb4d51e6364066d92eb6f9b8413dd7193de70966736044463b205834805a1f3b",
+      "tokenIds": [
+        "10991849228756847439673778874175365458450913336396982752046655649803657501964",
+        "106181075047366745139197108801635573283215248045056329679360376976893016488727"
+      ],
+      "volume24h": 245673.533844,
+      "liquidityDiscovery": "373210.51522",
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "bookTimestampMs": [
+        1796416907006,
+        1796416907006
+      ],
+      "outcome0": {
+        "bestBid": 0.018,
+        "bidSize": 25929.14,
+        "bestAsk": 0.019,
+        "askSize": 346.77
+      },
+      "outcome1": {
+        "bestBid": 0.981,
+        "bidSize": 346.77,
+        "bestAsk": 0.982,
+        "askSize": 25929.14
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:47.006000+00:00"
+    },
+    {
+      "question": "Another Fed rate hike in 2026?",
+      "conditionId": "0x9b1a03b41a1a68c209e9c3caf3d8af3f878420d6dbe8cb8afffd66049e73b114",
+      "tokenIds": [
+        "834988939366537589681339435844742816680296103724655311351481456389958777625",
+        "51699731593220798404378104978434018325263546766663573208722653674626387696963"
+      ],
+      "volume24h": 240072.11871799998,
+      "liquidityDiscovery": "488535.98304",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416903848,
+        1796416903848
+      ],
+      "outcome0": {
+        "bestBid": 0.982,
+        "bidSize": 25481.77,
+        "bestAsk": 0.983,
+        "askSize": 130.0
+      },
+      "outcome1": {
+        "bestBid": 0.017,
+        "bidSize": 130.0,
+        "bestAsk": 0.018,
+        "askSize": 25481.77
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:43.848000+00:00"
+    },
+    {
+      "question": "Will the U.S. invade Iran before 2027?",
+      "conditionId": "0x5db999fad322cea2914535aae5517060c3f80ad6d8c0231cde2124a434d16846",
+      "tokenIds": [
+        "55115078421062885512539156303747803058407616201213034911037320915726138659123",
+        "1910830010387565971650098373488592514702818137344973088263643820608151819241"
+      ],
+      "volume24h": 229138.554194,
+      "liquidityDiscovery": "202733.30428",
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "bookTimestampMs": [
+        1796416904295,
+        1796416908978
+      ],
+      "outcome0": {
+        "bestBid": 0.032,
+        "bidSize": 711.89,
+        "bestAsk": 0.034,
+        "askSize": 30.0
+      },
+      "outcome1": {
+        "bestBid": 0.966,
+        "bidSize": 20.0,
+        "bestAsk": 0.968,
+        "askSize": 711.89
+      },
+      "completeSetBuyCostTop": 1.002,
+      "completeSetSellProceedsTop": 0.998,
+      "rawBuyEdgePerSet": -0.0020000000000000018,
+      "rawSellEdgePerSet": -0.0020000000000000018,
+      "bookSnapshotUTC": "2026-12-04T20:41:44.295000+00:00"
+    },
+    {
+      "question": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+      "conditionId": "0x2bd9faab563109331cc153daf760b472892fe8384eb1546472102d7c9d8fadc1",
+      "tokenIds": [
+        "66079584738935297569909011670531019224139616540580783212393371144295927714527",
+        "52417426091206278136612719031656004741325367652081297606259652919370693734601"
+      ],
+      "volume24h": 211166.03447900002,
+      "liquidityDiscovery": "743979.0971",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416900979,
+        1796416900979
+      ],
+      "outcome0": {
+        "bestBid": 0.42,
+        "bidSize": 31436.32,
+        "bestAsk": 0.43,
+        "askSize": 222020.95
+      },
+      "outcome1": {
+        "bestBid": 0.57,
+        "bidSize": 222020.95,
+        "bestAsk": 0.58,
+        "askSize": 31436.32
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:40.979000+00:00"
+    },
+    {
+      "question": "Will Toulouse FC win on 2026-12-04?",
+      "conditionId": "0x5364a90051fdd64d447207fe670842efab39bf873d37d88bbb77f7aa282a3577",
+      "tokenIds": [
+        "40384919342148672870770945432101495451968327778097401039020519003208568963549",
+        "13408982299269116806894777758021694013482652654029730596500219066110331544576"
+      ],
+      "volume24h": 204832.11841199995,
+      "liquidityDiscovery": "136891.15547",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416908465,
+        1796416908465
+      ],
+      "outcome0": {
+        "bestBid": 0.004,
+        "bidSize": 1085.39,
+        "bestAsk": 0.005,
+        "askSize": 28.19
+      },
+      "outcome1": {
+        "bestBid": 0.995,
+        "bidSize": 28.19,
+        "bestAsk": 0.996,
+        "askSize": 1085.39
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.465000+00:00"
+    },
+    {
+      "question": "Temuco: Nicolas Kicker vs Matias Soto",
+      "conditionId": "0x01753319bb8fee27a4107e8999c03197e5000000000000000000000000000000",
+      "tokenIds": [
+        "659386637977298382482500493358559976221151084437436343213549935202683322368",
+        "659386637977298382482500493358559976221151084437436343213549935202683322369"
+      ],
+      "volume24h": 200414.98634400003,
+      "liquidityDiscovery": "139069.413",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416908908,
+        1796416909112
+      ],
+      "outcome0": {
+        "bestBid": 0.18,
+        "bidSize": 368.09,
+        "bestAsk": 0.2,
+        "askSize": 456.0
+      },
+      "outcome1": {
+        "bestBid": 0.8,
+        "bidSize": 456.0,
+        "bestAsk": 0.82,
+        "askSize": 368.09
+      },
+      "completeSetBuyCostTop": 1.02,
+      "completeSetSellProceedsTop": 0.98,
+      "rawBuyEdgePerSet": -0.020000000000000018,
+      "rawSellEdgePerSet": -0.020000000000000018,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.908000+00:00"
+    },
+    {
+      "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "conditionId": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
+      "tokenIds": [
+        "20006732765674855733524007935991362439352594042415161039767275461950712817548",
+        "54533569528927082430133047556849600511985191158927477533124630301934489498530"
+      ],
+      "volume24h": 196495.577812,
+      "liquidityDiscovery": "199036.2409",
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "bookTimestampMs": [
+        1796416909133,
+        1796416909331
+      ],
+      "outcome0": {
+        "bestBid": 0.096,
+        "bidSize": 14486.06,
+        "bestAsk": 0.098,
+        "askSize": 1050.52
+      },
+      "outcome1": {
+        "bestBid": 0.902,
+        "bidSize": 1050.52,
+        "bestAsk": 0.904,
+        "askSize": 14486.06
+      },
+      "completeSetBuyCostTop": 1.002,
+      "completeSetSellProceedsTop": 0.998,
+      "rawBuyEdgePerSet": -0.0020000000000000018,
+      "rawSellEdgePerSet": -0.0020000000000000018,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.133000+00:00"
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "conditionId": "0x50642b28be893e8752649e9ae6d687558fc5dcfeeecd10713cf59ef6ea0edce4",
+      "tokenIds": [
+        "58421987972100586826330616250690474504359298033602990223828098109695719571344",
+        "63396423986062034636625373404202970920080078602349826866595954726582462497358"
+      ],
+      "volume24h": 193459.635006,
+      "liquidityDiscovery": "94134.8054",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416908108,
+        1796416908108
+      ],
+      "outcome0": {
+        "bestBid": 0.54,
+        "bidSize": 308.99,
+        "bestAsk": 0.56,
+        "askSize": 3729.03
+      },
+      "outcome1": {
+        "bestBid": 0.44,
+        "bidSize": 3729.03,
+        "bestAsk": 0.46,
+        "askSize": 308.99
+      },
+      "completeSetBuyCostTop": 1.02,
+      "completeSetSellProceedsTop": 0.98,
+      "rawBuyEdgePerSet": -0.020000000000000018,
+      "rawSellEdgePerSet": -0.020000000000000018,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.108000+00:00"
+    },
+    {
+      "question": "Will FC Bayern M\u00fcnchen win on 2026-12-04?",
+      "conditionId": "0x9ca22f7af33ec67d48965de02eadfe5d6523f712e973f4b3519139973c4bec29",
+      "tokenIds": [
+        "90489244946727857927478579210986058033850864162778431818016847041565184722190",
+        "84104469802903552791096864733550964390718454057124798172160588530536339128850"
+      ],
+      "volume24h": 189016.89522900005,
+      "liquidityDiscovery": "192352.1373",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909034,
+        1796416909034
+      ],
+      "outcome0": {
+        "bestBid": 0.88,
+        "bidSize": 12481.83,
+        "bestAsk": 0.89,
+        "askSize": 16124.05
+      },
+      "outcome1": {
+        "bestBid": 0.11,
+        "bidSize": 16124.05,
+        "bestAsk": 0.12,
+        "askSize": 12481.83
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.034000+00:00"
+    },
+    {
+      "question": "Will Milan finish first in UEL league phase?",
+      "conditionId": "0x06838fa144fefe4f69b0c050f3b3ad1997c11f471e1d3382752c2387ea124406",
+      "tokenIds": [
+        "95297367454319662336826194111021294438901412163718236822065652140645715047829",
+        "23179228982058231933609726425947477457138548915967509667667969665542322560395"
+      ],
+      "volume24h": 181064.7,
+      "liquidityDiscovery": "4184.46269",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416904017,
+        1796416904017
+      ],
+      "outcome0": {
+        "bestBid": 0.001,
+        "bidSize": 739.0,
+        "bestAsk": 0.002,
+        "askSize": 850.0
+      },
+      "outcome1": {
+        "bestBid": 0.998,
+        "bidSize": 850.0,
+        "bestAsk": 0.999,
+        "askSize": 739.0
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:44.017000+00:00"
+    },
+    {
+      "question": "76ers vs. Hawks: O/U 227.5",
+      "conditionId": "0xac8277ea7c094a127a50ae5c1ae83a5542c1fd2cb4db40a71800cd3a58f3bac5",
+      "tokenIds": [
+        "850097203417026607684448325369286804763748298364091297422331022179261311889",
+        "11386477049461836401227812178499825410696408321572726775957736601086514737209"
+      ],
+      "volume24h": 181040.33602600003,
+      "liquidityDiscovery": "73650.0446",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416878966,
+        1796416878966
+      ],
+      "outcome0": {
+        "bestBid": 0.47,
+        "bidSize": 17861.53,
+        "bestAsk": 0.48,
+        "askSize": 183.46
+      },
+      "outcome1": {
+        "bestBid": 0.52,
+        "bidSize": 183.46,
+        "bestAsk": 0.53,
+        "askSize": 17861.53
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:18.966000+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "conditionId": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
+      "tokenIds": [
+        "19830138103155427354579425893303398904208550475895360582465715721785944321950",
+        "106725919441008051918080506395399719013818419425017982342714970506626839446049"
+      ],
+      "volume24h": 177986.02551600002,
+      "liquidityDiscovery": "103042.49873",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909370,
+        1796416909425
+      ],
+      "outcome0": {
+        "bestBid": 0.189,
+        "bidSize": 261.31,
+        "bestAsk": 0.199,
+        "askSize": 100.0
+      },
+      "outcome1": {
+        "bestBid": 0.801,
+        "bidSize": 100.0,
+        "bestAsk": 0.811,
+        "askSize": 261.31
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.370000+00:00"
+    },
+    {
+      "question": "Will Kansas City Chiefs win the 2027 NFL AFC Championship?",
+      "conditionId": "0x983223b53e2dc149079e8919efa1a85f4f2cefe5723e2cdd25d962a122f4f9e3",
+      "tokenIds": [
+        "5076386579073864193707459507041942107897749047382054697895954527358150359110",
+        "64830296275830415752410859296668100331918801059870039430620174434148646915612"
+      ],
+      "volume24h": 176809.23772499998,
+      "liquidityDiscovery": "67644.4053",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416704395,
+        1796416704395
+      ],
+      "outcome0": {
+        "bestBid": 0.17,
+        "bidSize": 2897.58,
+        "bestAsk": 0.18,
+        "askSize": 1276.35
+      },
+      "outcome1": {
+        "bestBid": 0.82,
+        "bidSize": 1276.35,
+        "bestAsk": 0.83,
+        "askSize": 2897.58
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:38:24.395000+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "conditionId": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "tokenIds": [
+        "4255890554350661695724949176183233033027635903850796430457642328613772591960",
+        "69924622127743346860742491804606293768199148137604178160078893238641086573607"
+      ],
+      "volume24h": 173967.33122399997,
+      "liquidityDiscovery": "107813.01642",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909381,
+        1796416909567
+      ],
+      "outcome0": {
+        "bestBid": 0.365,
+        "bidSize": 167.0,
+        "bestAsk": 0.389,
+        "askSize": 2500.0
+      },
+      "outcome1": {
+        "bestBid": 0.611,
+        "bidSize": 100.0,
+        "bestAsk": 0.635,
+        "askSize": 167.0
+      },
+      "completeSetBuyCostTop": 1.024,
+      "completeSetSellProceedsTop": 0.976,
+      "rawBuyEdgePerSet": -0.02400000000000002,
+      "rawSellEdgePerSet": -0.02400000000000002,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.381000+00:00"
+    },
+    {
+      "question": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+      "conditionId": "0x128e8e725fff25f7ab942cbdae8eca9ed287ea8efc6cfa1cc9b1230f2fca2162",
+      "tokenIds": [
+        "51469726278552005145104611186434281663906110938133208322911624694050931829692",
+        "74679607425385229072916743955737643227491093321745124367583002870765021585902"
+      ],
+      "volume24h": 162287.89479999998,
+      "liquidityDiscovery": "24127.0693",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416903452,
+        1796416903452
+      ],
+      "outcome0": {
+        "bestBid": 0.27,
+        "bidSize": 28.18,
+        "bestAsk": 0.28,
+        "askSize": 1590.91
+      },
+      "outcome1": {
+        "bestBid": 0.72,
+        "bidSize": 1590.91,
+        "bestAsk": 0.73,
+        "askSize": 28.18
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:43.452000+00:00"
+    },
+    {
+      "question": "Russia military action against an EU country by December 31, 2026?",
+      "conditionId": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
+      "tokenIds": [
+        "89545122959011212920997741675079804936499221450180070282016623810377956112511",
+        "51698214404532449352833914053067171075562539196210705780429668172498799481236"
+      ],
+      "volume24h": 145534.470082,
+      "liquidityDiscovery": "66020.82683",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416907007,
+        1796416907007
+      ],
+      "outcome0": {
+        "bestBid": 0.296,
+        "bidSize": 506.75,
+        "bestAsk": 0.306,
+        "askSize": 40.0
+      },
+      "outcome1": {
+        "bestBid": 0.694,
+        "bidSize": 40.0,
+        "bestAsk": 0.704,
+        "askSize": 506.75
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:47.007000+00:00"
+    },
+    {
+      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "conditionId": "0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4",
+      "tokenIds": [
+        "52487256270918227930942830546248720603566203568229607048093730748840489555808",
+        "1507744758511144558263623459899956467548763419522526462308518027912401299177"
+      ],
+      "volume24h": 138909.402666,
+      "liquidityDiscovery": "108881.82514",
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "bookTimestampMs": [
+        1796416908959,
+        1796416908959
+      ],
+      "outcome0": {
+        "bestBid": 0.892,
+        "bidSize": 7644.34,
+        "bestAsk": 0.896,
+        "askSize": 15.0
+      },
+      "outcome1": {
+        "bestBid": 0.104,
+        "bidSize": 15.0,
+        "bestAsk": 0.108,
+        "askSize": 7644.34
+      },
+      "completeSetBuyCostTop": 1.004,
+      "completeSetSellProceedsTop": 0.996,
+      "rawBuyEdgePerSet": -0.0040000000000000036,
+      "rawSellEdgePerSet": -0.0040000000000000036,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.959000+00:00"
+    },
+    {
+      "question": "Will Josh Shapiro win the 2028 Democratic presidential nomination?",
+      "conditionId": "0xd65891729ce093cc12236856837eba1a0872fc7998fd4294c21346f7db68079c",
+      "tokenIds": [
+        "71169839497420596285841847514123589847893415750912355173877524195175834054354",
+        "55290827599553280245963175724940496753557722439999671239772487781170052583987"
+      ],
+      "volume24h": 128946.88,
+      "liquidityDiscovery": "714167.04047",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909541,
+        1796416909731
+      ],
+      "outcome0": {
+        "bestBid": 0.058,
+        "bidSize": 383.11,
+        "bestAsk": 0.059,
+        "askSize": 35800.29
+      },
+      "outcome1": {
+        "bestBid": 0.941,
+        "bidSize": 35800.29,
+        "bestAsk": 0.942,
+        "askSize": 383.11
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.541000+00:00"
+    },
+    {
+      "question": "Will Benjamin Netanyahu be TIME Person of the Year 2026?",
+      "conditionId": "0x013f06c497ac738ed8dff2412b3c4165120393baf8bf1a680615355568bfd71a",
+      "tokenIds": [
+        "48890278103385800732996201585531776980950532146938749653275126997915869764317",
+        "65849965808290196924109242283445954295311980090438063247635261546976011326757"
+      ],
+      "volume24h": 125822.456781,
+      "liquidityDiscovery": "50454.60612",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909572,
+        1796416909572
+      ],
+      "outcome0": {
+        "bestBid": 0.069,
+        "bidSize": 100.0,
+        "bestAsk": 0.072,
+        "askSize": 20.0
+      },
+      "outcome1": {
+        "bestBid": 0.928,
+        "bidSize": 20.0,
+        "bestAsk": 0.931,
+        "askSize": 100.0
+      },
+      "completeSetBuyCostTop": 1.0030000000000001,
+      "completeSetSellProceedsTop": 0.9970000000000001,
+      "rawBuyEdgePerSet": -0.0030000000000001137,
+      "rawSellEdgePerSet": -0.0029999999999998916,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.572000+00:00"
+    },
+    {
+      "question": "Bologna FC 1909 vs. AS Roma: O/U 2.5",
+      "conditionId": "0xe3d398106d2d70fb43a681d859e65055614b5f09057c429d59800d58a5d16821",
+      "tokenIds": [
+        "68875213310448967351587786593357679260713878988922900090432713473939647555400",
+        "91227140471566974463301722405393433391557334118824960058966325818130718094007"
+      ],
+      "volume24h": 121087.45338600001,
+      "liquidityDiscovery": "98207.0856",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416908269,
+        1796416908269
+      ],
+      "outcome0": {
+        "bestBid": 0.51,
+        "bidSize": 11353.8,
+        "bestAsk": 0.52,
+        "askSize": 16271.95
+      },
+      "outcome1": {
+        "bestBid": 0.48,
+        "bidSize": 16271.95,
+        "bestAsk": 0.49,
+        "askSize": 11353.8
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.269000+00:00"
+    },
+    {
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "conditionId": "0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c",
+      "tokenIds": [
+        "63563009510989471204377539732457086916124654411092982704760023438039220215330",
+        "36342864926284644003283595741257595655709757799681943153551982143131732331338"
+      ],
+      "volume24h": 120751.54600700001,
+      "liquidityDiscovery": "107287.6766",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416905552,
+        1796416905552
+      ],
+      "outcome0": {
+        "bestBid": 0.41,
+        "bidSize": 5887.21,
+        "bestAsk": 0.42,
+        "askSize": 2440.13
+      },
+      "outcome1": {
+        "bestBid": 0.58,
+        "bidSize": 2440.13,
+        "bestAsk": 0.59,
+        "askSize": 5887.21
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:45.552000+00:00"
+    },
+    {
+      "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+      "conditionId": "0xdce84960dce38aa4a5800a5eba7c9ac34d2ce49ba9d44c42572c472d468af264",
+      "tokenIds": [
+        "52310257194926233099477326083312959938983447523839326865869372741334281264830",
+        "88403451835230950222119400360490338078378790763472355557584611572247419676051"
+      ],
+      "volume24h": 119316.781199,
+      "liquidityDiscovery": "245251.4442",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416908617,
+        1796416909981
+      ],
+      "outcome0": {
+        "bestBid": 0.035,
+        "bidSize": 9136.6,
+        "bestAsk": 0.036,
+        "askSize": 1451.03
+      },
+      "outcome1": {
+        "bestBid": 0.964,
+        "bidSize": 1451.03,
+        "bestAsk": 0.965,
+        "askSize": 9136.6
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.617000+00:00"
+    },
+    {
+      "question": "Will Bologna FC 1909 win on 2026-12-04?",
+      "conditionId": "0x3c19773db765a3f8be9898994d9ea538240e56e4395835123fb472a7ef0b3532",
+      "tokenIds": [
+        "36897497168099866495916705263107500583189460688134431384062368998756493018701",
+        "47738152478499374883640025866398343137324901504698772547426555550390693179673"
+      ],
+      "volume24h": 118148.98105,
+      "liquidityDiscovery": "237699.5926",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909798,
+        1796416909798
+      ],
+      "outcome0": {
+        "bestBid": 0.48,
+        "bidSize": 6358.19,
+        "bestAsk": 0.49,
+        "askSize": 16773.91
+      },
+      "outcome1": {
+        "bestBid": 0.51,
+        "bidSize": 16773.91,
+        "bestAsk": 0.52,
+        "askSize": 6358.19
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.798000+00:00"
+    },
+    {
+      "question": "Spread: FC Bayern M\u00fcnchen (-2.5)",
+      "conditionId": "0x4451fc95a6d94d63c7ade8a8d2627da110d7ea8ae6ce447061d78dc5c27a0afa",
+      "tokenIds": [
+        "67290496532272145692248717188512662206973180020263527530204544710913598835349",
+        "87335383474874481707383599761483374061849205706851517798504867565369192403313"
+      ],
+      "volume24h": 117380.92382500003,
+      "liquidityDiscovery": "31159.2195",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909865,
+        1796416910024
+      ],
+      "outcome0": {
+        "bestBid": 0.32,
+        "bidSize": 8589.01,
+        "bestAsk": 0.33,
+        "askSize": 3150.47
+      },
+      "outcome1": {
+        "bestBid": 0.67,
+        "bidSize": 3150.47,
+        "bestAsk": 0.68,
+        "askSize": 8625.01
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.865000+00:00"
+    },
+    {
+      "question": "Spurs vs. Mavericks",
+      "conditionId": "0x566cd74dc8e71b9d67c3ff0200da3ce6ca35f035b9daf25dcd242a7e4344942c",
+      "tokenIds": [
+        "55798759804166358404699052607431904626880766676245544548316889878912386909033",
+        "89044307599851131939513767747171223346904248256680561059750615218173856307983"
+      ],
+      "volume24h": 114642.34766799999,
+      "liquidityDiscovery": "347583.2515",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909728,
+        1796416910011
+      ],
+      "outcome0": {
+        "bestBid": 0.74,
+        "bidSize": 63587.46,
+        "bestAsk": 0.75,
+        "askSize": 161713.13
+      },
+      "outcome1": {
+        "bestBid": 0.25,
+        "bidSize": 161713.13,
+        "bestAsk": 0.26,
+        "askSize": 63587.46
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.728000+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $42,000 November 30-December 6?",
+      "conditionId": "0x98186f808c1bf00add4f7928535a1ff7e70bf61560b3693185aa836c8de140f6",
+      "tokenIds": [
+        "47527624251879027352753343621278009786559088769155319599900968582068753989372",
+        "21211831870676323908844230202047586384943144489500160045544080547733186610364"
+      ],
+      "volume24h": 113018.49940200002,
+      "liquidityDiscovery": "55991.65039",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416910015,
+        1796416910185
+      ],
+      "outcome0": {
+        "bestBid": 0.151,
+        "bidSize": 3564.0,
+        "bestAsk": 0.152,
+        "askSize": 9.99
+      },
+      "outcome1": {
+        "bestBid": 0.848,
+        "bidSize": 9.99,
+        "bestAsk": 0.849,
+        "askSize": 3564.0
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:50.015000+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $47,000 on December 4?",
+      "conditionId": "0x015feef4c49f818d932749eac1d343c1db000000000000000000000000000000",
+      "tokenIds": [
+        "621812534301561995499230051280752981656039771810167279368055823145552052224",
+        "621812534301561995499230051280752981656039771810167279368055823145552052225"
+      ],
+      "volume24h": 106692.992461,
+      "liquidityDiscovery": "27371.9897",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416910048,
+        1796416910220
+      ],
+      "outcome0": {
+        "bestBid": 0.52,
+        "bidSize": 2535.0,
+        "bestAsk": 0.53,
+        "askSize": 50.0
+      },
+      "outcome1": {
+        "bestBid": 0.47,
+        "bidSize": 50.0,
+        "bestAsk": 0.48,
+        "askSize": 2535.0
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:50.048000+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $44,000 November 30-December 6?",
+      "conditionId": "0x53b04675a7b757a7185ab41a329bf20309ff9c2bff330241d472790d88d748be",
+      "tokenIds": [
+        "11982105589301790941583795365850149608645109797028269851646247716133335581356",
+        "3893868347578154478999815431759615786260282837777745788990419969390965193402"
+      ],
+      "volume24h": 106511.42614899999,
+      "liquidityDiscovery": "48478.0308",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416910139,
+        1796416910275
+      ],
+      "outcome0": {
+        "bestBid": 0.31,
+        "bidSize": 4084.0,
+        "bestAsk": 0.32,
+        "askSize": 50.0
+      },
+      "outcome1": {
+        "bestBid": 0.68,
+        "bidSize": 50.0,
+        "bestAsk": 0.69,
+        "askSize": 4084.0
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:50.139000+00:00"
+    },
+    {
+      "question": "Dota 2: Yellow Submarine vs LGD Gaming (BO3) - DreamLeague Group Stage",
+      "conditionId": "0x0147b931fe1e0130deda14abe35307c45b000000000000000000000000000000",
+      "tokenIds": [
+        "579037161055739902152437822402378996769764425118605790348064190273823965184",
+        "579037161055739902152437822402378996769764425118605790348064190273823965185"
+      ],
+      "volume24h": 105632.23580800001,
+      "liquidityDiscovery": "85867.9651",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416910284,
+        1796416910442
+      ],
+      "outcome0": {
+        "bestBid": 0.34,
+        "bidSize": 612.25,
+        "bestAsk": 0.35,
+        "askSize": 170.38
+      },
+      "outcome1": {
+        "bestBid": 0.65,
+        "bidSize": 170.38,
+        "bestAsk": 0.66,
+        "askSize": 612.25
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:50.284000+00:00"
+    },
+    {
+      "question": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
+      "conditionId": "0xbf0627cfb7b486403a44a0f7ef353ff9e07b1b15ea4fc4a6c501a57853ba3a24",
+      "tokenIds": [
+        "98429331295683161179016301130477617517425257063295077621485561649067013652520",
+        "107613640929806666475479784702506666882230731455483412063415788605067077201533"
+      ],
+      "volume24h": 104466.957908,
+      "liquidityDiscovery": "33493.1314",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909420,
+        1796416909420
+      ],
+      "outcome0": {
+        "bestBid": 0.46,
+        "bidSize": 475.82,
+        "bestAsk": 0.47,
+        "askSize": 2259.6
+      },
+      "outcome1": {
+        "bestBid": 0.53,
+        "bidSize": 2259.6,
+        "bestAsk": 0.54,
+        "askSize": 475.82
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.420000+00:00"
+    },
+    {
+      "question": "US x Iran Effective Ceasefire by November 22?",
+      "conditionId": "0x3c7507dd1bc657badd37831e75cfe4865eba54f0f237129b22698791b9383f53",
+      "tokenIds": [
+        "34627102538755532489941179589572165314877427108812536479353490053118265661852",
+        "64443007855130745231609600262908866699894696895905874861358413007539308268810"
+      ],
+      "volume24h": 99526.044519,
+      "liquidityDiscovery": "17998.41246",
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "bookTimestampMs": [
+        1796416908495,
+        1796416908495
+      ],
+      "outcome0": {
+        "bestBid": 0.114,
+        "bidSize": 9.0,
+        "bestAsk": 0.119,
+        "askSize": 9.0
+      },
+      "outcome1": {
+        "bestBid": 0.881,
+        "bidSize": 9.0,
+        "bestAsk": 0.886,
+        "askSize": 9.0
+      },
+      "completeSetBuyCostTop": 1.005,
+      "completeSetSellProceedsTop": 0.995,
+      "rawBuyEdgePerSet": -0.004999999999999893,
+      "rawSellEdgePerSet": -0.0050000000000000044,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.495000+00:00"
+    },
+    {
+      "question": "Will Edmundo Gonz\u00e1lez be the leader of Venezuela end of 2026?",
+      "conditionId": "0xb122b2a17c8dea01d5e8ffe04316bbe011f9bf80c989bb82afde2f39a3fd4441",
+      "tokenIds": [
+        "85482789936744260311999371350699987044247644306653001528276695717482676507600",
+        "70138439134789940151293221562290156019511842004756860386379046881297155754497"
+      ],
+      "volume24h": 97913.1012,
+      "liquidityDiscovery": "128090.29715",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416906010,
+        1796416906010
+      ],
+      "outcome0": {
+        "bestBid": 0.001,
+        "bidSize": 3464.91,
+        "bestAsk": 0.002,
+        "askSize": 1583.22
+      },
+      "outcome1": {
+        "bestBid": 0.998,
+        "bidSize": 1583.22,
+        "bestAsk": 0.999,
+        "askSize": 3464.91
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:46.010000+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $46,000 November 30-December 6?",
+      "conditionId": "0x0401e537128d1aefbbdd974d9cc315aca875c629810205e462edebc379981066",
+      "tokenIds": [
+        "160153228830690209342783914347063483540028981120510885265480663587279834462",
+        "79853384360113000263700025833699789086012369996953247895450089261877712613348"
+      ],
+      "volume24h": 97559.19652,
+      "liquidityDiscovery": "48558.96413",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416910514,
+        1796416910705
+      ],
+      "outcome0": {
+        "bestBid": 0.572,
+        "bidSize": 5.0,
+        "bestAsk": 0.637,
+        "askSize": 43.0
+      },
+      "outcome1": {
+        "bestBid": 0.364,
+        "bidSize": 50.0,
+        "bestAsk": 0.429,
+        "askSize": 57.0
+      },
+      "completeSetBuyCostTop": 1.066,
+      "completeSetSellProceedsTop": 0.9359999999999999,
+      "rawBuyEdgePerSet": -0.06600000000000006,
+      "rawSellEdgePerSet": -0.06400000000000006,
+      "bookSnapshotUTC": "2026-12-04T20:41:50.514000+00:00"
+    },
+    {
+      "question": "Spread: Toledo (-7.5)",
+      "conditionId": "0xc2f9910761a2a0ed16d85f5ce19c5a285df34882b021cd53772fc54a775d2a86",
+      "tokenIds": [
+        "9180010302900608067757725390828499361752264140978897069386497948702601788190",
+        "62352552566187571913126620198767677116681377667253118233224483537595374450683"
+      ],
+      "volume24h": 95433.641571,
+      "liquidityDiscovery": "228517.1205",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416892897,
+        1796416892897
+      ],
+      "outcome0": {
+        "bestBid": 0.49,
+        "bidSize": 15647.64,
+        "bestAsk": 0.5,
+        "askSize": 116673.0
+      },
+      "outcome1": {
+        "bestBid": 0.5,
+        "bidSize": 116673.0,
+        "bestAsk": 0.51,
+        "askSize": 15647.64
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:32.897000+00:00"
+    },
+    {
+      "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+      "conditionId": "0xfd0fb47daa40f79ed1bd8a0645d028c4583391b70860e4447f93b3b9fe797865",
+      "tokenIds": [
+        "45053521911672808043600263178798111402897730682087979734684574823004307023433",
+        "54892629532396715672060844552184409083592827625930470370999146720346626910259"
+      ],
+      "volume24h": 94689.54369599998,
+      "liquidityDiscovery": "148846.08467",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416906336,
+        1796416906336
+      ],
+      "outcome0": {
+        "bestBid": 0.008,
+        "bidSize": 374.5,
+        "bestAsk": 0.009,
+        "askSize": 2130.52
+      },
+      "outcome1": {
+        "bestBid": 0.991,
+        "bidSize": 2130.52,
+        "bestAsk": 0.992,
+        "askSize": 374.5
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:46.336000+00:00"
+    },
+    {
+      "question": "Will Bitcoin dip to $46,000 on December 4?",
+      "conditionId": "0x019f96d74285cd559de9e1bb02858305ea000000000000000000000000000000",
+      "tokenIds": [
+        "734282597229235755113194774212974181778085559115018056285954849641653600256",
+        "734282597229235755113194774212974181778085559115018056285954849641653600257"
+      ],
+      "volume24h": 94190.73924600001,
+      "liquidityDiscovery": "30078.21345",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416910620,
+        1796416910786
+      ],
+      "outcome0": {
+        "bestBid": 0.282,
+        "bidSize": 60.0,
+        "bestAsk": 0.334,
+        "askSize": 50.0
+      },
+      "outcome1": {
+        "bestBid": 0.667,
+        "bidSize": 10.0,
+        "bestAsk": 0.718,
+        "askSize": 10.0
+      },
+      "completeSetBuyCostTop": 1.052,
+      "completeSetSellProceedsTop": 0.9490000000000001,
+      "rawBuyEdgePerSet": -0.052000000000000046,
+      "rawSellEdgePerSet": -0.050999999999999934,
+      "bookSnapshotUTC": "2026-12-04T20:41:50.620000+00:00"
+    },
+    {
+      "question": "Will Jensen Huang be arrested by December 31, 2026?",
+      "conditionId": "0x8ccb9977b0134a3805e9a8b0520753dabea61215b5d8494ee78a1331eed1bc15",
+      "tokenIds": [
+        "71954399721021494446919404102888238546789782457176169877156992999515526239895",
+        "47363883827583232178678242335245404288237944596021667894171213433967581865983"
+      ],
+      "volume24h": 93599.619192,
+      "liquidityDiscovery": "32851.615",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416908746,
+        1796416908746
+      ],
+      "outcome0": {
+        "bestBid": 0.06,
+        "bidSize": 20.0,
+        "bestAsk": 0.062,
+        "askSize": 50.0
+      },
+      "outcome1": {
+        "bestBid": 0.938,
+        "bidSize": 50.0,
+        "bestAsk": 0.94,
+        "askSize": 20.0
+      },
+      "completeSetBuyCostTop": 1.002,
+      "completeSetSellProceedsTop": 0.998,
+      "rawBuyEdgePerSet": -0.0020000000000000018,
+      "rawSellEdgePerSet": -0.0020000000000000018,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.746000+00:00"
+    },
+    {
+      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+      "conditionId": "0x21cd6160d9de634104b719d50afa4a8ebfa3d0cd10609bf752c77b66f7bbd6a7",
+      "tokenIds": [
+        "42452047366442275682382090045397807109079755041679563479952649068752467853296",
+        "98510419442387454895805766707264980500719881328500989992133076060209252362108"
+      ],
+      "volume24h": 92282.606472,
+      "liquidityDiscovery": "102065.56233",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416907930,
+        1796416907930
+      ],
+      "outcome0": {
+        "bestBid": 0.014,
+        "bidSize": 323.0,
+        "bestAsk": 0.016,
+        "askSize": 163.0
+      },
+      "outcome1": {
+        "bestBid": 0.984,
+        "bidSize": 163.0,
+        "bestAsk": 0.986,
+        "askSize": 323.0
+      },
+      "completeSetBuyCostTop": 1.002,
+      "completeSetSellProceedsTop": 0.998,
+      "rawBuyEdgePerSet": -0.0020000000000000018,
+      "rawSellEdgePerSet": -0.0020000000000000018,
+      "bookSnapshotUTC": "2026-12-04T20:41:47.930000+00:00"
+    },
+    {
+      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "conditionId": "0xe4f4b614a6c2b4ecd8eb700d19c0e6533d3fbd1bc28193b2255394ef74006e6f",
+      "tokenIds": [
+        "89576274136595202327975910079635847102293810595609428633134997662847357374694",
+        "95857328899006698426560952919509163544152315663112942013127648104914930931076"
+      ],
+      "volume24h": 89563.81153499999,
+      "liquidityDiscovery": "114537.17669",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909054,
+        1796416909054
+      ],
+      "outcome0": {
+        "bestBid": 0.263,
+        "bidSize": 20.0,
+        "bestAsk": 0.271,
+        "askSize": 219.68
+      },
+      "outcome1": {
+        "bestBid": 0.729,
+        "bidSize": 219.68,
+        "bestAsk": 0.737,
+        "askSize": 20.0
+      },
+      "completeSetBuyCostTop": 1.008,
+      "completeSetSellProceedsTop": 0.992,
+      "rawBuyEdgePerSet": -0.008000000000000007,
+      "rawSellEdgePerSet": -0.008000000000000007,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.054000+00:00"
+    },
+    {
+      "question": "Will China invade Taiwan by end of 2026?",
+      "conditionId": "0xd9fb1184af0064e5e34b129f5b79afa5a17b7e32f2953ab05efed82315fee6d4",
+      "tokenIds": [
+        "94559586571241563470235664821564670251180951772614764383113614156422396181162",
+        "90772332434487149264114862115632028379978765245278600275169585501290867536237"
+      ],
+      "volume24h": 89363.44135599998,
+      "liquidityDiscovery": "234101.47674",
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "bookTimestampMs": [
+        1796416908912,
+        1796416908912
+      ],
+      "outcome0": {
+        "bestBid": 0.012,
+        "bidSize": 303.09,
+        "bestAsk": 0.013,
+        "askSize": 3897.45
+      },
+      "outcome1": {
+        "bestBid": 0.987,
+        "bidSize": 3897.45,
+        "bestAsk": 0.988,
+        "askSize": 303.09
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:48.912000+00:00"
+    },
+    {
+      "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
+      "conditionId": "0xbb379a14cd03f68c35c279ddbd928a6326f4fd2e21827f8cdaaf59715d6df50e",
+      "tokenIds": [
+        "89384721767526056909881321094852287855436067743554155484781205764118128944311",
+        "89935193776001764234914810530894985625350942201527563326613427606200761992090"
+      ],
+      "volume24h": 85964.330328,
+      "liquidityDiscovery": "156816.80223",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416905604,
+        1796416905604
+      ],
+      "outcome0": {
+        "bestBid": 0.012,
+        "bidSize": 214.0,
+        "bestAsk": 0.017,
+        "askSize": 79.0
+      },
+      "outcome1": {
+        "bestBid": 0.983,
+        "bidSize": 79.0,
+        "bestAsk": 0.988,
+        "askSize": 214.0
+      },
+      "completeSetBuyCostTop": 1.005,
+      "completeSetSellProceedsTop": 0.995,
+      "rawBuyEdgePerSet": -0.004999999999999893,
+      "rawSellEdgePerSet": -0.0050000000000000044,
+      "bookSnapshotUTC": "2026-12-04T20:41:45.604000+00:00"
+    },
+    {
+      "question": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
+      "conditionId": "0x9e460998ed98604fb6ace7fe88c2a8b6708d075c3730779f23816af8c2c10b6e",
+      "tokenIds": [
+        "108534455112903272205199049088531165523347648977366689517394331642507984167627",
+        "70579713020263857655263895513096504953478308313788959928716529494534143703524"
+      ],
+      "volume24h": 85456.189845,
+      "liquidityDiscovery": "15957.2422",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416909795,
+        1796416909795
+      ],
+      "outcome0": {
+        "bestBid": 0.49,
+        "bidSize": 6288.67,
+        "bestAsk": 0.5,
+        "askSize": 2117.5
+      },
+      "outcome1": {
+        "bestBid": 0.5,
+        "bidSize": 2117.5,
+        "bestAsk": 0.51,
+        "askSize": 6288.67
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:49.795000+00:00"
+    },
+    {
+      "question": "Will David Lisnard win the 2027 French presidential election?",
+      "conditionId": "0xce610556ec78cfd7894f4169d91fe70e31c2fb49f927fffd7fe7d06530f88d56",
+      "tokenIds": [
+        "55404192439775628931124671719520886657525387168536821457706619003199189099864",
+        "79358475953126059185096320578578995575874288599466094920037110232928386404141"
+      ],
+      "volume24h": 80745.86743500001,
+      "liquidityDiscovery": "362703.12449",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416905796,
+        1796416905796
+      ],
+      "outcome0": {
+        "bestBid": 0.259,
+        "bidSize": 10.0,
+        "bestAsk": 0.26,
+        "askSize": 15.0
+      },
+      "outcome1": {
+        "bestBid": 0.74,
+        "bidSize": 15.0,
+        "bestAsk": 0.741,
+        "askSize": 10.0
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:45.796000+00:00"
+    },
+    {
+      "question": "Will Fran\u00e7ois Hollande win the 2027 French presidential election?",
+      "conditionId": "0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b",
+      "tokenIds": [
+        "35420390481420086914303850503269939905315993511859334440549793606783994509563",
+        "45261427927597753948969942484970824173439588002616542194846930375736155382059"
+      ],
+      "volume24h": 80602.988945,
+      "liquidityDiscovery": "338167.18868",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416858798,
+        1796416858798
+      ],
+      "outcome0": {
+        "bestBid": 0.048,
+        "bidSize": 40.0,
+        "bestAsk": 0.049,
+        "askSize": 310.03
+      },
+      "outcome1": {
+        "bestBid": 0.951,
+        "bidSize": 310.03,
+        "bestAsk": 0.952,
+        "askSize": 40.0
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:40:58.798000+00:00"
+    },
+    {
+      "question": "FC Bayern M\u00fcnchen vs. SC Paderborn 07: O/U 3.5",
+      "conditionId": "0x941960be80830e373ddfc9d7e9d4ff809faa10ae5145084addb66e41730cd01a",
+      "tokenIds": [
+        "58057137617883879062411713013908731783842465462565988587800353847252782344024",
+        "27254407039693353689622849456643797443347618510587066647546794903551546302471"
+      ],
+      "volume24h": 77833.10950100003,
+      "liquidityDiscovery": "48715.0368",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416911036,
+        1796416911294
+      ],
+      "outcome0": {
+        "bestBid": 0.32,
+        "bidSize": 5065.0,
+        "bestAsk": 0.33,
+        "askSize": 13283.3
+      },
+      "outcome1": {
+        "bestBid": 0.67,
+        "bidSize": 13283.3,
+        "bestAsk": 0.68,
+        "askSize": 5065.0
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:51.036000+00:00"
+    },
+    {
+      "question": "Spread: Sabres (-1.5)",
+      "conditionId": "0x3aff0e9e5410795b29737fad74ecfbc23c1af692cdea97a1a6786c181ee941a6",
+      "tokenIds": [
+        "91824476831704554077428538335475959721415653750529389878817538082580068545081",
+        "8040743181630396125715384719602288807845604522900709474077928310765619542184"
+      ],
+      "volume24h": 76687.61223,
+      "liquidityDiscovery": "155671.1435",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416902726,
+        1796416902726
+      ],
+      "outcome0": {
+        "bestBid": 0.41,
+        "bidSize": 29628.63,
+        "bestAsk": 0.42,
+        "askSize": 30956.77
+      },
+      "outcome1": {
+        "bestBid": 0.58,
+        "bidSize": 30956.77,
+        "bestAsk": 0.59,
+        "askSize": 29628.63
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:42.726000+00:00"
+    },
+    {
+      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "conditionId": "0x0bbe79a986a3f84ea82ebe714159fcfaa488f80df878599e2cd9297ea57ee60f",
+      "tokenIds": [
+        "55531205670373260499988385930313327116586167390725681551489621136380793885916",
+        "109592678904810057002493483716660995296395997473352977641574408716547799045975"
+      ],
+      "volume24h": 76590.060374,
+      "liquidityDiscovery": "109270.37692",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416910611,
+        1796416910611
+      ],
+      "outcome0": {
+        "bestBid": 0.012,
+        "bidSize": 179.98,
+        "bestAsk": 0.013,
+        "askSize": 414.34
+      },
+      "outcome1": {
+        "bestBid": 0.987,
+        "bidSize": 414.34,
+        "bestAsk": 0.988,
+        "askSize": 179.98
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:50.611000+00:00"
+    },
+    {
+      "question": "Kraken vs. Ducks",
+      "conditionId": "0xd0a2a6aac0374d1476e7a11de6f727fcfb855ccaf9f9e7004bacada49d4e2386",
+      "tokenIds": [
+        "105879926817557534697822095424607879978416049325303549201209360703543793438277",
+        "94949550353140497166638964565890789314414335421830392116199221842277339199307"
+      ],
+      "volume24h": 76584.56070899997,
+      "liquidityDiscovery": "305092.8558",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416891617,
+        1796416891617
+      ],
+      "outcome0": {
+        "bestBid": 0.34,
+        "bidSize": 70930.87,
+        "bestAsk": 0.35,
+        "askSize": 111011.09
+      },
+      "outcome1": {
+        "bestBid": 0.65,
+        "bidSize": 111011.09,
+        "bestAsk": 0.66,
+        "askSize": 70930.87
+      },
+      "completeSetBuyCostTop": 1.01,
+      "completeSetSellProceedsTop": 0.99,
+      "rawBuyEdgePerSet": -0.010000000000000009,
+      "rawSellEdgePerSet": -0.010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:31.617000+00:00"
+    },
+    {
+      "question": "Will \u00c9douard Philippe win the 2027 French presidential election?",
+      "conditionId": "0x46f2f457e14ee9021ebd0ef4c27eacd98fdceaf7f2938b484e2551e9e3275ae8",
+      "tokenIds": [
+        "84846382165343032223975853870946110241285484772019446686866815597350660955868",
+        "80456575204440643570499123641511043765364487572502085512858581574010154701650"
+      ],
+      "volume24h": 76442.49340900002,
+      "liquidityDiscovery": "274984.25764",
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "bookTimestampMs": [
+        1796416907974,
+        1796416911356
+      ],
+      "outcome0": {
+        "bestBid": 0.022,
+        "bidSize": 290.0,
+        "bestAsk": 0.023,
+        "askSize": 204.0
+      },
+      "outcome1": {
+        "bestBid": 0.977,
+        "bidSize": 204.0,
+        "bestAsk": 0.978,
+        "askSize": 290.0
+      },
+      "completeSetBuyCostTop": 1.001,
+      "completeSetSellProceedsTop": 0.999,
+      "rawBuyEdgePerSet": -0.0009999999999998899,
+      "rawSellEdgePerSet": -0.0010000000000000009,
+      "bookSnapshotUTC": "2026-12-04T20:41:47.974000+00:00"
+    },
+    {
+      "question": "Israel x Iran ceasefire continues through December 6?",
+      "conditionId": "0xe986ebeb0ef062418701c7b2d830005ceb6fd2a6af4c6267a65eb7e5bc11db22",
+      "tokenIds": [
+        "113225677806976157763063167001562992651586688428112250480095417528435745175286",
+        "43628157319906475286271054657126503792056044968720537375444983754114928469406"
+      ],
+      "volume24h": 75985.332263,
+      "liquidityDiscovery": "38545.38732",
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "bookTimestampMs": [
+        1796416911304,
+        1796416911413
+      ],
+      "outcome0": {
+        "bestBid": 0.963,
+        "bidSize": 9.35,
+        "bestAsk": 0.965,
+        "askSize": 56.36
+      },
+      "outcome1": {
+        "bestBid": 0.035,
+        "bidSize": 56.36,
+        "bestAsk": 0.037,
+        "askSize": 9.35
+      },
+      "completeSetBuyCostTop": 1.002,
+      "completeSetSellProceedsTop": 0.998,
+      "rawBuyEdgePerSet": -0.0020000000000000018,
+      "rawSellEdgePerSet": -0.0020000000000000018,
+      "bookSnapshotUTC": "2026-12-04T20:41:51.304000+00:00"
+    }
+  ]
+}

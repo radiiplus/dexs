@@ -160,6 +160,10 @@ The prior [Gearbox × Midas report](gearbox-midas-cross-protocol-analysis.md) do
 
 Recommended next work is to pull Jupiter Solana accounts and reproduce JLP oracle inputs, exact vault position, and pool free liquidity at one finalized slot; enumerate Resupply's complete pair registry and handler/insurance state at one Ethereum block; and select the highest shared LST/PT collateral exposures from DeFiLlama for borrower-level screening. The previous Gearbox candidate should be revisited only with a complete manager and borrower inventory.
 
+## Follow-up: Pendle PT flash-mint path
+
+A focused follow-up recovered the complete borrower set for Morpho's PT-reUSD market and tested the Pendle PT-sale / SY-to-PY remint path near the pool's proportion limit. The closest of 215 active borrowers needed a 19.93 bp oracle decline; the largest successful tested sale moved the 900-second oracle 13.891 bp, while a 6.9m PT trade reverted at Pendle's 96% proportion check. No borrower was liquidatable by the tested composed action, so this remains a rejected opportunity for that market and snapshot. The full execution trace and persistent 406-account borrower dataset are in [the flashloan follow-up](flashloan-composability-followup-2026-12-04.md) and [morpho_pt_reusd_borrowers.json](../ethereum/lending/data/cross-protocol-composability-2026-12-04/morpho_pt_reusd_borrowers.json).
+
 ## Source index
 
 - DeFiLlama category and API: [Lending category](https://defillama.com/protocols/lending), [API docs](https://api-docs.defillama.com/).

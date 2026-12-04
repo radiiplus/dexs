@@ -1,0 +1,26 @@
+{
+  "observed_utc": "2026-12-04",
+  "classification": "unresolved discovery shortlist; no borrower eligibility or profit verified",
+  "vault_count": 89,
+  "vault_state_slots": [477538798, 477538811],
+  "api": "https://lite-api.jup.ag/lend/v1/borrow/vaults?market=main",
+  "cross_check": "All 89 API topTick values matched VaultState.topmost_tick",
+  "health_method": "Exploratory calculation using the published @jup-ag/lend-read 0.0.14 tick ratio and exchange-price relation; not a protocol-reported borrower health factor",
+  "shortlist": [
+    {"vault_id": 70, "collateral": "jlJUPUSD", "debt": "USDG", "positions_indexed": 76, "exploratory_hf": 1.0110646211255172, "liquidation_penalty_raw": "100", "state_slot": 477538808},
+    {"vault_id": 99, "collateral": "reUSD", "debt": "JupUSD", "positions_indexed": 59, "exploratory_hf": 1.0126491921393916, "liquidation_penalty_raw": "200", "state_slot": 477538809},
+    {"vault_id": 61, "collateral": "PST", "debt": "JupUSD", "positions_indexed": 98, "exploratory_hf": 1.0133076307381341, "liquidation_penalty_raw": "200", "state_slot": 477538807},
+    {"vault_id": 31, "collateral": "syrupUSDC", "debt": "USDG", "positions_indexed": 775, "exploratory_hf": 1.0138008077907759, "liquidation_penalty_raw": "100", "state_slot": 477538802},
+    {"vault_id": 101, "collateral": "sUSDai", "debt": "USDC", "positions_indexed": 232, "exploratory_hf": 1.0155974676909643, "liquidation_penalty_raw": "200", "state_slot": 477538810},
+    {"vault_id": 102, "collateral": "sUSDai", "debt": "JupUSD", "positions_indexed": 15, "exploratory_hf": 1.017475414458868, "liquidation_penalty_raw": "200", "state_slot": 477538810}
+  ],
+  "rpc_failures": [
+    "Official SDK all-position reads failed during oracle view simulation calls on available public RPCs.",
+    "Follow-up RPC requests returned HTTP 429; direct getProgramAccounts retries returned HTTP 429/403."
+  ],
+  "limitations": [
+    "API response has no slot; API and on-chain reads are not atomic.",
+    "No borrower identities, position NFTs, exact account debt, liquidation status, deployed liquidation simulation, exits, flashloan costs, or gas were verified.",
+    "Exploratory HF is a heuristic for prioritization only and cannot support an eligibility or profit claim."
+  ]
+}

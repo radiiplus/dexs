@@ -2,6 +2,8 @@
 
 **Snapshot:** Ethereum block `26,557,066` (`0x1953a8a`), 2026-12-04 13:23:59 UTC. The source and fork analysis below concerns a specific multi-protocol path. No live transaction was sent.
 
+**Latest eligibility recheck:** At Ethereum block `26,558,516` (2026-12-04 18:14:47 UTC), read-only calls to Morpho Blue and the configured oracle showed the closest previously identified borrower remained healthy: oracle price `0.9984194616772039 USDC/PT`, debt approximately `4,261,702.767077 USDC`, collateral `4,674,412.596653 PT`, estimated LLTV health factor `1.002024`, and about `20.20 bp` price decline to threshold. Morpho market state had been updated 12 seconds earlier. The queried borrower was not liquidatable by the storage-derived check. This refresh covered the lead position, not the entire borrower set or exit quotes. Machine-readable values are in [the persistent borrower dataset](../ethereum/lending/data/cross-protocol-composability-2026-12-04/morpho_pt_reusd_borrowers.json).
+
 ## Question and result
 
 Can a flashloan-funded Pendle market trade change the price Morpho uses quickly enough to make a healthy borrower liquidatable, so that a liquidator can repay Morpho debt, seize collateral, sell it through Pendle and Fluid, and retain a profit?

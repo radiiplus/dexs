@@ -81,6 +81,16 @@ At block `26,559,197` (hash `0x512afa9f2557d5b53fbef0761def621e81d0f458c4e0fdefa
 
 At Ethereum block `26,559,489` (hash `0x57647433c18c36ac921cc1fada1a66f226e50387303aaf26e2afea15f52df40b`, observed 2026-12-04 21:29:35 UTC), a read-only `Pool.getUserAccountData` call returned health factor `1.0006606624852543`, collateral base `87,584,190,779,366`, debt base `83,150,047,123,616`, and liquidation threshold `9,500` bps. The borrower remains healthy; the HF decreased by about `0.00000221` from the prior check at block `26,559,197`. The position is still a monitor and the conditional positive liquidation economics are not currently executable. Raw result is retained in the borrower JSON under `latestDirectRecheck`.
 
+### Latest full inventory recheck
+
+At Ethereum block `26,559,863` (hash `0xf40dceac47d0f581f15698c2b5869f2adbf1d51c8594eeaf1d8ba2c664a4eb96`), I refreshed both Blockscout holder indexes. The WETH variable-debt token returned 2,788 holders; the wstETH aToken returned 4,933; their intersection was 414, ten more than the prior 404-address set, with no prior paired address missing. These indexes discover addresses only.
+
+I called Pool `getUserAccountData` directly for all 414 addresses at the pinned block. All 414 calls returned; none had HF < 1. The closest was still `0xbc9d1be2a5609525efd9273cd254ef7c156ac33c`, at HF `1.0006578165276467`. At the same block, direct `getUserConfiguration`, wstETH aToken `balanceOf`, and WETH variable-debt-token `balanceOf` confirmed its exact paired position: `464.30000127269345` wstETH collateral enabled and `551.4007427849441` WETH variable debt. It remains in eMode 1 and is not liquidatable.
+
+The ten newly indexed intersections were checked directly at block `26,559,861`. None had both a nonzero wstETH collateral balance enabled as collateral and nonzero WETH variable debt. They were token-index intersections, not new paired borrower positions. Per-account values and read details are preserved under `latestFullInventoryRecheck` and `newIndexedAddressChecks` in the [data file](data/aave_v3_weth_debt_wsteth_collateral_2026-12-04.json).
+
+The updated inventory therefore still yields no presently executable liquidation. It does strengthen the monitor: several existing positions are within roughly 6.6–7.1 basis points of the liquidation boundary. The conditional 1% bonus route remains contingent on a real oracle or account-state crossing, and flashloan spot trading does not alter the configured Aave oracle inputs.
+
 ## Classification and follow-up
 
 - **Currently executable:** none.

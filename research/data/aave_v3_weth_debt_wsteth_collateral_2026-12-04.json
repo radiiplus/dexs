@@ -6,18 +6,20 @@
   "blockHash": "0x3b92b3eaf0a33036859d83fd24e88b605d69de2e647b1ded7b1d5fdddfa22c36",
   "timestamp": 1796411987,
   "latestDirectRecheck": {
-    "blockNumber": 26559489,
-    "blockHash": "0x57647433c18c36ac921cc1fada1a66f226e50387303aaf26e2afea15f52df40b",
-    "observedUTC": "2026-12-04T21:29:35Z",
-    "method": "Read-only Pool.getUserAccountData(address) eth_call at fixed latest block via ethereum-rpc.publicnode.com",
+    "blockNumber": 26559863,
+    "blockHash": "0xf40dceac47d0f581f15698c2b5869f2adbf1d51c8594eeaf1d8ba2c664a4eb96",
+    "observedUTC": "2026-12-04T22:44:35Z",
+    "method": "Pinned direct calls to Aave Pool.getUserAccountData/getUserConfiguration, wstETH aToken.balanceOf and WETH variable debt token.balanceOf",
     "borrower": "0xbc9d1be2a5609525efd9273cd254ef7c156ac33c",
-    "totalCollateralBaseRaw": "87584190779366",
-    "totalDebtBaseRaw": "83150047123616",
-    "availableBorrowsBaseRaw": "0",
+    "totalCollateralBaseRaw": "86138023355097",
+    "totalDebtBaseRaw": "81777327709588",
     "currentLiquidationThresholdBps": 9500,
-    "ltvBps": 9300,
-    "healthFactorWad": "1000660662485254300",
-    "classification": "Still not liquidatable; monitor candidate persists"
+    "healthFactorWad": "1000657816527646720",
+    "configurationRaw": "9",
+    "wstethATokenBalanceRaw": "464300001272693451907",
+    "wethVariableDebtRaw": "551400742784944060538",
+    "emodeCategory": 1,
+    "classification": "Still not liquidatable; 414-address indexed set rechecked and none below HF 1"
   },
   "indexScope": {
     "variableWethDebtToken": "0xea51d7853eefb32b6ee06b1c12e6dcca88be0ffe",
@@ -8194,5 +8196,281 @@
     "No liquidation transaction or fork simulation was executed. The current position is HF>1 and cannot presently be liquidated.",
     "Curve get_dy is an on-chain view quote at the same block; it does not model a bundled transaction or competing MEV. Gas model is an estimate.",
     "The output is conditional on the borrower crossing HF 1. Flashloan spot trades do not alter Aave Oracle getAssetPrice; wstETH adapter uses the same ETH/USD base feed as WETH and a read-only Lido shares-to-pooled-ETH ratio, with an upward cap."
-  ]
+  ],
+  "latestFullInventoryRecheck": {
+    "blockNumber": 26559863,
+    "blockHash": "0xf40dceac47d0f581f15698c2b5869f2adbf1d51c8594eeaf1d8ba2c664a4eb96",
+    "timestamp": 1796424275,
+    "method": "Pool.getUserAccountData(address) direct eth_call for all 414 addresses in the refreshed Blockscout intersection; all pinned to the stated block",
+    "holderIndexesCurrent": {
+      "wethVariableDebtTokenHolders": 2788,
+      "wstethATokenHolders": 4933,
+      "intersection": 414,
+      "newIntersectionAddressesComparedWithPrior404": 10,
+      "priorAddressesMissing": 0
+    },
+    "directRows": 414,
+    "currentlyLiquidatableByPoolHealthFactor": 0,
+    "nearestHealthFactors": [
+      {
+        "address": "0xbc9d1be2a5609525efd9273cd254ef7c156ac33c",
+        "healthFactor": 1.0006578165276467,
+        "collateralBase": 86138023355097,
+        "debtBase": 81777327709588,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0x08fc17a6a79c74cc6b59868fc503f4f228454e8f",
+        "healthFactor": 1.0006713576627582,
+        "collateralBase": 277392329395783,
+        "debtBase": 263345913628923,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0x99a8af20449b218244f73978aa8a373c8b8653e4",
+        "healthFactor": 1.0006945859457217,
+        "collateralBase": 127695200618860,
+        "debtBase": 121226238546370,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0x0f8f3f27a9626de852cff35c9ed1a261131b70fe",
+        "healthFactor": 1.000712196221664,
+        "collateralBase": 351785600940207,
+        "debtBase": 333958476927736,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0xc7fd60e670d35056c3e5fc16cbe9900230eaca39",
+        "healthFactor": 1.0007587447616753,
+        "collateralBase": 312807883274932,
+        "debtBase": 296942185783202,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0xf8f59620f260583e833d43a1940e6d210d0ce912",
+        "healthFactor": 1.000785281076897,
+        "collateralBase": 399412092459784,
+        "debtBase": 379143753421809,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0x19647b0e6f6e3776378dac18047148d324472e02",
+        "healthFactor": 1.0007870305890398,
+        "collateralBase": 157236963157117,
+        "debtBase": 149257644667260,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0x6ddb8eac7ad4f906d6de85a2faa9018eeeb9cadc",
+        "healthFactor": 1.0007932243384055,
+        "collateralBase": 156251562900476,
+        "debtBase": 148321332664478,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0x35cc2deae6c2f9f36ab9c3715e86c1733f5d8804",
+        "healthFactor": 1.0008260279540215,
+        "collateralBase": 140772038869378,
+        "debtBase": 133623060542599,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0x91cfacede08eceb5c809baf8c8062bd7cc7f0faa",
+        "healthFactor": 1.0009132820740103,
+        "collateralBase": 99556148793507,
+        "debtBase": 94492043464399,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0xe264b8fc58aede758399adb3859418bc598cf8ee",
+        "healthFactor": 1.001206843787325,
+        "collateralBase": 78231679108868,
+        "debtBase": 74230510522970,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0x525fa73b7ae1d048aeeb339fab32f5e6f79e47f2",
+        "healthFactor": 1.0013325236189863,
+        "collateralBase": 24411340093594,
+        "debtBase": 23159911959215,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0xded95478877fddea13805f6bac6b7988e319e585",
+        "healthFactor": 1.0034391910556026,
+        "collateralBase": 184699948651,
+        "debtBase": 174863562020,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0xe2d6048b90c127f6e9eeacba729bcedfac497a88",
+        "healthFactor": 1.004528959270387,
+        "collateralBase": 159128318623469,
+        "debtBase": 150490338080542,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0x602fbb90b4a28be77a665d8ad9450c65ab5a4322",
+        "healthFactor": 1.0083682242527052,
+        "collateralBase": 1365616740270,
+        "debtBase": 1128955110311,
+        "liquidationThreshold": 8336
+      },
+      {
+        "address": "0xa284b3499d4fc3db457233b3df476cc15677ccad",
+        "healthFactor": 1.008648305670196,
+        "collateralBase": 374521117,
+        "debtBase": 293334951,
+        "liquidationThreshold": 7900
+      },
+      {
+        "address": "0xc6b122b1933b0135a490b45e20f23803e78a73d2",
+        "healthFactor": 1.0099863023881661,
+        "collateralBase": 7344797230,
+        "debtBase": 6908566336,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0x6c413690c19cfc80c3db3211c80993bf642c6456",
+        "healthFactor": 1.0101114252731258,
+        "collateralBase": 5153995,
+        "debtBase": 4183970,
+        "liquidationThreshold": 8200
+      },
+      {
+        "address": "0xdca6d9de6cba400d497d8fe86fe2832066d9e39a",
+        "healthFactor": 1.010476173020001,
+        "collateralBase": 2959606,
+        "debtBase": 2782476,
+        "liquidationThreshold": 9500
+      },
+      {
+        "address": "0xa9fdeb97d2acad58ec48d0406ed2eb6bb96cfdb5",
+        "healthFactor": 1.0107516055295527,
+        "collateralBase": 19549,
+        "debtBase": 18374,
+        "liquidationThreshold": 9500
+      }
+    ]
+  },
+  "newIndexedAddressChecks": {
+    "blockNumber": 26559861,
+    "blockHash": "0x7004277d02b28588e683fce4f7974dd24899098a51a8ce787d3a3639d8e2ac52",
+    "timestamp": 1796424251,
+    "accounts": {
+      "0x02864be954583456c866130f845595ed70f955b2": {
+        "collateralBase": 385619244018,
+        "debtBase": 285513763861,
+        "lt": 8400,
+        "hf": 1.1345168113605124,
+        "configuration": 3,
+        "aWstETH": 468427366,
+        "vDebtWETH": 1925136292386800570,
+        "weth_borrow_enabled": true,
+        "wsteth_collateral_enabled": false
+      },
+      "0x1b957536aa60338b067d6bbfda23f44f7ea3abd5": {
+        "collateralBase": 0,
+        "debtBase": 0,
+        "lt": 0,
+        "hf": 1.157920892373162e+59,
+        "configuration": 0,
+        "aWstETH": 0,
+        "vDebtWETH": 0,
+        "weth_borrow_enabled": false,
+        "wsteth_collateral_enabled": false
+      },
+      "0x39d63c42d05dd91b6aab77aa484c959c7c506c54": {
+        "collateralBase": 2149587032889,
+        "debtBase": 1123905831676,
+        "lt": 8200,
+        "hf": 1.5683354577317654,
+        "configuration": 1152921504606912520,
+        "aWstETH": 11586674771858719612,
+        "vDebtWETH": 0,
+        "weth_borrow_enabled": false,
+        "wsteth_collateral_enabled": true
+      },
+      "0x79696164cdadea9bac3c9dddeea9f803aa5741ba": {
+        "collateralBase": 2760056684666,
+        "debtBase": 2283777633306,
+        "lt": 8445,
+        "hf": 1.0206269333417972,
+        "configuration": 196643,
+        "aWstETH": 0,
+        "vDebtWETH": 9760203287567257034,
+        "weth_borrow_enabled": true,
+        "wsteth_collateral_enabled": false
+      },
+      "0x9998bc49e3343a892fd3167cee1b9a05012d7029": {
+        "collateralBase": 3084,
+        "debtBase": 0,
+        "lt": 8399,
+        "hf": 1.157920892373162e+59,
+        "configuration": 10,
+        "aWstETH": 6612977,
+        "vDebtWETH": 0,
+        "weth_borrow_enabled": false,
+        "wsteth_collateral_enabled": true
+      },
+      "0x9e02e5e9a6afc58b9944fa4e8bf1fc2dbf346755": {
+        "collateralBase": 13549271642,
+        "debtBase": 523870816,
+        "lt": 8200,
+        "hf": 21.210712436136166,
+        "configuration": 144115188075856056,
+        "aWstETH": 70299766057458403,
+        "vDebtWETH": 0,
+        "weth_borrow_enabled": false,
+        "wsteth_collateral_enabled": true
+      },
+      "0xab7e4a05a1fa9741b9d1edb3253a4425c2610486": {
+        "collateralBase": 50581751194,
+        "debtBase": 22349606796,
+        "lt": 8200,
+        "hf": 1.8558284428745884,
+        "configuration": 72,
+        "aWstETH": 272645066941156310,
+        "vDebtWETH": 0,
+        "weth_borrow_enabled": false,
+        "wsteth_collateral_enabled": true
+      },
+      "0xb7b7eb7e9611975bc9715f22ce7e6ee288296fd4": {
+        "collateralBase": 243606454288347,
+        "debtBase": 195630192423856,
+        "lt": 8428,
+        "hf": 1.0495735546727214,
+        "configuration": 73843,
+        "aWstETH": 76704467,
+        "vDebtWETH": 1706430215554,
+        "weth_borrow_enabled": true,
+        "wsteth_collateral_enabled": false
+      },
+      "0xf5be935b4e37e51f2e2c8e7789e655224258b5e1": {
+        "collateralBase": 8790658922660,
+        "debtBase": 6013023512716,
+        "lt": 8470,
+        "hf": 1.2382618214331365,
+        "configuration": 8290,
+        "aWstETH": 50047592,
+        "vDebtWETH": 0,
+        "weth_borrow_enabled": false,
+        "wsteth_collateral_enabled": false
+      },
+      "0xfd315d09bf4e3fb044abad86b3e433116f812b52": {
+        "collateralBase": 4984086912312,
+        "debtBase": 3234443901804,
+        "lt": 8157,
+        "hf": 1.2570103953991174,
+        "configuration": 196778,
+        "aWstETH": 1807033742358985635,
+        "vDebtWETH": 0,
+        "weth_borrow_enabled": false,
+        "wsteth_collateral_enabled": true
+      }
+    },
+    "currentlyEligiblePairedPositions": 0,
+    "interpretation": "None of the ten newly indexed intersections had both nonzero wstETH collateral and WETH variable debt enabled at this direct-read block. These are token-holder candidates only; they are not eligible paired positions."
+  }
 }

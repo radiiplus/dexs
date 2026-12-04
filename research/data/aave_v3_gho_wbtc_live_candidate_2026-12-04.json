@@ -1,0 +1,125 @@
+{
+  "candidate": "AAVE-GHO-WBTC-01",
+  "chain": "Ethereum mainnet",
+  "chainId": 1,
+  "snapshot": {
+    "blockNumber": 26559941,
+    "blockHash": "0x09bcd04cc7849806ad607c1068e94d0917a99f0bb8aafb8ee0bc4cffb407e804",
+    "timestamp": 1796425211,
+    "baseFeePerGasWei": "134876002538"
+  },
+  "latestDirectRecheck": {
+    "blockNumber": 26559952,
+    "blockHash": "0xae0149b640aab01e268d7e8d1f277c36155575f71c8e56152244ff817b7afd73",
+    "timestamp": 1796425343,
+    "healthFactorWad": "1001094069799013437",
+    "classification": "No longer liquidatable at this later block",
+    "ghoDebtRaw": "3674674168901611644446",
+    "wbtcCollateralRaw": "12123345",
+    "wbtcOraclePriceBase1e8": "4603413221345",
+    "baseFeePerGasWei": "142263925019",
+    "closeFactorBps": 5000,
+    "repayGhoRaw": "1837337084450805822223",
+    "grossSeizeRaw": "4190813",
+    "protocolFeeRaw": "39912",
+    "liquidatorWbtcRaw": "4150901",
+    "paraSwapQuote": {
+      "quoteBlock": 26559952,
+      "destinationAfterPartnerFeeRaw": "1920693983825932958775",
+      "estimatedSwapGas": 454900,
+      "estimatedSwapGasUsd": 90.984097,
+      "route": [
+        "Uniswap V3 WBTC/WETH",
+        "Ring V2 WETH/USDC",
+        "Maverick V2 USDC/GHO"
+      ]
+    },
+    "grossBeforeGasGho": 83.356899375127,
+    "differenceAfterParaSwapGasEstimateUsd": -7.627197624873,
+    "flashLoanSourceBalanceAndFeeUnchangedFromPriorSnapshot": "Balancer held 40,612.7182 GHO; fee percentage remained zero"
+  },
+  "borrower": "0xd05bc6f6dae2d04f8c0976e3e8061f92052b628d",
+  "position": {
+    "healthFactorWad": "996038584072478791",
+    "accountDataRaw": [
+      "561204581613",
+      "478711556748",
+      "0",
+      "8496",
+      "8087",
+      "996038584072478791"
+    ],
+    "emode": 0,
+    "GHOdebtRaw": "3674673476754145015909",
+    "WBTCcollateralRaw": "12123345",
+    "otherCollateralAndDebt": [
+      "wstETH collateral 0.029765434979229644, enabled",
+      "USDT collateral 7.459102, enabled; USDT variable debt 1025.152451",
+      "WETH variable debt 0.063487300234179969"
+    ]
+  },
+  "liquidationParameters": {
+    "closeFactorBps": 5000,
+    "repayDebtAsset": "GHO",
+    "repayGhoRaw": "1837336738377072507955",
+    "collateralAsset": "WBTC",
+    "wbtcOraclePriceBase1e8": "4579927114415",
+    "ghoOraclePriceBase1e8": "100000000",
+    "wbtcDecimals": 8,
+    "liquidationBonusBps": 10500,
+    "baseCollateralRaw": "4011716",
+    "grossSeizeRaw": "4212302",
+    "liquidationProtocolFeeBpsOfBonus": 2000,
+    "protocolFeeRaw": "40117",
+    "liquidatorWbtcRaw": "4172185"
+  },
+  "flashLoan": {
+    "asset": "GHO",
+    "source": "Balancer Vault",
+    "vault": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+    "vaultGhoBalanceRaw": "40612718205347563816341",
+    "feeCollector": "0xce88686553686DA562CE7Cea497CE749DA109f9F",
+    "flashFeePercentageRaw": "0",
+    "capacitySufficient": true,
+    "fallbackAavePoolPremiumBps": 5,
+    "aaveGhoATokenBalanceRaw": "46981275708992521329977976"
+  },
+  "exitQuote": {
+    "provider": "ParaSwap v6.2 prices endpoint",
+    "quoteBlock": 26559941,
+    "sourceToken": "WBTC",
+    "sourceAmountRaw": "4172185",
+    "destinationToken": "GHO",
+    "destinationAmountRaw": "1931105100811038934163",
+    "destinationAfterPartnerFeeRaw": "1930911990300957830270",
+    "partnerFeeFraction": 0.0001,
+    "estimatedSwapGas": 425900,
+    "estimatedSwapGasUsd": 83.657187,
+    "maxImpactReached": false,
+    "route": [
+      "Uniswap V2 WBTC/WETH",
+      "Ring V2 WETH/USDC",
+      "Maverick V2 USDC/GHO"
+    ],
+    "routeAddresses": [
+      "0xbb2b8038a1640196fbe3e38816f3e67cba72d940",
+      "0x54222f404dcfac705322045f01d100380b871450",
+      "0x14cf6d2fe3e1b326114b07d22a6f6bb59e346c67"
+    ]
+  },
+  "economics": {
+    "grossBeforeGasGho": 93.5752519238853,
+    "flashFeeGho": 0,
+    "quotedSwapGasUsd": 83.657187,
+    "remainingAfterQuotedSwapGasUsd": 9.9180649238853,
+    "remainingGasBudgetUsdBeforeBreakEven": 9.9180649238853,
+    "maximumAdditionalGasRoughly": 50000,
+    "classification": "Was liquidatable at block 26559941, but crossed back above HF 1 by block 26559952. Neither snapshot supports profitability: the earlier route left only about $9.92 after swap gas; the later route is already about $7.63 negative after estimated swap gas, before Aave liquidation and settlement costs. No executable transaction simulation was run."
+  },
+  "evidenceLimitations": [
+    "Position, oracle, reserve, flash-liquidity, and Balancer fee reads are direct eth_call results at the pinned block.",
+    "ParaSwap output and gas are off-chain estimates pinned to that block number, not a swap execution simulation or guaranteed fill.",
+    "The additional gas for liquidation and flash-loan callback was not measured; the break-even residual is too small to support a positive-profit claim.",
+    "No transaction was submitted and no state was changed."
+  ]
+}

@@ -6007,5 +6007,72 @@
       "disposition": "Do not use the anomalous RouterStatic output as trade economics. Recent actual Pendle swap and hosted SDK quote agree near 0.884-0.893 reUSD/PT. Static helper ABI/deployment or quote behavior requires separate reconciliation."
     },
     "classification": "Near-liquidation monitor with positive modeled partial-size gross spread, not currently executable; complete transaction gas and actual calldata simulation not verified."
+  },
+  "latest_direct_chain_recheck_2026_12_04_block_26559863": {
+    "block": 26559863,
+    "block_hash": "0xf40dceac47d0f581f15698c2b5869f2adbf1d51c8594eeaf1d8ba2c664a4eb96",
+    "timestamp_utc": "2026-12-04T22:44:35Z",
+    "rpc": "https://ethereum-rpc.publicnode.com",
+    "borrow_event_incremental_scan": {
+      "from_block": 26559365,
+      "through_block": 26559863,
+      "borrow_event_count": 0,
+      "new_on_behalf_addresses": 0,
+      "unique_addresses_after_merge": 406,
+      "provider": "Routescan Etherscan-compatible logs API"
+    },
+    "position_reads": 406,
+    "nonzero_debt_positions": 215,
+    "material_liquidatable_positions": 0,
+    "market_parameters": {
+      "lltv_raw": 915000000000000000,
+      "lltv": 0.915,
+      "oracle": "0x217d6ddcdb95112c51657f6270e8c079cfdb51f0",
+      "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc"
+    },
+    "market_state": {
+      "borrow_assets_raw_stored": 104870044848490,
+      "borrow_shares": 100643649823983891607,
+      "last_update": 1796423975,
+      "accrual_seconds": 300,
+      "current_rate_per_second": 2488573808,
+      "borrow_assets_raw_accrued_est": 104870123141573,
+      "lltv_raw": 915000000000000000
+    },
+    "oracle_price_usdc_per_pt": 0.9984677601834218,
+    "lead_position": {
+      "borrower": "0x92ee32937f3a86bb897e3b15de55078f18cb7cb2",
+      "debt_usdc": 4261873.462529,
+      "collateral_pt": 4674412.596653,
+      "hf": 1.0020320968414806
+    },
+    "other_near_positions": [
+      {
+        "borrower": "0x86ab7f4b12bd1df7d4ec5bd784ed0bfc5f0513a0",
+        "debt_usdc": 1061949.590044,
+        "collateral_pt": 1169162.93334,
+        "hf": 1.005833919284962
+      },
+      {
+        "borrower": "0x6554874f13f5e953aee06ff38b501cf233e8f438",
+        "debt_usdc": 1156365.222067,
+        "collateral_pt": 1273352.636214,
+        "hf": 1.0060250864196747
+      },
+      {
+        "borrower": "0x0a5a553be537672aed63f29c2ac7898e60836b70",
+        "debt_usdc": 494417.053463,
+        "collateral_pt": 544521.527188,
+        "hf": 1.0061824830285182
+      },
+      {
+        "borrower": "0x304856144a8cc390cd59c76f7df2dcd8174ba549",
+        "debt_usdc": 366788.513699,
+        "collateral_pt": 404889.034215,
+        "hf": 1.008498898669938
+      }
+    ],
+    "calculation": "All 406 persisted Borrow-event-derived addresses were re-read directly at this block. Morpho IRM borrowRateView and exact Taylor-compounded interest from Morpho MathLib were applied to the 432-second accrual interval. Health used floor-rounded collateral value, LLTV and accrued borrow shares. Borrow logs through this block were also scanned incrementally; none were added.",
+    "limitations": "The borrower inventory was discovered from Borrow logs since market creation and reconciled near market borrow assets at prior snapshot; it is not a direct enumeration of every possible position. Current exit quotes were not refreshed because all material positions remain healthy."
   }
 }

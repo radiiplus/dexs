@@ -5925,5 +5925,87 @@
     },
     "calculation": "At fixed block, read Morpho market/position, oracle price and AdaptiveCurveIRM.borrowRateView; convert borrower borrow shares pro rata against borrow assets/shares and apply current LLTV. Market lastUpdate equaled block timestamp in scan, so stored state already reflected current timestamp. Oracle collateral scaling uses 36-decimal Morpho price.",
     "limitations": "Borrow event logs were scanned incrementally from the prior dataset boundary and all discovered onBehalf addresses re-read; no downstream PT/reUSD exit quotes or flashloan economics refreshed in this check."
+  },
+  "latest_route_recheck_2026_12_04_block_26559454": {
+    "block": 26559454,
+    "block_hash": "0x4a69eaf45a19cdbfb15f6f56804aa9ebe23d6aed310d824bd6e83f8354415a97",
+    "timestamp_unix": 1796419355,
+    "morpho": {
+      "borrower": "0x92ee32937f3a86bb897e3b15de55078f18cb7cb2",
+      "debt_usdc": 4261821.23041,
+      "collateral_pt": 4674412.596653,
+      "oracle_usdc_per_pt": 0.9984311759650883,
+      "lltv": 0.915,
+      "liquidation_incentive_factor": 1.026167265264238,
+      "health_factor": 1.0020076623,
+      "liquidatable": false,
+      "core_usdc_balance": 180231679.888371
+    },
+    "pendle_hosted_sdk_quote": {
+      "market": "0x13285bcbc27f92b47b4edb99d744c07b48c977c0",
+      "output_token": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+      "amount_inputs_pt": [
+        10000,
+        50000,
+        100000,
+        4380216
+      ],
+      "min_reusd_outputs_with_1pct_slippage": [
+        8843.537474079589,
+        44217.47310950099,
+        88434.4113683956,
+        3871536.1140155955
+      ],
+      "endpoint": "GET https://api-v2.pendle.finance/core/v2/sdk/1/convert",
+      "quote_block": "not returned by endpoint"
+    },
+    "paraswap_sell_quotes": {
+      "quote_block": 26559454,
+      "routes": [
+        {
+          "pt_seized": 10000,
+          "min_reusd": 8843.537474079589,
+          "usdc_out": 9869.832873,
+          "gas_cost_usd": 0.768732,
+          "repay_usdc_at_current_oracle_and_incentive": 9729.71181,
+          "gross_before_full_bundle_gas": 140.121063
+        },
+        {
+          "pt_seized": 50000,
+          "min_reusd": 44217.47310950099,
+          "usdc_out": 49349.193844,
+          "gas_cost_usd": 1.285044,
+          "repay_usdc_at_current_oracle_and_incentive": 48648.559049,
+          "gross_before_full_bundle_gas": 700.634795
+        },
+        {
+          "pt_seized": 100000,
+          "min_reusd": 88434.4113683956,
+          "usdc_out": 98696.353286
+        },
+        {
+          "pt_seized": 4380216,
+          "min_reusd": 3871536.1140155955,
+          "usdc_out": 4318416.228897,
+          "gross_over_full_current_debt": 56594.998487,
+          "execution_eligibility": "not established at full size; Pendle RouterStatic full-size call reverted with MarketProportionTooHigh"
+        }
+      ]
+    },
+    "pendle_actual_swap_evidence": {
+      "transaction_hash": "0xb98008f525a1e6ca4e397e1578b4ad8d8cd7dffa910bf58ed7517acd85af4cf0",
+      "block": 26559141,
+      "block_hash": "0x6df1230bd9b9b6bae562c917db6be5ee728cfab443e8d9a19c6fc7e75ddef4ac",
+      "pt_in": 163092.531934,
+      "sy_out": 145686.559239,
+      "ratio_sy_per_pt": 0.8932754769
+    },
+    "unresolved_quote_mismatch": {
+      "routerStatic_getPtToAssetRate": 0.9984307072267421,
+      "direct_swapExactPtForTokenStatic_output_for_10000_pt": 982047.9743480082,
+      "pendle_sdk_min_output_for_10000_pt": 8843.537474079589,
+      "disposition": "Do not use the anomalous RouterStatic output as trade economics. Recent actual Pendle swap and hosted SDK quote agree near 0.884-0.893 reUSD/PT. Static helper ABI/deployment or quote behavior requires separate reconciliation."
+    },
+    "classification": "Near-liquidation monitor with positive modeled partial-size gross spread, not currently executable; complete transaction gas and actual calldata simulation not verified."
   }
 }

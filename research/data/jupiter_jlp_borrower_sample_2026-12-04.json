@@ -68,5 +68,48 @@
       "note": "Position owner mapping was recovered, but the Jupiter API response did not include an active vault-58 row for this NFT; excluded from health-factor ranking."
     }
   ],
-  "interpretation": "The two largest JLP collateral positions successfully cross-matched from on-chain Position accounts to SPL NFT owners and Jupiter's borrower API; neither is near liquidation. This is a top-collateral sample, not a complete debt-risk ranking. Jupiter API does not return a snapshot slot, so the borrower fields and API oracle marks are not guaranteed to match the Solana account scan's context slot. No liquidation was attempted."
+  "near_liquidation_monitor": {
+    "position_id": 102,
+    "position_account": "2ULWLkiYMAYS4siimBZYAz6QQvdGGKR72A3bPZtndUos",
+    "position_nft_mint": "44C8Y3GgihBKb4TPT1dgPR6CMbSDTvXShpBuHuLSihFp",
+    "owner": "AMomy5832Xfn9qU54RGo5KoxsRyDH1y1HAv1s5cCnCBL",
+    "api_observation_utc_approx": "2026-12-04T18:02:00Z",
+    "jlp_collateral": 22204.262612,
+    "jupusd_debt": 65218.606367,
+    "is_liquidated": false,
+    "api_market_marks": {
+      "jlp_usd": 3.391430186849,
+      "jupusd_usd": 0.99891580545,
+      "derived_health_factor": 1.03918,
+      "jlp_price_drop_to_liquidation_pct": 3.77
+    },
+    "vault_oracle_mark": {
+      "jlp_usd": 3.38072195,
+      "debt_assumed_usd": 1.0,
+      "derived_health_factor": 1.0359,
+      "jlp_price_drop_to_liquidation_pct": 3.47
+    },
+    "chain_refresh": {
+      "observed_slot": 477469363,
+      "nft_owner_observed_slot": 477469729,
+      "position_vault_id": 58,
+      "position_tick": 690,
+      "position_tick_id": 1,
+      "position_supply_amount_raw": "22204262612385",
+      "position_supply_scale": 1000000000,
+      "nft_token_account": "7Hpyqd84xS3omQT1cG52NcFfj8sZjDHGM88qmnuWJZUg",
+      "nft_token_account_mint": "44C8Y3GgihBKb4TPT1dgPR6CMbSDTvXShpBuHuLSihFp",
+      "nft_token_account_owner": "AMomy5832Xfn9qU54RGo5KoxsRyDH1y1HAv1s5cCnCBL",
+      "nft_token_amount": 1,
+      "chainlink_feed": "AyxByfn15hAEhR4G2jR89kqEXZwbaWX4sgyTpGCxSom8",
+      "chainlink_account_owner": "HEvSKofvBgfaexv23kMabbYqxasxU3mQ4ibBMEmJWHny",
+      "chainlink_feed_state_byte": 1,
+      "chainlink_feed_state_name": "FLAGGED",
+      "chainlink_feed_state_observed_slot": 477469785,
+      "api_refresh_failure": "GET https://api.jup.ag/lend/v1/borrow/positions?market=main&users=AMomy5832Xfn9qU54RGo5KoxsRyDH1y1HAv1s5cCnCBL returned HTTP 403, Cloudflare error code 1010. Current debt and current health could not be refreshed through this API."
+    },
+    "classification": "near-liquidation / monitor; not currently verified liquidatable; no profitable action identified",
+    "limitations": "The borrower API observation is from an earlier timestamp and provides no slot. Current chain reads confirm the Position account, JLP supply amount, NFT mint, NFT owner and Chainlink feed state, but not current debt, tick debt allocation, or current health. The API-derived health factors are historical estimates, not current-state facts."
+  },
+  "interpretation": "The two largest JLP collateral positions successfully cross-matched from on-chain Position accounts to SPL NFT owners and Jupiter's borrower API; neither is near liquidation. A separate smaller position 102 was observed by the API at HF about 1.04 and is retained as a monitor. A later chain refresh confirms that position account, collateral amount, NFT mint and NFT holder, but the API denied a fresh borrower query, so its debt and health are not current verified values. This remains a collateral-ranked sample, not a complete debt-risk ranking. The Chainlink feed account currently has state byte 1 (FLAGGED), while the cause and Jupiter liquidation-path handling are unverified; a flagged state alone does not establish stale pricing or profitable influence. No liquidation or other state-changing action was attempted."
 }

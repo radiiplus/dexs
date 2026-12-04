@@ -34,3 +34,8 @@ Each protocol gets its own Ethereum ledger. Record repository and version, verif
 ## Supplemental Borrower-Level Liquidation Screen
 
 A fixed-block borrower scan of Morpho Blue and SparkLend, with reverse-direction Aave V3 screening and an expanded Euler, Silo, Fluid, and Compound search, is recorded in [Borrower-Level Liquidation Loop Screen](borrower-liquidation-loop-screen.md). The raw position and market ledger, reverse-direction monitors, joint price-reachability calculation, and a defensive flash-loan oracle-resilience screen are preserved under [data/borrower-liquidation-screen-2026-12-03/](data/borrower-liquidation-screen-2026-12-03/). No executable positive-profit loop was verified at the recorded snapshot. This is a borrower-state supplement to the protocol implementation ledgers above, not a change to their completion counts.
+
+
+## DeFiLlama Category Candidate Screen (2026-12-04)
+
+The [broader Ethereum Lending screen](defillama-loop-candidate-screen.md) preserves a dated DeFiLlama API universe of 169 catalog entries and classifies protocol-level loop candidates without treating catalog membership or TVL as borrower evidence. Its data is under [data/defillama-lending-universe-2026-12-04/](data/defillama-lending-universe-2026-12-04/). Aave V3 is the highest-priority unresolved structural candidate; no live borrower pair or executable loop is established.

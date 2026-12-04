@@ -1,0 +1,56 @@
+{
+  "snapshot": "2026-12-04 API discovery; protocol-level only",
+  "candidate_screen_file": "../../defillama-loop-candidate-screen.md",
+  "statuses": [
+    {
+      "slug": "aave-v3",
+      "status": "highest-priority unresolved structural candidate",
+      "basis": "WETH and wstETH reserves in Ethereum Main/Lido; borrower enumeration incomplete"
+    },
+    {
+      "slug": "morpho-blue",
+      "status": "no reverse leg in pinned snapshot",
+      "basis": "wstETH debt/WETH collateral market had zero debt"
+    },
+    {
+      "slug": "sparklend",
+      "status": "no economic loop in pinned snapshot",
+      "basis": "reverse eligible borrower was dust; healthy matched monitor had opposite price sensitivity"
+    },
+    {
+      "slug": "euler-v2",
+      "status": "structural; no matched pair surfaced",
+      "basis": "previous API controller/account scan was not fixed-block"
+    },
+    {
+      "slug": "silo-v3",
+      "status": "rejected for examined pair",
+      "basis": "forward debt dust and reverse debt zero"
+    },
+    {
+      "slug": "fluid-lending",
+      "status": "unverified structural candidate",
+      "basis": "no global borrower inventory obtained"
+    },
+    {
+      "slug": "fraxlend",
+      "status": "unverified structural candidate",
+      "basis": "no Ethereum WETH/wstETH pair inventory collected"
+    },
+    {
+      "slug": "compound-v3",
+      "status": "not a direct atomic liquidation leg for reviewed Comet",
+      "basis": "absorb transfers collateral to protocol; buyCollateral is separate"
+    },
+    {
+      "slug": "compound-v2",
+      "status": "unverified structural candidate",
+      "basis": "no same-block target market/borrower inventory collected"
+    },
+    {
+      "slug": "venus-core-pool",
+      "status": "no current Core pair evidenced",
+      "basis": "reviewed active Ethereum markets include WETH, not wstETH"
+    }
+  ]
+}

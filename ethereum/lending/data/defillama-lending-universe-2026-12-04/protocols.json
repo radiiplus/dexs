@@ -1,0 +1,3614 @@
+{
+  "source": "https://api.llama.fi/protocols",
+  "retrieved_utc": "2026-12-04T04:44:54.432703+00:00",
+  "filter": {
+    "category": "Lending",
+    "chains_contains": "Ethereum"
+  },
+  "count": 169,
+  "records": [
+    {
+      "id": "157",
+      "name": "88mph",
+      "slug": "88mph",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Fantom",
+        "Avalanche",
+        "Polygon"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/88mph/index.js"
+    },
+    {
+      "id": "1839",
+      "name": "Aave Arc",
+      "slug": "aave-arc",
+      "url": "https://aave.com",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aave.js"
+    },
+    {
+      "id": "7106",
+      "name": "Aave Horizon RWA",
+      "slug": "aave-horizon-rwa",
+      "url": "https://app.aave.com/markets/?marketName=proto_horizon_v3",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/DefiLlama-Adapters/pull/17226"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aaveV3.js"
+    },
+    {
+      "id": "1838",
+      "name": "Aave V1",
+      "slug": "aave-v1",
+      "url": "https://aave.com",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/aave-v1/index.js"
+    },
+    {
+      "id": "111",
+      "name": "Aave V2",
+      "slug": "aave-v2",
+      "url": "https://aave.com",
+      "chains": [
+        "Ethereum",
+        "Polygon",
+        "Avalanche"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://aave.com/docs/primitives/oracle"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/aave/index.js"
+    },
+    {
+      "id": "1599",
+      "name": "Aave V3",
+      "slug": "aave-v3",
+      "url": "https://aave.com",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Arbitrum",
+        "Plasma",
+        "Monad",
+        "Avalanche",
+        "Binance",
+        "X Layer",
+        "Polygon",
+        "xDai",
+        "Optimism",
+        "Mantle",
+        "Linea",
+        "MegaETH",
+        "Sonic",
+        "Celo",
+        "Scroll",
+        "zkSync Era",
+        "Metis",
+        "Soneium",
+        "Fantom"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/aave-v3/index.js"
+    },
+    {
+      "id": "7594",
+      "name": "Aave V4",
+      "slug": "aave-v4",
+      "url": "https://aave.com",
+      "chains": [
+        "Ethereum",
+        "Arc",
+        "Avalanche",
+        "Base"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://governance.aave.com/t/arfc-aave-v4-activation-on-ethereum-mainnet/24293/4",
+            "https://aave.com/docs/ecosystem/oracle"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/aave-v4/index.js"
+    },
+    {
+      "id": "3233",
+      "name": "Ajna V1",
+      "slug": "ajna-v1",
+      "url": "https://www.ajna.finance/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/ajna/index.js"
+    },
+    {
+      "id": "4019",
+      "name": "Ajna V2",
+      "slug": "ajna-v2",
+      "url": "https://www.ajna.finance/",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Optimism",
+        "Arbitrum",
+        "Polygon",
+        "Avalanche",
+        "Hemi",
+        "Binance",
+        "xDai",
+        "Filecoin",
+        "Blast",
+        "Linea",
+        "Mode",
+        "Rari"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/ajna-v2/index.js"
+    },
+    {
+      "id": "648",
+      "name": "Alkemi",
+      "slug": "alkemi",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/sumTokens.js"
+    },
+    {
+      "id": "4370",
+      "name": "Aloe",
+      "slug": "aloe",
+      "url": "",
+      "chains": [
+        "Arbitrum",
+        "Optimism",
+        "Base",
+        "Linea",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "TWAP",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/aloe/index.js"
+    },
+    {
+      "id": "6338",
+      "name": "Altitude.Fi",
+      "slug": "altitude.fi",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/DefiLlama-Adapters/pull/15154"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/altitude-fi/index.js"
+    },
+    {
+      "id": "8278",
+      "name": "Ammalgam DLEX",
+      "slug": "ammalgam-dlex",
+      "url": "https://ammalgam.xyz/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/ammalgam/index.js"
+    },
+    {
+      "id": "3504",
+      "name": "Amphora",
+      "slug": "amphora",
+      "url": "https://amphorafinance.com/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/amphora/index.js"
+    },
+    {
+      "id": "2183",
+      "name": "Ape Finance",
+      "slug": "ape-finance",
+      "url": "https://ape.fi",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/ape-fi/index.js"
+    },
+    {
+      "id": "2261",
+      "name": "Arbor Finance",
+      "slug": "arbor-finance",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/arbor-finance/index.js"
+    },
+    {
+      "id": "5768",
+      "name": "Arkis",
+      "slug": "arkis",
+      "url": "https://www.arkis.xyz/",
+      "chains": [
+        "Ethereum",
+        "Hyperliquid L1"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/arkis/index.js"
+    },
+    {
+      "id": "4428",
+      "name": "Astaria V2",
+      "slug": "astaria-v2",
+      "url": "",
+      "chains": [
+        "Base",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/treasury.js"
+    },
+    {
+      "id": "650",
+      "name": "Augmented Finance",
+      "slug": "augmented-finance",
+      "url": "",
+      "chains": [
+        "Avalanche",
+        "Ethereum",
+        "Binance",
+        "xDai"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "4473",
+      "name": "Avalon Finance",
+      "slug": "avalon-finance",
+      "url": "https://www.avalonfinance.xyz",
+      "chains": [
+        "IoTeX",
+        "Binance",
+        "Merlin",
+        "Bitlayer",
+        "Pharos",
+        "Klaytn",
+        "Arbitrum",
+        "Sonic",
+        "Base",
+        "BOB",
+        "Plume Mainnet",
+        "Ethereum",
+        "Goat",
+        "Taiko",
+        "CORE",
+        "Mode",
+        "ZetaChain",
+        "Scroll",
+        "Sei",
+        "BSquared",
+        "Corn",
+        "DuckChain"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.avalonfinance.xyz/avalon-products/cedefi-cdp-usda/risk-management"
+          ],
+          "chains": [
+            {
+              "chain": "Ethereum"
+            },
+            {
+              "chain": "Mantle"
+            }
+          ]
+        },
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://docs.avalonfinance.xyz/avalon-products/defi-lending/oracles"
+          ],
+          "chains": [
+            {
+              "chain": "Sonic"
+            },
+            {
+              "chain": "Binance"
+            },
+            {
+              "chain": "Taiko"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/avalon-finance/index.js"
+    },
+    {
+      "id": "2410",
+      "name": "BAO Markets",
+      "slug": "bao-markets",
+      "url": "https://app.baofinance.io",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "464",
+      "name": "Beta Finance V1",
+      "slug": "beta-finance-v1",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Avalanche"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/betafinance/index.js"
+    },
+    {
+      "id": "3870",
+      "name": "Beta Finance V2",
+      "slug": "beta-finance-v2",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Binance"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Band",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/beta-finance-v2/index.js"
+    },
+    {
+      "id": "253",
+      "name": "BiFi",
+      "slug": "bifi",
+      "url": "https://bifi.finance/",
+      "chains": [
+        "Bifrost Network",
+        "Binance",
+        "Ethereum",
+        "Klaytn",
+        "Avalanche"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/bifi/index.js"
+    },
+    {
+      "id": "9478",
+      "name": "BIMA Lending",
+      "slug": "bima-lending",
+      "url": "https://bima.money/",
+      "chains": [
+        "Binance",
+        "Monad",
+        "Ethereum",
+        "Base"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/bima-labs/index.js"
+    },
+    {
+      "id": "2046",
+      "name": "BNPL Pay",
+      "slug": "bnpl-pay",
+      "url": "https://bnplpay.io",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "300",
+      "name": "BondAppetit",
+      "slug": "bondappetit",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "6579",
+      "name": "cap",
+      "slug": "cap",
+      "url": "https://cap.app/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://docs.cap.app/concepts/oracles"
+          ]
+        },
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.cap.app/concepts/oracles"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/cap-money/index.js"
+    },
+    {
+      "id": "5001",
+      "name": "Capyfi",
+      "slug": "capyfi",
+      "url": "https://capyfi.com/",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "LaChain Network",
+        "World Chain"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "2627",
+      "name": "Cat in a Box",
+      "slug": "cat-in-a-box",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/sumTokens.js"
+    },
+    {
+      "id": "651",
+      "name": "CHFRY Finance",
+      "slug": "chfry-finance",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/chfry/index.js"
+    },
+    {
+      "id": "9470",
+      "name": "Coffer Protocol",
+      "slug": "coffer-protocol",
+      "url": "https://coffer.bond",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/coffer-protocol/index.js"
+    },
+    {
+      "id": "3997",
+      "name": "Compound V1",
+      "slug": "compound-v1",
+      "url": "https://www.compound.xyz/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/compound-v1/index.js"
+    },
+    {
+      "id": "114",
+      "name": "Compound V2",
+      "slug": "compound-v2",
+      "url": "https://www.compound.xyz/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.compound.finance/helper-functions/#get-price"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "2088",
+      "name": "Compound V3",
+      "slug": "compound-v3",
+      "url": "https://www.compound.xyz/",
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Base",
+        "Optimism",
+        "Polygon",
+        "Unichain",
+        "Linea",
+        "Mantle",
+        "Scroll",
+        "Ronin"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        },
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/defillama-server/pull/9930"
+          ],
+          "chains": [
+            {
+              "chain": "Unichain"
+            }
+          ]
+        },
+        {
+          "name": "Api3",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/compound-finance/comet/pull/939"
+          ],
+          "chains": [
+            {
+              "chain": "Mantle"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/compound-v3/index.js"
+    },
+    {
+      "id": "7437",
+      "name": "Cooler Loans",
+      "slug": "cooler-loans",
+      "url": "https://app.olympusdao.finance/#/lending/cooler",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/cooler-loans/index.js"
+    },
+    {
+      "id": "121",
+      "name": "CREAM Lending",
+      "slug": "cream-lending",
+      "url": "https://cream.finance/",
+      "chains": [
+        "Binance",
+        "Polygon",
+        "Arbitrum",
+        "Ethereum",
+        "Base"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "4321",
+      "name": "Curve LlamaLend",
+      "slug": "curve-llamalend",
+      "url": "https://www.curve.finance/lend/ethereum/markets/",
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Fraxtal",
+        "Optimism"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/llamalend-curve/index.js"
+    },
+    {
+      "id": "8009",
+      "name": "Curve LlamaLend V2",
+      "slug": "curve-llamalend-v2",
+      "url": "https://www.curve.finance/lend/ethereum/markets/",
+      "chains": [
+        "Ethereum",
+        "Optimism"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/llamalend-v2-curve/index.js"
+    },
+    {
+      "id": "2918",
+      "name": "DebtDAO",
+      "slug": "debtdao",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/debtdao/index.js"
+    },
+    {
+      "id": "879",
+      "name": "DeerFi",
+      "slug": "deerfi",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "1572",
+      "name": "DeFIL",
+      "slug": "defil",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Binance"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/defil/index.js"
+    },
+    {
+      "id": "222",
+      "name": "DeFiner",
+      "slug": "definer",
+      "url": "https://definer.org/",
+      "chains": [
+        "Ethereum",
+        "Polygon",
+        "OKExChain"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/definer/index.js"
+    },
+    {
+      "id": "123",
+      "name": "dForce Lending",
+      "slug": "dforce-lending",
+      "url": "https://dforce.network/",
+      "chains": [
+        "Ethereum",
+        "Binance",
+        "Optimism",
+        "Arbitrum",
+        "Polygon",
+        "Avalanche",
+        "Kava",
+        "Conflux"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [],
+          "chains": [
+            {
+              "chain": "Ethereum"
+            }
+          ]
+        },
+        {
+          "name": "Pyth",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/defillama-server/pull/5150"
+          ],
+          "chains": [
+            {
+              "chain": "Conflux"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/dforce/index.js"
+    },
+    {
+      "id": "2187",
+      "name": "Dolomite",
+      "slug": "dolomite",
+      "url": "https://dolomite.io",
+      "chains": [
+        "Arbitrum",
+        "Berachain",
+        "Ethereum",
+        "Mantle",
+        "X Layer",
+        "Botanix",
+        "Polygon zkEVM"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/defillama-server/pull/7767",
+            "https://app.dolomite.io/balances"
+          ],
+          "chains": [
+            {
+              "chain": "Arbitrum"
+            },
+            {
+              "chain": "Polygon zkEVM"
+            },
+            {
+              "chain": "X Layer"
+            }
+          ]
+        },
+        {
+          "name": "Chronicle",
+          "type": "Primary",
+          "proof": [
+            "https://beratrail.io/address/0xa150Ef2D5827dB283321D15d62d5D07fB41d636E/contract/80094/readContract"
+          ],
+          "chains": [
+            {
+              "chain": "Mantle"
+            }
+          ]
+        },
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://docs.dolomite.io/smart-contract-addresses/module-general",
+            "https://app.dolomite.io/balances"
+          ],
+          "chains": [
+            {
+              "chain": "Berachain"
+            }
+          ]
+        },
+        {
+          "name": "Chainsight",
+          "type": "Secondary",
+          "proof": [
+            "https://docs.dolomite.io/smart-contract-addresses/module-general",
+            "https://app.dolomite.io/balances"
+          ],
+          "chains": [
+            {
+              "chain": "Berachain"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/dolomite/index.js"
+    },
+    {
+      "id": "5109",
+      "name": "Dough Finance",
+      "slug": "dough-finance",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/dough-finance.js"
+    },
+    {
+      "id": "5590",
+      "name": "dTRINITY dLEND",
+      "slug": "dtrinity-dlend",
+      "url": "https://app.dtrinity.org/dlend/lending-borrow/",
+      "chains": [
+        "Sonic",
+        "Fraxtal",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Api3",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aave.js"
+    },
+    {
+      "id": "7578",
+      "name": "Edel",
+      "slug": "edel",
+      "url": "https://www.edel.finance/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.edel.finance/concepts/oracles"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aaveV3.js"
+    },
+    {
+      "id": "1183",
+      "name": "Euler V1",
+      "slug": "euler-v1",
+      "url": "https://www.euler.finance",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/euler/index.js"
+    },
+    {
+      "id": "5044",
+      "name": "Euler V2",
+      "slug": "euler-v2",
+      "url": "https://www.euler.finance",
+      "chains": [
+        "Monad",
+        "Ethereum",
+        "Base",
+        "Avalanche",
+        "Plasma",
+        "Unichain",
+        "Hyperliquid L1",
+        "BOB",
+        "Arbitrum",
+        "Binance",
+        "Sonic",
+        "Linea",
+        "Berachain",
+        "TAC",
+        "Swellchain",
+        "Mantle"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/euler-v2/index.js"
+    },
+    {
+      "id": "7663",
+      "name": "Everything",
+      "slug": "everything",
+      "url": "https://everything.inc/",
+      "chains": [
+        "Arbitrum",
+        "Ethereum",
+        "Binance",
+        "Base"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/everything/index.js"
+    },
+    {
+      "id": "2385",
+      "name": "Exactly",
+      "slug": "exactly",
+      "url": "https://exact.ly",
+      "chains": [
+        "Base",
+        "Optimism",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/exactly/index.js"
+    },
+    {
+      "id": "7329",
+      "name": "Fira",
+      "slug": "fira",
+      "url": "https://www.fira.money/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/fira/index.js"
+    },
+    {
+      "id": "7889",
+      "name": "Flex",
+      "slug": "flex",
+      "url": "https://flexmeow.com/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/flex/index.js"
+    },
+    {
+      "id": "4167",
+      "name": "Fluid Lending",
+      "slug": "fluid-lending",
+      "url": "https://www.fluid.io/",
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Sui",
+        "Plasma",
+        "Base",
+        "Polygon"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.fluid.instadapp.io/autogenerated-docs/oracle/implementations/chainlinkOracleImpl.sol/abstract.ChainlinkOracleImpl.html"
+          ],
+          "chains": [
+            {
+              "chain": "Ethereum"
+            },
+            {
+              "chain": "Arbitrum"
+            },
+            {
+              "chain": "Base"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/fluid/index.js"
+    },
+    {
+      "id": "2537",
+      "name": "Flux Finance",
+      "slug": "flux-finance",
+      "url": "https://fluxfinance.com",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "596",
+      "name": "Flux Protocol",
+      "slug": "flux-protocol",
+      "url": "",
+      "chains": [
+        "OKExChain",
+        "Binance",
+        "Polygon",
+        "Arbitrum",
+        "Ethereum",
+        "Conflux"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "7750",
+      "name": "Flying Tulip Lend",
+      "slug": "flying-tulip-lend",
+      "url": "https://flyingtulip.com/lend/",
+      "chains": [
+        "Ethereum",
+        "Sonic",
+        "Binance"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/flying-tulip-lend/index.js"
+    },
+    {
+      "id": "5199",
+      "name": "Folks Finance xChain",
+      "slug": "folks-finance-xchain",
+      "url": "https://xapp.folks.finance",
+      "chains": [
+        "Avalanche",
+        "Monad",
+        "Polygon",
+        "Arbitrum",
+        "Ethereum",
+        "Base",
+        "Sei",
+        "Binance"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/folks-xchain/index.js"
+    },
+    {
+      "id": "163",
+      "name": "ForTube",
+      "slug": "fortube",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Binance",
+        "OKExChain",
+        "IoTeX",
+        "Polygon"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/fortube/index.js"
+    },
+    {
+      "id": "2076",
+      "name": "Fraxlend",
+      "slug": "fraxlend",
+      "url": "https://frax.com/lend",
+      "chains": [
+        "Ethereum",
+        "Fraxtal",
+        "Arbitrum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [],
+          "chains": [
+            {
+              "chain": "Ethereum"
+            },
+            {
+              "chain": "Arbitrum"
+            }
+          ]
+        },
+        {
+          "name": "Api3",
+          "type": "Secondary",
+          "proof": [],
+          "chains": [
+            {
+              "chain": "Fraxtal"
+            }
+          ]
+        },
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [],
+          "chains": [
+            {
+              "chain": "Fraxtal"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/fraxlend/index.js"
+    },
+    {
+      "id": "946",
+      "name": "FreeLiquid",
+      "slug": "freeliquid",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/sumTokens.js"
+    },
+    {
+      "id": "1858",
+      "name": "Fringe V1",
+      "slug": "fringe-v1",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/fringe/index.js"
+    },
+    {
+      "id": "4071",
+      "name": "Fringe V2",
+      "slug": "fringe-v2",
+      "url": "",
+      "chains": [
+        "Optimism",
+        "Polygon",
+        "Ethereum",
+        "zkSync Era",
+        "Arbitrum",
+        "Base"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/fringe-v2/index.js"
+    },
+    {
+      "id": "457",
+      "name": "Fuji V1",
+      "slug": "fuji-v1",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Polygon",
+        "Fantom",
+        "Optimism"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/fujidao/index.js"
+    },
+    {
+      "id": "3125",
+      "name": "Fuji V2",
+      "slug": "fuji-v2",
+      "url": "",
+      "chains": [
+        "xDai",
+        "Ethereum",
+        "Arbitrum",
+        "Optimism",
+        "Polygon"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/fujidao-v2/index.js"
+    },
+    {
+      "id": "4349",
+      "name": "Fungify",
+      "slug": "fungify",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.fungify.it/protocol/oracle"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/fungify/index.js"
+    },
+    {
+      "id": "1108",
+      "name": "Gearbox",
+      "slug": "gearbox",
+      "url": "https://gearbox.finance/",
+      "chains": [
+        "Ethereum",
+        "Etherlink",
+        "Monad",
+        "Plasma",
+        "Hemi",
+        "Arbitrum",
+        "Somnia",
+        "Optimism",
+        "Sonic",
+        "Binance",
+        "Lisk"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://docs.gearbox.finance/risk-and-security/risks-terms"
+          ],
+          "chains": [
+            {
+              "chain": "Ethereum"
+            }
+          ]
+        },
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.gearbox.finance/risk-and-security/risks-terms"
+          ],
+          "chains": [
+            {
+              "chain": "Ethereum"
+            }
+          ]
+        },
+        {
+          "name": "eOracle",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/defillama-server/pull/10609"
+          ],
+          "chains": [
+            {
+              "chain": "Hemi"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/gearbox/index.js"
+    },
+    {
+      "id": "4647",
+      "name": "Grace",
+      "slug": "grace",
+      "url": "https://grace.loans/",
+      "chains": [
+        "Base",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/DefiLlama-Adapters/pull/10314"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/grace/index.js"
+    },
+    {
+      "id": "1514",
+      "name": "Granary Finance",
+      "slug": "granary-finance",
+      "url": "",
+      "chains": [
+        "Optimism",
+        "Metis",
+        "Arbitrum",
+        "Binance",
+        "Fantom",
+        "Avalanche",
+        "Ethereum",
+        "Base"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aave.js"
+    },
+    {
+      "id": "1639",
+      "name": "Hodltree",
+      "slug": "hodltree",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Polygon"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/hodltree/index.js"
+    },
+    {
+      "id": "3637",
+      "name": "HOPE Lend",
+      "slug": "hope-lend",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "607",
+      "name": "Hundred Finance",
+      "slug": "hundred-finance",
+      "url": "",
+      "chains": [
+        "Arbitrum",
+        "Fantom",
+        "Polygon",
+        "xDai",
+        "Optimism",
+        "Ethereum",
+        "Harmony",
+        "Moonriver"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "8005",
+      "name": "Hyperbeat USD",
+      "slug": "hyperbeat-usd",
+      "url": "https://app.hyperbeat.org",
+      "chains": [
+        "Hyperliquid L1",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/DefiLlama-Adapters/pull/19611"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/sumTokens.js"
+    },
+    {
+      "id": "2790",
+      "name": "Illuminate",
+      "slug": "illuminate",
+      "url": "https://app.illuminate.finance/lend",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/illuminate-fi/index.js"
+    },
+    {
+      "id": "343",
+      "name": "Impermax V2",
+      "slug": "impermax-v2",
+      "url": "https://impermax.finance/",
+      "chains": [
+        "Polygon",
+        "Ethereum",
+        "Base",
+        "Avalanche",
+        "Arbitrum",
+        "Optimism",
+        "Sonic",
+        "zkSync Era",
+        "Fantom",
+        "Scroll",
+        "Linea",
+        "Mantle",
+        "Moonriver",
+        "Canto",
+        "Blast"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/impermax/index.js"
+    },
+    {
+      "id": "4532",
+      "name": "Ion Protocol",
+      "slug": "ion-protocol",
+      "url": "https://ionprotocol.io/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/ion-protocol/index.js"
+    },
+    {
+      "id": "1303",
+      "name": "Iron Bank",
+      "slug": "iron-bank",
+      "url": "",
+      "chains": [
+        "Optimism",
+        "Ethereum",
+        "Fantom",
+        "Avalanche"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "3171",
+      "name": "Kinza Finance",
+      "slug": "kinza-finance",
+      "url": "https://app.kinza.finance",
+      "chains": [
+        "Binance",
+        "Op_Bnb",
+        "Ethereum",
+        "Mantle"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aave.js"
+    },
+    {
+      "id": "2632",
+      "name": "LendeXe Finance",
+      "slug": "lendexe-finance",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/lendexe/index.js"
+    },
+    {
+      "id": "1627",
+      "name": "LendFlare",
+      "slug": "lendflare",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/lendflare/index.js"
+    },
+    {
+      "id": "573",
+      "name": "Liqee",
+      "slug": "liqee",
+      "url": "",
+      "chains": [
+        "Binance",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "6056",
+      "name": "Lista Lending",
+      "slug": "lista-lending",
+      "url": "https://lista.org/lending",
+      "chains": [
+        "Binance",
+        "Ethereum",
+        "Robinhood Chain"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Atlas",
+          "type": "Primary",
+          "proof": [
+            "https://docs.bsc.lista.org/for-developer/multi-oracle"
+          ],
+          "startDate": "2026-06-02"
+        },
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://docs.bsc.lista.org/for-developer/multi-oracle"
+          ]
+        },
+        {
+          "name": "Chainlink",
+          "type": "Secondary",
+          "proof": [
+            "https://docs.bsc.lista.org/for-developer/multi-oracle"
+          ]
+        },
+        {
+          "name": "Binance Oracle",
+          "type": "Secondary",
+          "proof": [
+            "https://docs.bsc.lista.org/for-developer/multi-oracle"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/lista-lending/index.js"
+    },
+    {
+      "id": "9571",
+      "name": "Lotus",
+      "slug": "lotus",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/lotus/index.js"
+    },
+    {
+      "id": "2360",
+      "name": "MahaLend",
+      "slug": "mahalend",
+      "url": "https://maha.xyz/",
+      "chains": [
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aave.js"
+    },
+    {
+      "id": "181",
+      "name": "MANTRA DAO",
+      "slug": "mantra-dao",
+      "url": "https://mantrachain.io/",
+      "chains": [
+        "Ethereum",
+        "Binance",
+        "Polygon"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Band",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "587",
+      "name": "Maple",
+      "slug": "maple",
+      "url": "https://www.maple.finance",
+      "chains": [
+        "Bitcoin",
+        "Ethereum",
+        "Ripple",
+        "Hyperliquid L1",
+        "Solana"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/maple/index.js"
+    },
+    {
+      "id": "4153",
+      "name": "Meow Protocol",
+      "slug": "meow-protocol",
+      "url": "",
+      "chains": [
+        "Scroll",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/0xMeowProtocol/contract.git"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "897",
+      "name": "Mesher",
+      "slug": "mesher",
+      "url": "https://center.mesher.io",
+      "chains": [
+        "Ethereum",
+        "Klaytn"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "1954",
+      "name": "Metapoly",
+      "slug": "metapoly",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Kava"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "4052",
+      "name": "Minterest",
+      "slug": "minterest",
+      "url": "",
+      "chains": [
+        "Mantle",
+        "Ethereum",
+        "Taiko",
+        "Morph"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/defillama-server/pull/5644"
+          ],
+          "chains": [
+            {
+              "chain": "Ethereum"
+            }
+          ]
+        },
+        {
+          "name": "Api3",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/defillama-server/pull/5644"
+          ],
+          "chains": [
+            {
+              "chain": "Mantle"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "661",
+      "name": "MochiFi",
+      "slug": "mochifi",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/mochifi/index.js"
+    },
+    {
+      "id": "1853",
+      "name": "Moonwell Lending",
+      "slug": "moonwell-lending",
+      "url": "https://moonwell.fi",
+      "chains": [
+        "Base",
+        "Ethereum",
+        "Optimism",
+        "Moonbeam"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "4025",
+      "name": "Morpho Blue",
+      "slug": "morpho-blue",
+      "url": "https://app.morpho.org",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Robinhood Chain",
+        "Arc",
+        "Stable",
+        "Arbitrum",
+        "Monad",
+        "Pharos",
+        "Hyperliquid L1",
+        "X Layer",
+        "Tempo",
+        "Flare",
+        "World Chain",
+        "Katana",
+        "Citrea",
+        "Etherlink",
+        "Optimism",
+        "Morph",
+        "Polygon",
+        "Plume Mainnet",
+        "Unichain",
+        "MegaETH",
+        "Celo",
+        "XDC",
+        "Sei",
+        "Klaytn",
+        "TAC",
+        "Abstract",
+        "Soneium",
+        "Avalanche",
+        "Sonic",
+        "Binance",
+        "RISE",
+        "0G",
+        "Ink",
+        "Lisk",
+        "xDai",
+        "Linea",
+        "Fraxtal",
+        "Scroll",
+        "Mode",
+        "Corn",
+        "Hemi",
+        "Zircuit",
+        "Bitlayer",
+        "Botanix"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/morpho-blue/index.js"
+    },
+    {
+      "id": "8264",
+      "name": "Morpho Midnight",
+      "slug": "morpho-midnight",
+      "url": "https://app.morpho.org",
+      "chains": [
+        "Ethereum",
+        "Base"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/morpho-midnight/index.js"
+    },
+    {
+      "id": "2168",
+      "name": "Morpho Optimizer AaveV2",
+      "slug": "morpho-optimizer-aavev2",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/morpho-aave/index.js"
+    },
+    {
+      "id": "3014",
+      "name": "Morpho Optimizer AaveV3",
+      "slug": "morpho-optimizer-aavev3",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/morpho-aaveV3/index.js"
+    },
+    {
+      "id": "1997",
+      "name": "Morpho Optimizer CompoundV2",
+      "slug": "morpho-optimizer-compoundv2",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/morpho/index.js"
+    },
+    {
+      "id": "5763",
+      "name": "MultichainZ",
+      "slug": "multichainz",
+      "url": "https://dapp.multichainz.com/",
+      "chains": [
+        "Ethereum",
+        "Plume Mainnet",
+        "Arbitrum",
+        "Plume",
+        "Base"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Stork",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/multichainz/index.js"
+    },
+    {
+      "id": "459",
+      "name": "Multiplier",
+      "slug": "multiplier",
+      "url": "",
+      "chains": [
+        "Binance",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/multiplierfinance/index.js"
+    },
+    {
+      "id": "2434",
+      "name": "MYSO V1",
+      "slug": "myso-v1",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Arbitrum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/myso/index.js"
+    },
+    {
+      "id": "3479",
+      "name": "MYSO V2",
+      "slug": "myso-v2",
+      "url": "",
+      "chains": [
+        "Arbitrum",
+        "Mantle",
+        "Ethereum",
+        "Telos",
+        "Base",
+        "Evmos",
+        "Linea"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://myso-finance.gitbook.io/myso-v2-docs/protocol-overview/blitz-match-p2p/zero-liquidation-loans/lenders"
+          ],
+          "chains": [
+            {
+              "chain": "Arbitrum"
+            },
+            {
+              "chain": "Mantle"
+            },
+            {
+              "chain": "Ethereum"
+            },
+            {
+              "chain": "Base"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/myso-v2/index.js"
+    },
+    {
+      "id": "4663",
+      "name": "Native Credit Pool",
+      "slug": "native-credit-pool",
+      "url": "https://native.org",
+      "chains": [
+        "Morph",
+        "Ethereum",
+        "Binance",
+        "Base",
+        "Arbitrum",
+        "Robinhood Chain",
+        "X Layer"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/native-lend/index.js"
+    },
+    {
+      "id": "234",
+      "name": "Notional V2",
+      "slug": "notional-v2",
+      "url": "https://notional.finance/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "3793",
+      "name": "Notional V3",
+      "slug": "notional-v3",
+      "url": "https://notional.finance",
+      "chains": [
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/notional-v3/index.js"
+    },
+    {
+      "id": "1869",
+      "name": "Omni Protocol",
+      "slug": "omni-protocol",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "TWAP",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "3392",
+      "name": "OmniBTC",
+      "slug": "omnibtc",
+      "url": "https://www.omnibtc.finance",
+      "chains": [
+        "Sui",
+        "Base",
+        "Arbitrum",
+        "Ethereum",
+        "Polygon",
+        "Optimism",
+        "Avalanche",
+        "Binance"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Pyth",
+          "type": "Primary",
+          "proof": [
+            "https://omnibtclabs.gitbook.io/omnibtc/omnibtc-features/omnilending/oracles"
+          ],
+          "chains": [
+            {
+              "chain": "Sui"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/omnibtc/index.js"
+    },
+    {
+      "id": "1631",
+      "name": "Onyx Protocol",
+      "slug": "onyx-protocol",
+      "url": "https://app.onyx.org/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "5180",
+      "name": "Onyx V2",
+      "slug": "onyx-v2",
+      "url": "https://app.onyx.org",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "197",
+      "name": "Ooki",
+      "slug": "ooki",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Binance",
+        "Arbitrum",
+        "Optimism",
+        "Polygon"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "624",
+      "name": "Paladin Vote",
+      "slug": "paladin-vote",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/paladinfinance/index.js"
+    },
+    {
+      "id": "3448",
+      "name": "Parallel Lending",
+      "slug": "parallel-lending",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "2517",
+      "name": "ParaSpace Lending V1",
+      "slug": "paraspace-lending-v1",
+      "url": "https://parallel.fi/",
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Polygon",
+        "zkSync Era",
+        "Moonbeam"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/paraspace/index.js"
+    },
+    {
+      "id": "1032",
+      "name": "Percent Finance",
+      "slug": "percent-finance",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/percent/index.js"
+    },
+    {
+      "id": "4100",
+      "name": "Pike V1",
+      "slug": "pike-v1",
+      "url": "",
+      "chains": [
+        "Base",
+        "Arbitrum",
+        "Optimism",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Pyth",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "6792",
+      "name": "Ploutos Money",
+      "slug": "ploutos-money",
+      "url": "",
+      "chains": [
+        "Plasma",
+        "Polygon",
+        "Katana",
+        "Base",
+        "Avalanche",
+        "Hemi",
+        "Hyperliquid L1",
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aaveV3.js"
+    },
+    {
+      "id": "2990",
+      "name": "Prime Protocol",
+      "slug": "prime-protocol",
+      "url": "",
+      "chains": [
+        "Celo",
+        "Arbitrum",
+        "Base",
+        "Avalanche",
+        "Binance",
+        "Polygon",
+        "Optimism",
+        "Ethereum",
+        "Moonbeam"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/prime-protocol/index.js"
+    },
+    {
+      "id": "3384",
+      "name": "PWN",
+      "slug": "pwn",
+      "url": "https://pwn.xyz",
+      "chains": [
+        "Polygon",
+        "Ethereum",
+        "Arbitrum",
+        "Unichain",
+        "Optimism",
+        "Base",
+        "xDai",
+        "Cronos",
+        "Linea",
+        "Binance",
+        "World Chain",
+        "Mantle"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/sumTokens.js"
+    },
+    {
+      "id": "2706",
+      "name": "Radiant V2",
+      "slug": "radiant-v2",
+      "url": "https://radiant.capital/#/markets",
+      "chains": [
+        "Arbitrum",
+        "Ethereum",
+        "Base",
+        "Binance"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/radiant-v2/index.js"
+    },
+    {
+      "id": "5963",
+      "name": "Resupply",
+      "slug": "resupply",
+      "url": "https://resupply.fi/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/resupply/index.js"
+    },
+    {
+      "id": "6216",
+      "name": "Revert Lend",
+      "slug": "revert-lend",
+      "url": "https://revert.finance/#/ref/w6vno3",
+      "chains": [
+        "Ethereum",
+        "Base",
+        "Arbitrum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/sumTokens.js"
+    },
+    {
+      "id": "6733",
+      "name": "Rezerve Lending",
+      "slug": "rezerve-lending",
+      "url": "https://app.euler.finance/market/rezerve-vaults?network=ethereum",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "DIA",
+          "type": "Primary",
+          "proof": [
+            "https://rezerve.gitbook.io/protocol/security/oracles"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/rezerve-lending/index.js"
+    },
+    {
+      "id": "4904",
+      "name": "Rheo",
+      "slug": "rheo",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Base"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/size-credit/index.js"
+    },
+    {
+      "id": "2357",
+      "name": "Roe Finance",
+      "slug": "roe-finance",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Polygon",
+        "Arbitrum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aave.js"
+    },
+    {
+      "id": "308",
+      "name": "Ruler",
+      "slug": "ruler",
+      "url": "https://rulerprotocol.com/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "6286",
+      "name": "Seamless V2",
+      "slug": "seamless-v2",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Base"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://docs.seamlessprotocol.com/technical/oracles"
+          ],
+          "endDate": "2026-02-24"
+        },
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.seamlessprotocol.com/overview/leverage-tokens-lts/ethereum-mainnet-lts/wsteth-eth-25x",
+            "https://docs.seamlessprotocol.com/overview/leverage-tokens-lts/ethereum-mainnet-lts/susds-usdt-25x",
+            "https://docs.seamlessprotocol.com/overview/leverage-tokens-lts/ethereum-mainnet-lts/siusd-usdc-11x",
+            "https://docs.seamlessprotocol.com/overview/leverage-tokens-lts/ethereum-mainnet-lts/rlp-usdc-6.75x"
+          ],
+          "startDate": "2026-02-25"
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/seamless-v2/index.js"
+    },
+    {
+      "id": "4197",
+      "name": "Secured Finance Lending",
+      "slug": "secured-finance-lending",
+      "url": "https://secured.finance",
+      "chains": [
+        "Filecoin",
+        "Ethereum",
+        "Arbitrum",
+        "Avalanche",
+        "Polygon zkEVM"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/SecuredFinance/index.js"
+    },
+    {
+      "id": "2020",
+      "name": "Silo V1",
+      "slug": "silo-v1",
+      "url": "https://app.silo.finance",
+      "chains": [
+        "Arbitrum",
+        "Ethereum",
+        "Optimism",
+        "Base",
+        "Sonic"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://app.silo.finance/"
+          ],
+          "chains": [
+            {
+              "chain": "Arbitrum"
+            },
+            {
+              "chain": "Ethereum"
+            },
+            {
+              "chain": "Base"
+            },
+            {
+              "chain": "Optimism"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/silo/index.js"
+    },
+    {
+      "id": "5611",
+      "name": "Silo V2",
+      "slug": "silo-v2",
+      "url": "https://app.silo.finance",
+      "chains": [
+        "Sonic",
+        "Avalanche",
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://app.silo.finance",
+            "https://github.com/DefiLlama/defillama-server/pull/9560"
+          ],
+          "chains": [
+            {
+              "chain": "Sonic"
+            },
+            {
+              "chain": "Ethereum"
+            }
+          ]
+        },
+        {
+          "name": "eOracle",
+          "type": "Primary",
+          "proof": [
+            "https://app.silo.finance/markets/avalanche/xbtc-btcb-130?action=deposit&token=0",
+            "https://app.silo.finance/markets/avalanche/xusd-usdc-129?action=deposit&token=0",
+            "https://app.silo.finance/markets/arbitrum/xusd-usdc-146?action=deposit",
+            "https://app.silo.finance/markets/arbitrum/xusd-usdc-146?action=deposit"
+          ],
+          "chains": [
+            {
+              "chain": "Avalanche"
+            },
+            {
+              "chain": "Arbitrum"
+            }
+          ]
+        },
+        {
+          "name": "Chainlink",
+          "type": "Secondary",
+          "proof": [
+            "https://github.com/DefiLlama/defillama-server/pull/9388",
+            "https://silopedia.silo.finance/oracles"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/silo-v2/index.js"
+    },
+    {
+      "id": "7876",
+      "name": "Silo V3",
+      "slug": "silo-v3",
+      "url": "https://app.silo.finance",
+      "chains": [
+        "Injective",
+        "Avalanche",
+        "XDC",
+        "Ethereum",
+        "Arbitrum",
+        "Sonic",
+        "MegaETH"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/silo-v3/index.js"
+    },
+    {
+      "id": "6228",
+      "name": "SMARDEX P2P Lending",
+      "slug": "smardex-p2p-lending",
+      "url": "https://smardex.io",
+      "chains": [
+        "Ethereum",
+        "Polygon",
+        "Arbitrum",
+        "Binance",
+        "Base"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/SMARDEX-P2P-Lending/index.js"
+    },
+    {
+      "id": "1687",
+      "name": "SmartCredit",
+      "slug": "smartcredit",
+      "url": "https://smartcredit.io",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/smartcredit.js"
+    },
+    {
+      "id": "2929",
+      "name": "SparkLend",
+      "slug": "sparklend",
+      "url": "https://spark.finance/",
+      "chains": [
+        "Ethereum",
+        "xDai"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Aggregator",
+          "proof": [
+            "https://vote.makerdao.com/executive/template-executive-vote-rate-adjustments-sweep-pauseproxy-dai-integration-boost-funding-whistleblower-payments-spark-proxy-spell-february-6-2025",
+            "https://github.com/DefiLlama/defillama-server/pull/9240"
+          ],
+          "startDate": "2025-02-10"
+        },
+        {
+          "name": "Chronicle",
+          "type": "Aggregator",
+          "proof": [
+            "https://vote.makerdao.com/executive/template-executive-vote-rate-adjustments-sweep-pauseproxy-dai-integration-boost-funding-whistleblower-payments-spark-proxy-spell-february-6-2025",
+            "https://github.com/DefiLlama/defillama-server/pull/9240"
+          ],
+          "startDate": "2025-02-10"
+        },
+        {
+          "name": "RedStone",
+          "type": "Aggregator",
+          "proof": [
+            "https://vote.makerdao.com/executive/template-executive-vote-rate-adjustments-sweep-pauseproxy-dai-integration-boost-funding-whistleblower-payments-spark-proxy-spell-february-6-2025",
+            "https://github.com/DefiLlama/defillama-server/pull/9240"
+          ],
+          "startDate": "2025-02-10"
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aave.js"
+    },
+    {
+      "id": "8728",
+      "name": "Spine Finance",
+      "slug": "spine-finance",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Monad",
+        "Robinhood Chain"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/spine-finance/index.js"
+    },
+    {
+      "id": "589",
+      "name": "Strike",
+      "slug": "strike",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "1577",
+      "name": "Sturdy V1",
+      "slug": "sturdy-v1",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Fantom"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "TWAP",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "4132",
+      "name": "Sturdy V2",
+      "slug": "sturdy-v2",
+      "url": "https://v2.sturdy.finance/",
+      "chains": [
+        "Mode",
+        "Ethereum",
+        "Optimism",
+        "Linea",
+        "Flow",
+        "Sei"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Pyth",
+          "type": "Primary",
+          "proof": [
+            "https://docs.sturdy.finance/overview/security-and-audits",
+            "https://v2.sturdy.finance/silos"
+          ],
+          "chains": [
+            {
+              "chain": "Flow"
+            },
+            {
+              "chain": "Mode"
+            }
+          ]
+        },
+        {
+          "name": "Chainlink",
+          "type": "Secondary",
+          "proof": [
+            "https://docs.sturdy.finance/overview/security-and-audits",
+            "https://v2.sturdy.finance/silos"
+          ],
+          "chains": [
+            {
+              "chain": "Ethereum"
+            }
+          ]
+        },
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://v2.sturdy.finance/silos"
+          ],
+          "chains": [
+            {
+              "chain": "Linea"
+            },
+            {
+              "chain": "Optimism"
+            }
+          ]
+        },
+        {
+          "name": "Api3",
+          "type": "Secondary",
+          "proof": [
+            "https://docs.sturdy.finance/overview/security-and-audits",
+            "https://v2.sturdy.finance/silos"
+          ],
+          "chains": [
+            {
+              "chain": "Mode"
+            }
+          ]
+        },
+        {
+          "name": "eOracle",
+          "type": "Primary",
+          "proof": [
+            "https://docs.sturdy.finance/overview/security-and-audits",
+            "https://v2.sturdy.finance/silos"
+          ],
+          "chains": [
+            {
+              "chain": "Ethereum",
+              "startDate": "2025-05-08"
+            }
+          ]
+        },
+        {
+          "name": "RedStone",
+          "type": "Secondary",
+          "proof": [
+            "https://docs.sturdy.finance/overview/security-and-audits",
+            "https://v2.sturdy.finance/silos"
+          ],
+          "chains": [
+            {
+              "chain": "Ethereum"
+            },
+            {
+              "chain": "Mode"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/sturdy-v2/index.js"
+    },
+    {
+      "id": "3814",
+      "name": "Sumer.money",
+      "slug": "sumer.money",
+      "url": "",
+      "chains": [
+        "Berachain",
+        "Goat",
+        "Binance",
+        "Arbitrum",
+        "Ethereum",
+        "Base",
+        "CORE",
+        "Monad",
+        "Bitlayer",
+        "Hemi",
+        "zkLink",
+        "Meter",
+        "BSquared"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://docs.sumer.money/developers/price-feeds/redstone-price-feeds-on-zklink-nova"
+          ],
+          "chains": [
+            {
+              "chain": "zkLink"
+            }
+          ]
+        },
+        {
+          "name": "Pyth",
+          "type": "Primary",
+          "proof": [
+            "https://docs.sumer.money/developers/price-feeds/pyth-price-feeds-on-meter"
+          ],
+          "chains": [
+            {
+              "chain": "Meter"
+            }
+          ]
+        },
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.sumer.money/developers/price-feeds/chainlink-price-feeds-on-arbitrum",
+            "https://docs.sumer.money/developers/price-feeds/chainlink-price-feeds-on-base"
+          ],
+          "chains": [
+            {
+              "chain": "Arbitrum"
+            },
+            {
+              "chain": "Base"
+            },
+            {
+              "chain": "Ethereum"
+            }
+          ]
+        },
+        {
+          "name": "eOracle",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/defillama-server/pull/9319"
+          ],
+          "chains": [
+            {
+              "chain": "Berachain"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "1840",
+      "name": "Sushi Kashi",
+      "slug": "sushi-kashi",
+      "url": "https://sushi.com",
+      "chains": [
+        "Ethereum",
+        "Polygon",
+        "Binance",
+        "Avalanche",
+        "Arbitrum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "4112",
+      "name": "SYNO Finance",
+      "slug": "syno-finance",
+      "url": "https://syno.finance/",
+      "chains": [
+        "Optimism",
+        "Ethereum",
+        "Scroll",
+        "Arbitrum",
+        "Base"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/synonym-finance/index.js"
+    },
+    {
+      "id": "7922",
+      "name": "Tangent Finance",
+      "slug": "tangent-finance",
+      "url": "https://app.tangent.finance/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.tangent.finance/docs/usg/oracle#oracles"
+          ]
+        },
+        {
+          "name": "RedStone",
+          "type": "Fallback",
+          "proof": [
+            "https://docs.tangent.finance/docs/faq/contracts#single-coin-oracles-redstone-fallback"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/tangent-finance/index.js"
+    },
+    {
+      "id": "434",
+      "name": "Tarot",
+      "slug": "tarot",
+      "url": "https://www.tarot.to",
+      "chains": [
+        "Base",
+        "Optimism",
+        "Fantom",
+        "Binance",
+        "Linea",
+        "Avalanche",
+        "Arbitrum",
+        "zkSync Era",
+        "Scroll",
+        "Kava",
+        "Ethereum",
+        "Polygon",
+        "Canto"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/tarot/index.js"
+    },
+    {
+      "id": "2736",
+      "name": "Teller",
+      "slug": "teller",
+      "url": "",
+      "chains": [
+        "Base",
+        "Ethereum",
+        "Arbitrum",
+        "ApeChain",
+        "Katana",
+        "XDC",
+        "Hyperliquid L1",
+        "Polygon",
+        "Binance"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/teller/index.js"
+    },
+    {
+      "id": "6570",
+      "name": "Templar Lending",
+      "slug": "templar-lending",
+      "url": "https://www.templarfi.org/",
+      "chains": [
+        "Stellar",
+        "Ethereum",
+        "Bitcoin",
+        "Near",
+        "Zcash",
+        "Ripple",
+        "Solana",
+        "Doge",
+        "Flare",
+        "Cardano",
+        "Litecoin"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Pyth",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/DefiLlama-Adapters/pull/15879"
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/templarfi/index.js"
+    },
+    {
+      "id": "3393",
+      "name": "TermFinance Lend",
+      "slug": "termfinance-lend",
+      "url": "https://term.finance",
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Plasma",
+        "Avalanche",
+        "Base"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/term-finance/index.js"
+    },
+    {
+      "id": "4799",
+      "name": "TermMax",
+      "slug": "termmax",
+      "url": "https://ts.finance/termmax/",
+      "chains": [
+        "Ethereum",
+        "Berachain",
+        "Binance",
+        "Robinhood Chain",
+        "X Layer",
+        "Arbitrum",
+        "Base",
+        "Hyperliquid L1",
+        "BSquared"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.ts.finance/protocol-spec/primary-markets/liquidation-mechanism#fully-on-chain-liquidation"
+          ],
+          "endDate": "2025-09-17"
+        },
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://docs.ts.finance/technical-details/oracles",
+            "https://github.com/DefiLlama/defillama-server/pull/10632/files"
+          ],
+          "startDate": "2025-09-17"
+        },
+        {
+          "name": "eOracle",
+          "type": "Secondary",
+          "proof": [
+            "https://docs.ts.finance/technical-details/deployments"
+          ]
+        },
+        {
+          "name": "Chainlink",
+          "type": "Secondary",
+          "proof": [
+            "https://docs.ts.finance/protocol-spec/primary-markets/liquidation-mechanism#fully-on-chain-liquidation"
+          ],
+          "startDate": "2025-09-17"
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/term-structure/index.js"
+    },
+    {
+      "id": "2567",
+      "name": "Timeswap V2",
+      "slug": "timeswap-v2",
+      "url": "",
+      "chains": [
+        "Hyperliquid L1",
+        "Base",
+        "Arbitrum",
+        "Polygon",
+        "Optimism",
+        "Mantle",
+        "Ethereum",
+        "X Layer",
+        "Polygon zkEVM",
+        "inEVM"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/timeswap-v2/index.js"
+    },
+    {
+      "id": "2818",
+      "name": "Tonpound",
+      "slug": "tonpound",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "7388",
+      "name": "Twyne",
+      "slug": "twyne",
+      "url": "https://twyne.xyz/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/twyne/index.js"
+    },
+    {
+      "id": "2498",
+      "name": "Umee",
+      "slug": "umee",
+      "url": "",
+      "chains": [
+        "Ethereum",
+        "Umee"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/umee/index.js"
+    },
+    {
+      "id": "486",
+      "name": "unFederalReserve",
+      "slug": "unfederalreserve",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "878",
+      "name": "Unilend V1",
+      "slug": "unilend-v1",
+      "url": "https://unilend.finance",
+      "chains": [
+        "Polygon",
+        "Ethereum",
+        "Binance"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/sumTokens.js"
+    },
+    {
+      "id": "4288",
+      "name": "Unilend V2",
+      "slug": "unilend-v2",
+      "url": "https://v2.unilend.finance/",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "3938",
+      "name": "Unitus",
+      "slug": "unitus",
+      "url": "https://unitus.finance/",
+      "chains": [
+        "Conflux",
+        "Ethereum",
+        "Binance",
+        "Arbitrum",
+        "Optimism",
+        "Polygon",
+        "Base"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Pyth",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/defillama-server/pull/9319"
+          ],
+          "chains": [
+            {
+              "chain": "Conflux"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "2458",
+      "name": "Unlockd V1",
+      "slug": "unlockd-v1",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/unlockd/index.js"
+    },
+    {
+      "id": "4659",
+      "name": "Unlockd V2",
+      "slug": "unlockd-v2",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/unlockd-v2/index.js"
+    },
+    {
+      "id": "2111",
+      "name": "UwU Lend",
+      "slug": "uwu-lend",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/uwulend/index.js"
+    },
+    {
+      "id": "2219",
+      "name": "Vendor V1",
+      "slug": "vendor-v1",
+      "url": "https://vendor.finance",
+      "chains": [
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "212",
+      "name": "Venus Core Pool",
+      "slug": "venus-core-pool",
+      "url": "https://app.venus.io/#/core-pool",
+      "chains": [
+        "Binance",
+        "Ethereum",
+        "Arbitrum",
+        "zkSync Era",
+        "Base",
+        "Unichain",
+        "Optimism",
+        "Op_Bnb"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Secondary",
+          "proof": [
+            "https://docs-v4.venus.io/risk/resilient-price-oracle#bnb-chain",
+            "https://docs-v4.venus.io/risk/resilient-price-oracle",
+            "https://docs-v4.venus.io/risk/resilient-price-oracle#unichain-mainnet:~:text=%2D-,Unichain%20Mainnet,-Pool"
+          ]
+        },
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs-v4.venus.io/risk/resilient-price-oracle"
+          ],
+          "chains": [
+            {
+              "chain": "Ethereum"
+            },
+            {
+              "chain": "Arbitrum"
+            },
+            {
+              "chain": "zkSync Era"
+            },
+            {
+              "chain": "Optimism"
+            },
+            {
+              "chain": "Base"
+            },
+            {
+              "chain": "Op_Bnb"
+            }
+          ],
+          "startDate": "2026-07-29"
+        },
+        {
+          "name": "Chainlink",
+          "type": "Aggregator",
+          "proof": [
+            "https://docs-v4.venus.io/risk/resilient-price-oracle"
+          ],
+          "chains": [
+            {
+              "chain": "Binance"
+            }
+          ],
+          "startDate": "2026-09-22"
+        },
+        {
+          "name": "Atlas",
+          "type": "Aggregator",
+          "proof": [
+            "https://docs-v4.venus.io/risk/resilient-price-oracle",
+            "https://docs-v4.venus.io/deployed-contracts/oracles"
+          ],
+          "chains": [
+            {
+              "chain": "Binance"
+            }
+          ],
+          "startDate": "2026-09-22"
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "3245",
+      "name": "Venus Isolated Pools",
+      "slug": "venus-isolated-pools",
+      "url": "https://app.venus.io/#/isolated-pools/",
+      "chains": [
+        "Binance",
+        "Ethereum",
+        "Arbitrum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/venus-isolated-pools/index.js"
+    },
+    {
+      "id": "601",
+      "name": "Warp Protocol",
+      "slug": "warp-protocol",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/warp/index.js"
+    },
+    {
+      "id": "244",
+      "name": "WePiggy",
+      "slug": "wepiggy",
+      "url": "https://www.wepiggy.com/",
+      "chains": [
+        "Ethereum",
+        "Optimism",
+        "Arbitrum",
+        "Binance",
+        "Polygon",
+        "Aurora",
+        "Oasis",
+        "OKExChain",
+        "Heco",
+        "Moonriver",
+        "Harmony",
+        "Moonbeam"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/compound.js"
+    },
+    {
+      "id": "453",
+      "name": "Wild Credit",
+      "slug": "wild-credit",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/wildcredit/index.js"
+    },
+    {
+      "id": "183",
+      "name": "Wing Finance",
+      "slug": "wing-finance",
+      "url": "https://wing.finance",
+      "chains": [
+        "Ontology",
+        "Ethereum",
+        "Binance",
+        "OKExChain",
+        "OntologyEVM"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/wing.js"
+    },
+    {
+      "id": "3491",
+      "name": "Wise Lending V1",
+      "slug": "wise-lending-v1",
+      "url": "",
+      "chains": [
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/deadAdapters.json"
+    },
+    {
+      "id": "4494",
+      "name": "Wise Lending V2",
+      "slug": "wise-lending-v2",
+      "url": "",
+      "chains": [
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/sumTokens.js"
+    },
+    {
+      "id": "876",
+      "name": "Yield Protocol",
+      "slug": "yield-protocol",
+      "url": "https://www.yo.xyz/",
+      "chains": [
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "oraclesBreakdown": null,
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/yieldis/index.js"
+    },
+    {
+      "id": "3941",
+      "name": "YLDR",
+      "slug": "yldr",
+      "url": "https://yldr.com",
+      "chains": [
+        "Polygon",
+        "Ethereum",
+        "Arbitrum",
+        "Base"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": []
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/yldr/index.js"
+    },
+    {
+      "id": "3243",
+      "name": "ZeroLend Lending",
+      "slug": "zerolend-lending",
+      "url": "https://zerolend.xyz/",
+      "chains": [
+        "Manta",
+        "Abstract",
+        "X Layer",
+        "Linea",
+        "Hemi",
+        "zkSync Era",
+        "Blast",
+        "Base",
+        "Zircuit",
+        "Ethereum",
+        "Corn"
+      ],
+      "oraclesBreakdown": [
+        {
+          "name": "RedStone",
+          "type": "Primary",
+          "proof": [
+            "https://docs.zerolend.xyz/security/oracles#using-redstone-oracles",
+            "https://docs.zerolend.xyz/security/oracles#using-redstone-oracles:~:text=zerolend/pyth%2Doracles-,Using%20Redstone%20Oracles,-RedStone%20is%20a",
+            "https://docs.zerolend.xyz/security/oracles/redstone"
+          ],
+          "chains": [
+            {
+              "chain": "Blast"
+            },
+            {
+              "chain": "Base"
+            },
+            {
+              "chain": "Manta"
+            },
+            {
+              "chain": "Zircuit"
+            }
+          ]
+        },
+        {
+          "name": "Chainlink",
+          "type": "Primary",
+          "proof": [
+            "https://docs.zerolend.xyz/security/oracles/chainlink"
+          ],
+          "chains": [
+            {
+              "chain": "Linea"
+            },
+            {
+              "chain": "Ethereum"
+            }
+          ]
+        },
+        {
+          "name": "Pyth",
+          "type": "Primary",
+          "proof": [
+            "https://docs.zerolend.xyz/security/oracles#using-pyth-oracles"
+          ],
+          "chains": [
+            {
+              "chain": "zkSync Era"
+            }
+          ]
+        },
+        {
+          "name": "eOracle",
+          "type": "Primary",
+          "proof": [
+            "https://github.com/DefiLlama/defillama-server/pull/9559"
+          ],
+          "chains": [
+            {
+              "chain": "Hemi"
+            }
+          ]
+        },
+        {
+          "name": "Api3",
+          "type": "Primary",
+          "proof": [
+            "https://docs.zerolend.xyz/security/oracles#oracles-operated-by-api3"
+          ],
+          "chains": [
+            {
+              "chain": "X Layer"
+            }
+          ]
+        }
+      ],
+      "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/registries/aave.js"
+    }
+  ],
+  "interpretation": "Catalog membership only. It does not prove an active Ethereum deployment, market configuration, available liquidity, borrower position, liquidation eligibility, or executable route."
+}

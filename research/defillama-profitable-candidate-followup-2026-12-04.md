@@ -95,6 +95,10 @@ At Ethereum block `26,558,621` (hash `0xb196d527ea2e8cbd0de33a2ae1df188c30cff761
 
 This recheck did not include interest accrued during the 156 seconds since Morpho's stored market `lastUpdate`, so these health factors are slight overestimates; it did not discover a current eligible position. The Borrow-event inventory boundary remains the earlier block, so accounts first borrowing afterward are not included.
 
+### Lead borrower recheck
+
+At block `26,559,213` (hash `0xc77eb7a938b8eabdbbc686f7f5e10d69f9578d4270453fe64ac4721dc812bf7f`, 2026-12-04 20:34:23 UTC), I directly re-read the lead account's market parameters, market state, position, oracle price and AdaptiveCurveIRM rate. Accruing 72 seconds of interest using Morpho's Taylor-compounding formula gives estimated debt `4,261,790.89 USDC`; the oracle price was `0.9984217033 USDC/PT`, collateral `4,674,412.60 PT`, and estimated HF `1.00200529`. It remains healthy. This confirms the earlier threshold distance has not been crossed; the all-borrower scan and the exit quote were not repeated at this latest block. Raw values and method are appended to the persistent [borrower record](../ethereum/lending/data/cross-protocol-composability-2026-12-04/morpho_pt_reusd_borrowers.json).
+
 ## Candidate status and next work
 
 **Classification:** Near-liquidation / monitor, with positive conditional liquidation economics at the quoted size. **Currently executable:** no.

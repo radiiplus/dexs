@@ -58,6 +58,22 @@
     "health_calculation": "Borrow shares converted against stored market borrow assets, rounded up; oracle collateral value floored and multiplied by LLTV. Market lastUpdate preceded the snapshot by 156 seconds, so this screen omits unaccrued interest. That omission slightly overstates borrower health; none of the material accounts was eligible before accrual, and the closest material account was ~0.2025% above its threshold.",
     "limitations": "The retained list contains 406 borrowers from the previously reconciled Borrow-event scan and 215 nonzero-debt positions; it is not a rescan of new Borrow events after the earlier scan boundary. A dust account had raw share/collateral values whose rounded health ratio printed as 1.0; it is not a material position. Route quotes and flash liquidity were not refreshed in this recheck."
   },
+  "lead_position_recheck_2026_12_04_203423_utc": {
+    "block": 26559213,
+    "block_hash": "0xc77eb7a938b8eabdbbc686f7f5e10d69f9578d4270453fe64ac4721dc812bf7f",
+    "timestamp_utc": "2026-12-04T20:34:23Z",
+    "rpc": "https://ethereum-rpc.publicnode.com",
+    "borrower": "0x92ee32937f3a86bb897e3b15de55078f18cb7cb2",
+    "direct_calls": ["Morpho.idToMarketParams", "Morpho.market", "Morpho.position", "AdaptiveCurveIRM.borrowRateView", "Morpho oracle.price"],
+    "oracle_price_usdc_per_pt": 0.9984217032756764,
+    "borrow_rate_per_second_wad": "2469407252",
+    "elapsed_seconds_since_market_update": 72,
+    "debt_usdc_accrued_estimate": 4261790.889323,
+    "collateral_pt": 4674412.596653,
+    "health_factor_estimate": 1.0020052892326112,
+    "liquidatable": false,
+    "method": "Morpho Taylor-compounded interest applied to market state using same-block AdaptiveCurveIRM.borrowRateView; oracle/LLTV floor arithmetic follows Morpho collateral valuation."
+  },
   "nonzero_debt_accounts": 215,
   "zero_debt_accounts": 191,
   "sum_borrow_assets_raw": "104262389595668",

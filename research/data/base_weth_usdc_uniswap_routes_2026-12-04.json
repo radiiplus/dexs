@@ -19,6 +19,13 @@
       "address": "0x72ab388e2e2f6facef59e3c3fa2c4e29011c2d38",
       "liquidity_raw": "206860808188651999",
       "discovery_liquidity_usd_approx": 2847852
+    },
+    "aero_slipstream_tick_spacing_50": {
+      "address": "0x4a7af46bc8abc00048c6c7920a1488daf568366c",
+      "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
+      "fee_raw": 343,
+      "liquidity_raw": "2700529882651586883",
+      "discovery_liquidity_usd_approx": 7531971
     }
   },
   "method": "Read-only Uniswap and PancakeSwap V3 QuoterV2 quoteExactInputSingle calls at one Base block. Pool token order, factory, fee and active liquidity were read directly; PancakeSwap factory getPool resolved the Pancake pool address. DexScreener was discovery context only. No transaction simulation or submission.",
@@ -46,5 +53,25 @@
     "1000 USDC": {"intermediate_WETH": 0.6443642768887643, "output_USDC": 996.139185, "gross_delta_USDC": -3.860815},
     "10000 USDC": {"intermediate_WETH": 6.436546803113342, "output_USDC": 9950.310059, "gross_delta_USDC": -49.689941}
   },
-  "interpretation": "All sampled cross-protocol routes are gross negative before gas and flash fees. At 0.001 WETH, the best sampled route returns 0.00099753756 WETH; at 1 WETH it returns 0.99734650 WETH, a loss of 0.00265350 WETH. Larger sizes lose more."
+  "aero_slipstream_metaquoter": {
+    "address": "0x1dDfeC5058180C207F55BB77D95AcDd0d8227868",
+    "deployment_source": "dromos-labs/metadex-slipstream-public commit f99f2095918cab69eafeffa2c3d0a8762de737b7 deployment-addresses/cl-base.json",
+    "source_lines": "contracts/periphery/interfaces/IMetaquoter.sol:33-54; contracts/periphery/lens/Metaquoter.sol:64-77",
+    "weth_to_usdc_aero_then_usdc_to_weth_pancake": {
+      "0.001 WETH": {"intermediate_USDC": 1.551189, "output_WETH": 0.000999652667510202, "gross_delta_WETH": -0.000000347332489798},
+      "0.01 WETH": {"intermediate_USDC": 15.511892, "output_WETH": 0.00999651599447957, "gross_delta_WETH": -0.00000348400552043},
+      "0.1 WETH": {"intermediate_USDC": 155.118723, "output_WETH": 0.09996332457378714, "gross_delta_WETH": -0.00003667542621286},
+      "1 WETH": {"intermediate_USDC": 1551.166882, "output_WETH": 0.9994489428454084, "gross_delta_WETH": -0.000551057154591584},
+      "10 WETH": {"intermediate_USDC": 15509.135572, "output_WETH": 9.975833037936262, "gross_delta_WETH": -0.024166962063738}
+    },
+    "weth_to_usdc_pancake_then_usdc_to_weth_aero": {
+      "0.001 WETH": {"intermediate_USDC": 1.551416, "output_WETH": 0.000999459462186072, "gross_delta_WETH": -0.000000540537813928},
+      "0.01 WETH": {"intermediate_USDC": 15.514135, "output_WETH": 0.009994582354904804, "gross_delta_WETH": -0.000005417645095196},
+      "0.1 WETH": {"intermediate_USDC": 155.138692, "output_WETH": 0.09994398399098144, "gross_delta_WETH": -0.00005601600901856},
+      "1 WETH": {"intermediate_USDC": 1551.121112, "output_WETH": 0.9992554941898085, "gross_delta_WETH": -0.000744505810191476},
+      "10 WETH": {"intermediate_USDC": 15483.503139, "output_WETH": 9.97339930553258, "gross_delta_WETH": -0.02660069446742}
+    },
+    "input_consumption_check": "The source interface documents that a quote may be partial without reporting input consumed. At this block, Aero pool starting sqrtPriceX96 was 3120947810755785759526969 and active liquidity was 2700529882651586883. From post-quote sqrt prices and the concentrated-liquidity input equation, quoted WETH sizes 0.001, 0.01, 0.1 and 1 imply fee-exclusive input of 0.000999657, 0.00999657, 0.0999657 and 0.999657 WETH; adding the raw 343 ppm pool fee returns the requested amounts. These sampled first legs therefore consumed all requested WETH."
+  },
+  "interpretation": "All sampled cross-protocol routes are gross negative before gas and flash fees. At 0.001 WETH, the best sampled Uni/Pancake route returns 0.00099753756 WETH; at 1 WETH it returns 0.99734650 WETH. The Aero/Pancake routes are also negative; at 1 WETH the best returns 0.99944894 WETH. Larger sizes lose more."
 }

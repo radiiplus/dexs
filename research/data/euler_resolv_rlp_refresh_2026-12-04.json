@@ -1,0 +1,75 @@
+{
+  "candidate": "RESOLV-RLP-EULER-USR-01",
+  "chain_id": 1,
+  "euler_api_snapshot_utc": "2026-12-04T18:41:00Z to 18:42:35Z",
+  "euler_api_vault_count": 292,
+  "euler_api_method": "Paginated https://v3.euler.finance/v3/evk/vaults?chainId=1&limit=100&offset=... and per-vault /collaterals and vault detail endpoints.",
+  "euler_api_collateral_matches": [
+    {
+      "liability_vault": "eUSR-1",
+      "address": "0x3A8992754E2EF51D8F90620d2766278af5C59b90",
+      "asset": "USR",
+      "asset_address": "0x66a1E37c9b0eAddca17d3662D6c05F4DECf3e110",
+      "cash_raw_api": "82353652153065907878551",
+      "total_borrows_raw_api": "35128974516685578813308",
+      "total_borrows_usd_api": 1204.554620400145,
+      "borrow_ltv_bps": 8500,
+      "liquidation_ltv_bps": 8750,
+      "collateral_wrappers": [
+        "ePT-RLP-4DEC2025-1",
+        "eRLP-1",
+        "ePT-RLP-4SEP2025-1"
+      ]
+    },
+    {
+      "liability_vault": "ewstUSR-1",
+      "address": "0x9f12d29c7CC72bb3d237E2D042A6D890421f9899",
+      "asset": "wstUSR",
+      "asset_address": "0x1202F5C7b4B9E47a1A484E8B270be34dbbC75055",
+      "cash_raw_api": "15747527296827495757831",
+      "total_borrows_raw_api": "2112567093539782797085",
+      "total_borrows_usd_api": 82.06116882591645,
+      "borrow_ltv_bps": 8250,
+      "liquidation_ltv_bps": 8750,
+      "collateral_wrappers": [
+        "eRLP-1"
+      ]
+    },
+    {
+      "liability_vault": "eUSDC-19",
+      "address": "0xcBC9B61177444A793B85442D3a953B90f6170b7D",
+      "asset": "USDC",
+      "asset_address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "cash_raw_api": "0",
+      "total_borrows_raw_api": "107641227165",
+      "total_borrows_usd_api": 107622.6913456822,
+      "borrow_ltv_bps": 8500,
+      "liquidation_ltv_bps": 8750,
+      "collateral_wrappers": [
+        "ePT-RLP-4DEC2025-1",
+        "eRLP-1",
+        "ePT-RLP-4SEP2025-1"
+      ]
+    }
+  ],
+  "reported_eRLP_oracle_price_raw": "1287181930000000000",
+  "oracle_price_units": "Euler API oraclePriceRaw; not independently read at the pinned RPC block in this refresh.",
+  "direct_chain_recheck": {
+    "block": 26558659,
+    "block_hash": "0x5daea458ca4e8bbad18dbcb08280d3a65263b088a9ed42fe8129641a31f58eb2",
+    "timestamp_utc": "2026-12-04T18:43:23Z",
+    "rpc": "https://ethereum-rpc.publicnode.com",
+    "calls": "asset() on vaults and ERC20 balanceOf(vault) for the underlying asset, all pinned to this block.",
+    "eUSR_1_cash_raw": "82353652153065907878551",
+    "eUSDC_19_cash_raw": "2899",
+    "eUSDC_62_cash_raw": "0",
+    "note": "eUSDC-62 was directly checked for cash but was not among the RLP-collateral matches returned by this API collateral-set scan."
+  },
+  "economics_reassessment": "eUSR-1 and ewstUSR-1 have positive but small API-indexed cash. The prior same-day ParaSwap cross-rate showed 85% LTV does not overcome the market price paid for RLP when borrowing USR. eUSDC-19 has effectively no cash. No positive borrow-and-exit margin or liquidatable Euler RLP position was verified in this pass.",
+  "limitations": [
+    "Euler API collateral sets, indexed cash, and oracle quotes are off-chain snapshots, not all pinned to block 26558659.",
+    "The direct RPC check verifies only underlying cash balances and asset addresses; it does not reproduce Euler account health or borrow authorization for each RLP-backed account.",
+    "The current screen is limited to Euler Ethereum EVK vaults and three currently indexed RLP collateral wrappers.",
+    "No transactions or local fork state changes were performed."
+  ]
+}

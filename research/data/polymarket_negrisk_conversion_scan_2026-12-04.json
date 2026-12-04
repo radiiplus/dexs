@@ -516,5 +516,41 @@
       "Adapter questionCount 128 exceeds 47 Gamma rows; conversion mints auxiliary YES positions without verified exit liquidity.",
       "No Polygon transaction simulation, gas estimate, atomic CLOB+conversion route, or flashloan source/fee has been verified."
     ]
+  },
+  "liveNbaRecheck": {
+    "market": "NBA 2027 Finals winner NegRisk event",
+    "marketId": "0xbb01d92208e308f14eb9917889bb2b449395207a26fe2a7990c3d5def7f74c00",
+    "gammaQuery": "active=true, closed=false, negRisk=true, volume24hr descending, offsets 0..1500; queried 2026-12-04 about 20:59:50 UTC",
+    "gammaRowsForMarketId": 25,
+    "uniqueGammaMarketIds": 24,
+    "uniqueRowsWithUsableYesBidAndNoAsk": 23,
+    "polygonRead": {
+      "block": 98475004,
+      "blockHash": "0x7076cc1f9bcfa39c76105a2a8ad216188b81abcba0873da578766a322f036cd0",
+      "timestampUnix": 1796417996,
+      "adapter": "0xd91E80cF2E7be2e162c6513ceD06f1dD0dA35296",
+      "questionCount": 36,
+      "feeBips": 0,
+      "oracle": "0x661992aebf6becf7ba5abb66f6b0bf62aa7a2e93"
+    },
+    "bookTimestampsUnixMsRange": [
+      1796417962202,
+      1796418010833
+    ],
+    "topOfBookStrategy": "Select all 23 visible NO sides; conversion returns 22 units certain collateral plus 13 YES positions for unquoted questions (36 total adapter questions minus 23 selected NOs).",
+    "topOfBookCostForOneShareEach": 22.941,
+    "certainCollateralReturned": 22,
+    "preFeePnlBeforeValuing13UnquotedYes": -0.941,
+    "estimatedTakerFees": 0.00292905,
+    "netBeforePolygonGasAndFlashCost": -0.94392905,
+    "limitingDisplayedAskDepthShares": 60690,
+    "rebateSensitivityAt60PercentNetBeforeGasAndFlash": -0.94217162,
+    "interpretation": "This fresh observation supersedes the older NBA gross-edge/rebate sensitivity as a candidate signal. The observed books have no positive certain-collateral arbitrage; unquoted generated YES positions are assigned zero value. Large displayed top sizes are CLOB API depth, not fill guarantees.",
+    "limitations": [
+      "The off-chain CLOB snapshots were taken within about 10 seconds of the block timestamp but are not chain state and do not guarantee fills.",
+      "Gamma returned a repeated row; deduplicated using Gamma market id.",
+      "The 13 output questions without one of the 23 visible NO asks were not identified or priced from this API sample.",
+      "No exchange settlement bundle, gas simulation, flashloan source quote or transaction was tested."
+    ]
   }
 }

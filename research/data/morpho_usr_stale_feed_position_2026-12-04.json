@@ -1,0 +1,69 @@
+{
+  "candidate": "MORPHO-USR-STALE-01",
+  "chain_id": 1,
+  "snapshot_block": 26558680,
+  "block_hash": "0xacd5bbf84c4be6c383745139783dbada3ef41a63a43edb34060b29799cf3fb62",
+  "timestamp_utc": "2026-12-04T18:47:35Z",
+  "market_id": "0x8e7cc042d739a365c43d0a52d5f24160fa7ae9b7e7c9a479bd02a56041d4cf77",
+  "morpho_core": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+  "loan_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "collateral_token": "0x66a1e37c9b0eaddca17d3662d6c05f4decf3e110",
+  "oracle": "0x8875ceb24e656fca062759bdcf870f59a2b0187b",
+  "lltv": "915000000000000000",
+  "borrower": {
+    "address": "0xA23eb9c863D61425BE839C78501CC642e253eFFD",
+    "borrow_shares_raw": "121558168651770964",
+    "collateral_raw": "148638212196647895204773",
+    "debt_raw_pre_accrual": "21855327554097",
+    "oracle_collateral_value_raw": "148638212196",
+    "health_factor_pre_accrual": 0.006222920421684767,
+    "eligible_pre_accrual": true
+  },
+  "oracle_feed": {
+    "address": "0xf9c7c25fe58aaa494ee7ff1f6cf0b70d7c7ce88c",
+    "description": "USR Price AggregatorV3 interface",
+    "decimals": 8,
+    "answer_raw": "100000000",
+    "updated_at": 1774095347,
+    "updated_at_utc": "2026-03-21T12:15:47Z",
+    "morpho_oracle_price_raw": "1000000000000000000000000",
+    "source_limit": "Feed read and Morpho price were pinned to the position snapshot block; this confirms the report's returned value and timestamp but does not identify the publisher's update mechanism."
+  },
+  "market_state": {
+    "total_supply_assets_raw": "45876786837589",
+    "total_borrow_assets_raw": "45876786821861",
+    "idle_market_liquidity_raw": "15728",
+    "idle_market_liquidity_usdc": 0.015728,
+    "last_update_timestamp": 1796186075,
+    "morpho_core_usdc_balance_raw": "178541176251560",
+    "morpho_core_usdc_balance": 178541.17625156
+  },
+  "liquidation_estimate": {
+    "incentive_factor": 1.026167265264238,
+    "repayment_to_seize_all_collateral_usdc_approx": 144847.937786,
+    "remaining_borrower_debt_after_collateral_exhaustion_usdc_approx": 21710479.616311,
+    "note": "Repayment estimate uses stored share-converted debt and the full collateral amount; Morpho accrues interest before liquidation, so remaining bad debt is somewhat larger in an actual later block."
+  },
+  "paraswap_quote": {
+    "requested_at_utc": "2026-12-04T18:47Z",
+    "reported_block": 26558689,
+    "src_amount_raw": "148638212196647895204773",
+    "dest_token": "USDC",
+    "dest_amount_raw": "1008962970",
+    "dest_amount_usdc": 1008.96297,
+    "error": "ESTIMATED_LOSS_GREATER_THAN_MAX_IMPACT",
+    "interpretation": "Aggregator route estimate only; not an executable on-chain simulation or guaranteed output."
+  },
+  "cross_lender_checks": {
+    "euler_evm_vault_inventory_count": 292,
+    "euler_usdc_vault_accepting_eusr_collateral": "0xcBC9B61177444A793B85442D3a953B90f6170b7D",
+    "euler_usdc19_direct_cash_raw_at_block_26558659": "2899",
+    "aave_v3_reserve_count_at_block_26558698": 68,
+    "aave_v3_lists_usr": false,
+    "sparklend_reserve_count_at_block_26558699": 20,
+    "sparklend_lists_usr": false,
+    "limitations": "Euler collateral configuration is from its indexed API snapshot; direct cash is an RPC read. Aave and Spark reserve lists establish only that USR itself was not a listed reserve, not a survey of every possible wrapped-asset route."
+  },
+  "classification": "Currently liquidatable position; rejected as profitable liquidation and new-borrow loop because seized collateral exit is far below repayment and checked markets have negligible available USDC.",
+  "transactions_sent": false
+}

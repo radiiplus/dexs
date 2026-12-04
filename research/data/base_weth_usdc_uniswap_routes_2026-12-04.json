@@ -46,5 +46,5 @@
     "1000 USDC": {"intermediate_WETH": 0.6443642768887643, "output_USDC": 996.139185, "gross_delta_USDC": -3.860815},
     "10000 USDC": {"intermediate_WETH": 6.436546803113342, "output_USDC": 9950.310059, "gross_delta_USDC": -49.689941}
   },
-  "interpretation": "All sampled cross-protocol routes are gross negative before gas and flash fees. Best tested return is 0.99753756 WETH from 1 WETH through PancakeSwap then Uniswap, a loss of 0.00246244 WETH. Larger sizes lose more."
+  "interpretation": "All sampled cross-protocol routes are gross negative before gas and flash fees. At 0.001 WETH, the best sampled route returns 0.00099753756 WETH; at 1 WETH it returns 0.99734650 WETH, a loss of 0.00265350 WETH. Larger sizes lose more."
 }

@@ -113,6 +113,14 @@ The active Pool proxy `0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2` pointed to im
 
 The best realistic assessment is therefore: **brief liquidation eligibility at block `26,559,941`, followed by recovery above HF 1 at block `26,559,952`; no profitable opportunity was verified**. Recheck only if WBTC oracle/market basis widens or network fees fall enough to leave a materially larger margin after a full transaction gas estimate.
 
+## Lower-fee Aave deployment expansion
+
+To widen the borrower search beyond Ethereum, I used DeFiLlama's [Aave V3 chain breakdown](https://api.llama.fi/protocol/aave-v3) to prioritize Base and Arbitrum. At the API's latest data timestamp `1796419259`, Base reported `$382.75m` supplied and `$295.05m` borrowed; Arbitrum reported `$355.15m` supplied and `$275.19m` borrowed. These figures select markets for follow-up only and do not establish liquidator capital or user balances.
+
+Direct RPC calls confirmed the Aave Pool/Data Provider reserve sets at Base block `66,177,429` (hash `0x4ccbe5d04125d781dbb838627dccc102acdbd656b3ce00b95525e2cf1128d73b`, 15 reserves) and Arbitrum block `530,254,282` (hash `0x1e9edae7c424a65900d9d0936b62587f640513dd85feab7c4c394aaa3ebabf95`, 20 reserves). Token addresses and reserve LTV, liquidation threshold, bonus, and status fields are retained in [the market universe snapshot](data/aave_l2_market_universe_2026-12-04.json). This is deployment/configuration evidence only; I did not infer borrower eligibility from it.
+
+The next required step is a current borrower-address index on each network, followed by same-block Pool health and full-position reads. The available Blockscout token-holder endpoints returned HTTP 403 for both networks, and no borrower inventory was produced in this pass. Therefore Base and Arbitrum remain promising search avenues because of their size and lower execution costs, but **no borrower-verified opportunity has been identified there yet**. The specific blocker and next path are retained as `AAVE-L2-POSITION-SWEEP-01` in the candidate register.
+
 ### Lead borrower recheck
 
 At block `26,559,213` (hash `0xc77eb7a938b8eabdbbc686f7f5e10d69f9578d4270453fe64ac4721dc812bf7f`, 2026-12-04 20:34:23 UTC), I directly re-read the lead account's market parameters, market state, position, oracle price and AdaptiveCurveIRM rate. Accruing 72 seconds of interest using Morpho's Taylor-compounding formula gives estimated debt `4,261,790.89 USDC`; the oracle price was `0.9984217033 USDC/PT`, collateral `4,674,412.60 PT`, and estimated HF `1.00200529`. It remains healthy. This confirms the earlier threshold distance has not been crossed; the all-borrower scan and the exit quote were not repeated at this latest block. Raw values and method are appended to the persistent [borrower record](../ethereum/lending/data/cross-protocol-composability-2026-12-04/morpho_pt_reusd_borrowers.json).

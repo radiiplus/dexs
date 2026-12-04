@@ -1,0 +1,81 @@
+{
+  "candidate": "MORPHO-WSTUSR-USDC-01",
+  "chain": "Ethereum mainnet",
+  "chainId": 1,
+  "snapshot": {
+    "blockNumber": 26558993,
+    "blockHash": "0x04f8d7cf88d8bab272eadd08ae4725b53b7629731ee333ce7bc66aec47a3b624",
+    "timestamp": 1796413811
+  },
+  "market": {
+    "marketId": "0xd9e34b1eed46d123ac1b69b224de1881dbc88798bc7b70f504920f62f58f28cc",
+    "loanToken": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+    "collateralToken": "0x1202F5C7b4B9E47a1A484E8B270be34dbbC75055",
+    "oracle": "0xDa850a72080024e17c1590fbf6ea7a826dB90760",
+    "lltvRaw": "915000000000000000"
+  },
+  "borrower": {
+    "address": "0xE08D97e151473A848C3d9CA3f323Cb720472D015",
+    "borrowSharesRaw": "3847025731900616533",
+    "collateralRaw": "4059319784023603813926881",
+    "debtRawAccruedEstimate": "688979561139069",
+    "debtUSDCAccruedEstimate": 688979561.139069,
+    "collateralOraclePriceRaw": "1132966158900000000000000",
+    "collateralOracleValueRawUSDC": "4599071943452",
+    "collateralOracleValueUSDC": 4599071.943452,
+    "healthFactorEstimate": 0.006107802125946047
+  },
+  "marketState": {
+    "totalSupplyAssetsRawUSDC": "519544674460845",
+    "totalBorrowAssetsRawUSDC": "519544674460845",
+    "totalBorrowSharesRaw": "5693588881882475880",
+    "lastUpdateTimestamp": 1793735207,
+    "idleMarketLiquidityRawUSDC": "0",
+    "morphoCoreUSDCBalanceRaw": "178513199504541",
+    "morphoCoreUSDCBalance": 178513199.504541,
+    "borrowRatePerSecondWadAtSnapshot": "253678335868",
+    "elapsedSecondsToSnapshot": 2678604,
+    "interestAccruedRawUSDC": "500143428121280",
+    "totalBorrowAssetsAfterAccrualRawUSDC": "1019688102582125",
+    "totalBorrowAssetsAfterAccrualUSDC": 1019688102.582125,
+    "rateAnnualizedAtSnapshotApprox": 8.0
+  },
+  "wstUSR": {
+    "implementation": "0x4d021a0949086d156746c6DFE9fA8d121A090279",
+    "verifiedSource": "https://eth.blockscout.com/address/0x4d021a0949086d156746c6DFE9fA8d121A090279?tab=contract",
+    "totalSupplyRaw": "1677306527116844943059849",
+    "totalSupply": 1677306.527116845,
+    "totalAssetsRawUSR": "1900331533356190754137888",
+    "totalAssetsUSR": 1900331.533356191,
+    "convertToAssetsForBorrowerRawUSR": "4599071943526347357791595",
+    "convertToAssetsForBorrowerUSR": 4599071.943526347,
+    "morphoCoreWstUSRBalanceRaw": "0",
+    "stUSRImplementation": "0xba1600735a039e2b3bf1d1d2f1a7f80f45973da7",
+    "stUSR_USRBalanceRaw": "2054066463421059989759327",
+    "stUSR_USRBalance": 2054066.46342106
+  },
+  "liquidation": {
+    "liquidationIncentiveFactor": 1.026167265264238,
+    "estimatedRepayUSDCToSeizeAllRecordedCollateral": 4481795.608896,
+    "readOnlyOneWeiSeizureEthCall": "reverted: transfer reverted",
+    "physicalCollateralHeldByMorphoRaw": "0",
+    "sourceCodePath": "Morpho.sol:347-416; collateral transfer at 410 precedes callback and loan-token transfer at 414"
+  },
+  "exitQuote": {
+    "provider": "ParaSwap v5.2 prices API",
+    "blockNumber": 26558998,
+    "amountInRaw": "4059319784023603813926881",
+    "amountInWstUSR": 4059319.784023881,
+    "amountOutRawUSDC": "674269451",
+    "amountOutUSDC": 674.269451,
+    "maxImpactQuery": 100,
+    "interpretation": "Aggregator quote only; not a transaction simulation. At the full amount the quoted USDC is far below the estimated Morpho repayment."
+  },
+  "classification": "Rejected: no profitable or currently settleable liquidation. Morpho position is oracle-liquidatable, but Morpho holds zero wstUSR and a read-only seizure call reverts at token transfer; quoted full-size exit cannot repay the oracle-priced seizure amount.",
+  "limitations": [
+    "Borrower debt is accrued from direct market and position state using the source borrowRateView and Morpho Taylor-compounding formula at the pinned block; it remains an estimate of the next liquidation call because later block time/rate may differ.",
+    "ParaSwap quote was indexed at block 26558998, not the fixed on-chain position block 26558993; it is an estimate and no swap was simulated.",
+    "wstUSR totalAssets is an accounting conversion through stUSR; it is not proof that millions of USR can be withdrawn or sold. Verified source routes wstUSR redemption to stUSR.withdraw, which transfers USR from stUSR.",
+    "The direct liquidation eth_call is a read-only simulation of a 1-wei seizure; no transaction or state change occurred."
+  ]
+}

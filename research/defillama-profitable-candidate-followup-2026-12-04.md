@@ -89,6 +89,12 @@ The 1.5% haircut is an analyst stress allowance, not a fee observed on-chain. Th
 - The user can see a profitable estimated liquidation margin only if health crosses while roughly similar output routes remain. A sharp depeg could lower both the oracle and sell proceeds, or make the exit route unavailable, changing the result.
 - No live transaction or state-changing operation was attempted. ParaSwap and Pendle API quotes are not guaranteed execution. The pinning is exact for all chain state and the RouterStatic quote; the aggregator route quote was 13 blocks later and is labeled separately.
 
+## Latest full borrower-set recheck
+
+At Ethereum block `26,558,621` (hash `0xb196d527ea2e8cbd0de33a2ae1df188c30cff7616274647c844e0fb9de13113a`, 2026-12-04 18:35:47 UTC), I re-read Morpho market state, its configured Ojo oracle, and all 406 addresses in the retained Borrow-event inventory at that same block. There were 215 nonzero-debt accounts. No material account was liquidatable using the stored market borrow totals and same-block oracle price (`0.99842381772 USDC/PT`). The lead borrower `0x92ee32937f3a86bb897e3b15de55078f18cb7cb2` had about `4.261714m USDC` debt, `4.674413m PT`, and pre-accrual HF `1.00202538`; the next three material accounts were at HF `1.00583`, `1.00602`, and `1.00618`. The complete checked set is retained in [the borrower inventory](../ethereum/lending/data/cross-protocol-composability-2026-12-04/morpho_pt_reusd_borrowers.json).
+
+This recheck did not include interest accrued during the 156 seconds since Morpho's stored market `lastUpdate`, so these health factors are slight overestimates; it did not discover a current eligible position. The Borrow-event inventory boundary remains the earlier block, so accounts first borrowing afterward are not included.
+
 ## Candidate status and next work
 
 **Classification:** Near-liquidation / monitor, with positive conditional liquidation economics at the quoted size. **Currently executable:** no.

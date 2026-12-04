@@ -12,24 +12,51 @@
   "position_snapshot_block": 26557384,
   "position_snapshot_source": "Morpho Read API per-user reads; all returned last_indexed_block 26557384",
   "latest_direct_chain_recheck": {
-    "observed_utc": "2026-12-04T18:14:47Z",
-    "block": 26558516,
+    "observed_utc": "2026-12-04T18:35:47Z",
+    "block": 26558621,
+    "block_hash": "0xb196d527ea2e8cbd0de33a2ae1df188c30cff7616274647c844e0fb9de13113a",
     "rpc": "https://ethereum-rpc.publicnode.com",
-    "method": "read-only eth_call to Morpho Blue market(bytes32), position(bytes32,address), idToMarketParams(bytes32), and configured oracle price()",
-    "borrower": "0x92ee32937f3a86bb897e3b15de55078f18cb7cb2",
-    "market_id": "0x1e9d614631a7df0ec07fb05b2c8cb2491575fd1a63a33bf187a6afb295a4fc64",
-    "oracle_price_per_pt_usdc": 0.9984194616772039,
-    "collateral_raw": "4674412596653",
-    "borrow_shares_raw": "4090111535177610670",
-    "borrow_assets_est_rounded_up_raw": "4261702767077",
-    "collateral_value_raw": "4667024508407",
-    "lltv": "915000000000000000",
-    "max_debt_raw_lltv": "4270327425192",
-    "headroom_raw": "8624658115",
-    "health_factor_estimate": 1.0020237587,
-    "oracle_price_decline_to_threshold_pct": 0.201967,
-    "liquidatable_by_storage_math": false,
-    "limitations": "Market state last updated 12 seconds before the queried block; borrow assets are share-converted with ceiling rounding. This direct read confirms the account remained healthy at this block, but does not refresh all 215 active borrower positions or the route quotes."
+    "method": "Read-only eth_call at fixed block for market(bytes32), idToMarketParams(bytes32), oracle price(), and position(bytes32,address) for every retained borrower address.",
+    "borrower_addresses_checked": 406,
+    "positions_with_nonzero_borrow_shares": 215,
+    "material_liquidatable_positions_found": 0,
+    "oracle_price_per_pt_usdc": 0.9984238177199593,
+    "market_last_update_timestamp": 1796409191,
+    "snapshot_timestamp": 1796409347,
+    "closest_material_borrowers": [
+      {
+        "address": "0x92ee32937f3a86bb897e3b15de55078f18cb7cb2",
+        "debt_usdc_approx": 4261714.475598,
+        "collateral_pt_reusd": 4674412.596653,
+        "health_factor_before_unaccrued_interest": 1.00202538
+      },
+      {
+        "address": "0x86ab7f4b12bd1df7d4ec5bd784ed0bfc5f0513a0",
+        "debt_usdc_approx": 1061909.974577,
+        "collateral_pt_reusd": 1169162.93334,
+        "health_factor_before_unaccrued_interest": 1.00582717
+      },
+      {
+        "address": "0x6554874f13f5e953aee06ff38b501cf233e8f438",
+        "debt_usdc_approx": 1156322.084475,
+        "collateral_pt_reusd": 1273352.636214,
+        "health_factor_before_unaccrued_interest": 1.00601834
+      },
+      {
+        "address": "0x0a5a553be537672aed63f29c2ac7898e60836b70",
+        "debt_usdc_approx": 494398.609497,
+        "collateral_pt_reusd": 544521.527188,
+        "health_factor_before_unaccrued_interest": 1.00617574
+      },
+      {
+        "address": "0xaa34d20be3f9623ccf5bff53ef4dfa765c3f5dd5",
+        "debt_usdc_approx": 9246602.245501,
+        "collateral_pt_reusd": 10240905.511968,
+        "health_factor_before_unaccrued_interest": 1.01179426
+      }
+    ],
+    "health_calculation": "Borrow shares converted against stored market borrow assets, rounded up; oracle collateral value floored and multiplied by LLTV. Market lastUpdate preceded the snapshot by 156 seconds, so this screen omits unaccrued interest. That omission slightly overstates borrower health; none of the material accounts was eligible before accrual, and the closest material account was ~0.2025% above its threshold.",
+    "limitations": "The retained list contains 406 borrowers from the previously reconciled Borrow-event scan and 215 nonzero-debt positions; it is not a rescan of new Borrow events after the earlier scan boundary. A dust account had raw share/collateral values whose rounded health ratio printed as 1.0; it is not a material position. Route quotes and flash liquidity were not refreshed in this recheck."
   },
   "nonzero_debt_accounts": 215,
   "zero_debt_accounts": 191,

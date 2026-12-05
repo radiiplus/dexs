@@ -1,0 +1,97 @@
+{
+  "candidateId": "MORPHO-CBBTC-USDC-UNIV4-FLASH-SWAP-01",
+  "classification": "Historical transaction, position-verified, positive transaction-level residual after receipt gas; consumed, not currently executable",
+  "chain": "Ethereum",
+  "market": {
+    "protocol": "Morpho Blue",
+    "marketId": "0x64d65c9a2d91c36d56fbc42d69e979335320169b3df63bf92789e2c8883fcc64",
+    "core": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+    "loanToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "collateralToken": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "oracle": "0xa6d6950c9f177f1de7f7757fb33539e3ec60182a",
+    "lltvBps": 8600,
+    "marketFeeRaw": "0"
+  },
+  "preLiquidation": {
+    "blockNumber": 26560268,
+    "blockHash": "0x073ad30a35b61b7a654dcf5b6a3a0f50cbe3ad98c643aba02101067478cbbe37",
+    "positions": [
+      {
+        "user": "0xD0CAe02373C612E7FA2643F6742D5264685d2C75",
+        "borrowShares": "227408016213303",
+        "collateralRaw": "641031",
+        "debtRaw": "254071112",
+        "debtUSDC": 254.071112,
+        "healthFactor": 0.9797724622860705,
+        "maxBorrowRaw": "248931879",
+        "liquidateStaticCall": "{'code': 3, 'message': 'execution reverted: transferFrom reverted', 'data': '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000157472616e7366657246726f6d2072657665727465640000000000000000000000'}",
+        "collateralCbBTC": 0.00641031
+      },
+      {
+        "user": "0xbA7EBe92Fa678e3B40D635Fa2bde628dc0Ec24F9",
+        "borrowShares": "118990404576253",
+        "collateralRaw": "334049",
+        "debtRaw": "132941771",
+        "debtUSDC": 132.941771,
+        "healthFactor": 0.9757761539072621,
+        "maxBorrowRaw": "129721410",
+        "liquidateStaticCall": "{'code': 3, 'message': 'execution reverted: transferFrom reverted', 'data': '0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000157472616e7366657246726f6d2072657665727465640000000000000000000000'}",
+        "collateralCbBTC": 0.00334049
+      }
+    ]
+  },
+  "transaction": {
+    "hash": "0x1bc5a3b342d02e4988abfd7459e93438b2081d7e487e7a7f60e4604df66925b5",
+    "blockNumber": 26560269,
+    "blockHash": "0xfcbbda7f2fd8748ba35559ba53f733ca939ee726a0094f8d09afe366f1fa7b1e",
+    "sender": "0x00ae3b7e535d6e003132bf0000000000005d5e03",
+    "executor": "0x00acd5005200e7009beb000000e35e1e002b5565",
+    "senderRuntimeCodeBytes": 0,
+    "executorRuntimeCodeBytes": 21512,
+    "transactionValueWei": "13",
+    "operations": "The executor received USDC output from a Uniswap V4 PoolManager swap, called Morpho liquidate twice, repaid both USDC debts, and settled seized cbBTC into the PoolManager. The swap output was credited before final input settlement inside the PoolManager unlock/callback. This is a flash-swap style atomic settlement, not a Morpho flashloan or conventional lender flashloan.",
+    "poolManager": "0x000000000004444c5dc75cb358380d2e3de08a90",
+    "poolManagerSwapOutputUSDC": "402345015",
+    "poolManagerInputCbBTC": "894657",
+    "morphoRepaymentsUSDC": [
+      "254071119",
+      "132941775"
+    ],
+    "morphoSeizedCbBTC": [
+      "587336",
+      "307321"
+    ],
+    "executorUsdcBalanceBeforeRaw": "4394515744",
+    "executorUsdcBalanceAfterRaw": "4409847865",
+    "executorUsdcDeltaRaw": "15332121",
+    "gasUsed": 269638,
+    "effectiveGasPriceWei": "38306146958",
+    "gasCostWei": "10328792853461204000",
+    "gasCostEth": 0.010328792853461204,
+    "chainlinkEthUsdFeed": "0x5f4ec3df9cbd43714fe2740f5e3616155c5b8419",
+    "chainlinkEthUsdRoundId": "129127208515966898234",
+    "chainlinkEthUsdAtTransactionBlock": 1415.22208454,
+    "gasCostUsd": 14.617536,
+    "netResidualUSDCBeforePegBasis": 15.332121,
+    "netUsdBeforePegBasis": 0.714585,
+    "usdcUsdAssumption": 1.0,
+    "profitCaveat": "Positive by about $0.71 after receipt gas at the Chainlink ETH/USD value and treating USDC as $1. The profit accrued to the executor contract inventory; no direct USDC payout to the EOA appears in this receipt. The initiating EOA paid gas, and the executor code contains the sender address as a constant; later transactions show the executor actively spends USDC. Thus beneficiary linkage is strong but the residual was not withdrawn in the same transaction."
+  },
+  "currentMarketFollowup": {
+    "blockNumber": 26560300,
+    "blockHash": "0xb3bbc5428fc09a908c77f772a2cc3956dd761de463d08d2591dd97c5543f489a",
+    "eventIndexedOrApiCandidateReadOnlyEthCalls": 5,
+    "candidateCallsReturnedHealthy": 5,
+    "largeCandidatesLiquidatable": 0,
+    "coverage": "Selected Morpho cbBTC/USDC market and other major Ethereum Morpho markets surfaced by API. Not a complete all-market borrower inventory."
+  },
+  "evidence": {
+    "directChainReads": true,
+    "morphoLiquidateCallsAtPreBlockPassedHealthCheckThenRevertedAtTransferFrom": true,
+    "morphoLiquidationEventsInHistoricalTx": 2,
+    "uniswapV4PoolManagerSwapEventInReceipt": true,
+    "contractTokenBalanceDeltaReadAtBlocks": "26560268 and 26560269",
+    "receiptGasUsedAndEffectivePriceRead": true,
+    "noTransactionsSubmittedByResearcher": true
+  }
+}

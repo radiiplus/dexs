@@ -1,0 +1,486 @@
+{
+  "snapshot": {
+    "chain": "ethereum",
+    "chain_id": 1,
+    "block": 26562134,
+    "block_hash": "0x3c3756c83867fa2ccb01d48549e1ced79f1e76f22d901f895a3845a8e11db98a",
+    "timestamp_utc": "2026-12-05T06:19:03Z",
+    "rpc": "https://ethereum-rpc.publicnode.com",
+    "timestamp_hex": "0x6b13acf7"
+  },
+  "discovery": {
+    "source": "Euler Data API V3",
+    "vault_endpoint": "/v3/evk/vaults?chainId=1&limit=100&offset=...",
+    "debt_holder_endpoint": "/v3/evk/vaults/1/{vault}/debt-holders?limit=100&offset=...",
+    "account_positions_endpoint": "/v3/accounts/{account}/positions?chainId=1",
+    "vault_count": 292,
+    "liability_vaults_above_50000_usd_indexed_borrows": 17,
+    "unique_debt_holder_candidates": 1770,
+    "indexed_active_position_records": 35,
+    "unique_account_controller_pairs_checked": 24,
+    "indexed_position_snapshot_age_seconds_at_discovery": "approximately 9600-10100",
+    "force_fresh_error": "HTTP 429 Cloudflare access denied; live API refresh unavailable after broad read-only enumeration"
+  },
+  "onchain_method": {
+    "contract": "Euler AccountLens",
+    "address": "0x2C5C13e4600AAbf77c1FdaA7b63d2D654DdFf7C5",
+    "function": "getAccountInfo(address,address)",
+    "read_mode": "eth_call pinned to block 26562134",
+    "no_state_changes": true,
+    "source_repo": "euler-xyz/evk-periphery",
+    "source_commit": "027153ffe162f52dd0ffdf5585e9842242e1c38f",
+    "source_path": "src/Lens/AccountLens.sol"
+  },
+  "liquidatable_positions": [
+    {
+      "account": "0xbb1eb255c2de1f95ab13a20f42676eff9e860be3",
+      "controller_vault": "0xcBC9B61177444A793B85442D3a953B90f6170b7D",
+      "controller_symbol": "eUSDC-19",
+      "controller_asset": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "collateral_vault": "0x3A8992754E2EF51D8F90620d2766278af5C59B90",
+      "collateral_symbol": "eUSR-1",
+      "collateral_asset": "0x66a1E37c9b0eAddca17d3662D6c05F4DECf3e110",
+      "borrowed_raw": "268785548",
+      "liability_value_raw_1e18": "268729309999791960000",
+      "liquidation_collateral_value_raw_1e18": "198355217274382736604",
+      "raw_collateral_value_raw_1e18": "220394678819963038440",
+      "health_ratio": 0.7381227498948153,
+      "time_to_liquidation_marker": -1,
+      "collateral_enabled": true,
+      "controller_enabled": true,
+      "max_liquidation_discount_config": 1000,
+      "discount_scale": 10000,
+      "idle_usdc_raw": "0",
+      "gross_exit_quote": {
+        "route": "Uniswap V3 USR/USDC fee 500",
+        "input_usr": "220.39468586042526",
+        "output_usdc": "7.335278",
+        "quoter": "0x61fFE014bA17989E743c5F6cB21bF9697530B21e",
+        "pool": "0x8bb9cd887dd51c5aa8d7da9e244c94bec035e47c",
+        "quote_block": 26562134,
+        "exact_input": "convertToAssets(eUSR balanceOf(account))"
+      },
+      "classification": "structurally liquidatable by Euler health metric, but economically rejected; exit value is below repayment requirement before fees",
+      "eusr_share_balance": "199704664099635350000",
+      "underlying_usr_convert_to_assets": "220394685860425260000",
+      "checkLiquidation_eth_call": {
+        "controller": "0xcBC9B61177444A793B85442D3a953B90f6170b7D",
+        "collateral": "0x3A8992754E2EF51D8F90620d2766278af5C59B90",
+        "max_repay_raw_usdc": "198396727",
+        "max_yield_raw_eusr_shares": "199704664099635348518",
+        "block": 26562134,
+        "result": "read-only call returned successfully"
+      },
+      "route_gross_deficit_usdc_approx": 191.061449
+    },
+    {
+      "account": "0x3b8dfe237895f737271371f339eecbd66face43c",
+      "controller_vault": "0xcBC9B61177444A793B85442D3a953B90f6170b7D",
+      "controller_symbol": "eUSDC-19",
+      "borrowed_raw": "82310",
+      "liability_value_raw_1e18": "82292778278700000",
+      "liquidation_collateral_value_raw_1e18": "60775934457698922",
+      "health_ratio": 0.7385330247554623,
+      "time_to_liquidation_marker": -1,
+      "classification": "rejected as dust; under $0.09 debt and under $0.07 liquidation-adjusted collateral value",
+      "debt_value_usd_approx": 0.0822927782787,
+      "liquidation_collateral_value_usd_approx": 0.0607759344576989
+    },
+    {
+      "account": "0xaadea5a1dab8fcc99fd58ae8524187d7516d9be0",
+      "controller_vault": "0xe0a80d35bB6618CBA260120b279d357978c42BCE",
+      "controller_symbol": "eUSDC-22",
+      "borrowed_raw": "145512",
+      "liability_value_raw_1e18": "145481554524240000",
+      "liquidation_collateral_value_raw_1e18": "0",
+      "health_ratio": 0,
+      "time_to_liquidation_marker": -1,
+      "collaterals_enabled": [
+        "0xF037eeEBA7729c39114B9711c75FbccCa4A343C8",
+        "0x29847715a8d621bbd34db7380ce8164f69be88a7",
+        "0xb53b4b2590457be63e1dcdaffa6a18ecd44d96d2"
+      ],
+      "classification": "rejected; even assuming maximum par redemption of the PT output, gross surplus is about $0.0258 before gas; no redemption route simulated",
+      "nonzero_collateral_balance": {
+        "collateral_vault": "0xb53b4b2590457be63e1dcdaffa6a18ecd44d96d2",
+        "collateral_symbol": "ePT-USDe-25SEP2025-1",
+        "underlying_token": "0xbc6736d346a5ebc0debc997397912cd9b8fae10a",
+        "underlying_symbol": "PT-USDe-25SEP2025",
+        "shares_held_by_borrower": "200000000000000000",
+        "aggregate_lens_liquidation_value_raw_1e18": "0"
+      },
+      "controller_asset": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "debt_usd_approx": 0.145512,
+      "checkLiquidation_eth_call": {
+        "controller": "0xe0a80d35bB6618CBA260120b279d357978c42BCE",
+        "collateral": "0xb53b4b2590457be63e1dcdaffa6a18ecd44d96d2",
+        "max_repay_raw": "145512",
+        "max_yield_ePT_shares_raw": "171276554509836321",
+        "block": 26562134,
+        "result": "read-only call returned successfully"
+      }
+    }
+  ],
+  "closest_healthy_positions": [
+    {
+      "account": "0x8a54c278d117854486db0f6460d901a180fff510",
+      "controller_vault": "0xd8b27cf359b7d15710a5be299af6e7bf904984c2",
+      "borrowed_raw": "73615739057803",
+      "health_ratio": 1.0833908126007439
+    },
+    {
+      "account": "0x2ffc4692dd6f49677c1374bfe76db0c071da78af",
+      "controller_vault": "0xd8b27cf359b7d15710a5be299af6e7bf904984c2",
+      "borrowed_raw": "3356164015077249",
+      "health_ratio": 1.1446680397207236
+    },
+    {
+      "account": "0xa0fe41be1323bdc295f65575decb37f15a99c29c",
+      "controller_vault": "0x797dd80692c3b2dadabce8e30c07fde5307d48a9",
+      "borrowed_raw": "9378208",
+      "health_ratio": 1.1630649644853228
+    }
+  ],
+  "all_unique_pairs_read": [
+    {
+      "account": "0x122f03c0dc317dd7d9c8f14c540c3c739aaab826",
+      "controller": "0xd001f0a15d272542687b2677ba627f48a4333b5d",
+      "borrowed_raw": "0",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "0",
+      "liqDebt": "0",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819967",
+      "collaterals": [],
+      "ratio": null
+    },
+    {
+      "account": "0x1cc96b151b8d94447c3b8aadd40f3ca6c8e3a643",
+      "controller": "0xaf5372792a29dc6b296d6ffd4aa3386aff8f9bb2",
+      "borrowed_raw": "0",
+      "isController": false,
+      "queryFailure": true,
+      "liqCollateral": "0",
+      "liqDebt": "0",
+      "timeToLiquidation": "0",
+      "collaterals": [],
+      "ratio": null
+    },
+    {
+      "account": "0x1cc96b151b8d94447c3b8aadd40f3ca6c8e3a643",
+      "controller": "0xba98fc35c9dfd69178ad5dce9fa29c64554783b5",
+      "borrowed_raw": "22181",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "26509370960271273",
+      "liqDebt": "22182299584790000",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819966",
+      "collaterals": [
+        "0x1f193db3d813af14927577817ae4fc3a42f25694",
+        "0xdb6165bd1f90cb507f30abdb42c4596ce4d894f4"
+      ],
+      "ratio": 1.1950686563825992
+    },
+    {
+      "account": "0x261903e7d64752478bee6e9cabc4fadde41d1d48",
+      "controller": "0x797dd80692c3b2dadabce8e30c07fde5307d48a9",
+      "borrowed_raw": "1341455",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "12174591299191985988",
+      "liqDebt": "1341174327370350000",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819966",
+      "collaterals": [
+        "0x998d761ec1badaceb064624cc3a1d37a46c88ba4"
+      ],
+      "ratio": 9.077560650197348
+    },
+    {
+      "account": "0x2ffc4692dd6f49677c1374bfe76db0c071da78af",
+      "controller": "0xd8b27cf359b7d15710a5be299af6e7bf904984c2",
+      "borrowed_raw": "3356164015077249",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "5381105770682784791",
+      "liqDebt": "4701018621954071440",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819966",
+      "collaterals": [
+        "0xe846ca062ab869b66ae8dcd811973f628ba82eaf"
+      ],
+      "ratio": 1.1446680397207236
+    },
+    {
+      "account": "0x3b8dfe237895f737271371f339eecbd66face43c",
+      "controller": "0xcbc9b61177444a793b85442d3a953b90f6170b7d",
+      "borrowed_raw": "82310",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "60775934457698922",
+      "liqDebt": "82292778278700000",
+      "timeToLiquidation": "-1",
+      "collaterals": [
+        "0x9f12d29c7cc72bb3d237e2d042a6d890421f9899"
+      ],
+      "ratio": 0.7385330247554623
+    },
+    {
+      "account": "0x3c4d301c3871503c54ab09cd3883b21d110ed6a3",
+      "controller": "0x313603fa690301b0caeef8069c065862f9162162",
+      "borrowed_raw": "77037",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "102448000319068800",
+      "liqDebt": "76908657898740000",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819966",
+      "collaterals": [
+        "0x797dd80692c3b2dadabce8e30c07fde5307d48a9"
+      ],
+      "ratio": 1.3320736977877652
+    },
+    {
+      "account": "0x64758ef549b0e7714c2c69ae6097810d3c970d68",
+      "controller": "0xd001f0a15d272542687b2677ba627f48a4333b5d",
+      "borrowed_raw": "18828464263997377690608",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "22334928164221986196657",
+      "liqDebt": "18828464263997377690608",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819966",
+      "collaterals": [
+        "0xf037eeeba7729c39114b9711c75fbccca4a343c8"
+      ],
+      "ratio": 1.1862320713500492
+    },
+    {
+      "account": "0x77777cc68b333a2256b436d675e8d257699aa666",
+      "controller": "0xe0a80d35bb6618cba260120b279d357978c42bce",
+      "borrowed_raw": "4373386",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "9840243624168470969",
+      "liqDebt": "4372470956447220000",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819966",
+      "collaterals": [
+        "0x2daca71cb58285212dc05d65cfd4f59a82bc4cf6"
+      ],
+      "ratio": 2.2504994823714046
+    },
+    {
+      "account": "0x7cecaf26321dc34f0fb84684c761ef6939b04e8c",
+      "controller": "0x313603fa690301b0caeef8069c065862f9162162",
+      "borrowed_raw": "128005054",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "754163203896488595142",
+      "liqDebt": "127791800140137080000",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819967",
+      "collaterals": [
+        "0xd8b27cf359b7d15710a5be299af6e7bf904984c2"
+      ],
+      "ratio": 5.9014991812422215
+    },
+    {
+      "account": "0x8520d0c77ce65a331aff239c5149f6501f9d41ad",
+      "controller": "0xbc4b4ac47582c3e38ce5940b80da65401f4628f1",
+      "borrowed_raw": "10104168134779448",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "94216988854003620000",
+      "liqDebt": "17704350876321027053",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819967",
+      "collaterals": [
+        "0x797dd80692c3b2dadabce8e30c07fde5307d48a9",
+        "0xbc4b4ac47582c3e38ce5940b80da65401f4628f1"
+      ],
+      "ratio": 5.321685585209208
+    },
+    {
+      "account": "0x8a54c278d117854486db0f6460d901a180fff510",
+      "controller": "0x998d761ec1badaceb064624cc3a1d37a46c88ba4",
+      "borrowed_raw": "0",
+      "isController": false,
+      "queryFailure": true,
+      "liqCollateral": "0",
+      "liqDebt": "0",
+      "timeToLiquidation": "0",
+      "collaterals": [],
+      "ratio": null
+    },
+    {
+      "account": "0x8a54c278d117854486db0f6460d901a180fff510",
+      "controller": "0xba98fc35c9dfd69178ad5dce9fa29c64554783b5",
+      "borrowed_raw": "0",
+      "isController": false,
+      "queryFailure": true,
+      "liqCollateral": "0",
+      "liqDebt": "0",
+      "timeToLiquidation": "0",
+      "collaterals": [],
+      "ratio": null
+    },
+    {
+      "account": "0x8a54c278d117854486db0f6460d901a180fff510",
+      "controller": "0xc6137bc1378c2396051e06417704d31615f77cb9",
+      "borrowed_raw": "0",
+      "isController": false,
+      "queryFailure": true,
+      "liqCollateral": "0",
+      "liqDebt": "0",
+      "timeToLiquidation": "0",
+      "collaterals": [],
+      "ratio": null
+    },
+    {
+      "account": "0x8a54c278d117854486db0f6460d901a180fff510",
+      "controller": "0xd8b27cf359b7d15710a5be299af6e7bf904984c2",
+      "borrowed_raw": "73615739057803",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "111713232815973936",
+      "liqDebt": "103114436191128187",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819966",
+      "collaterals": [
+        "0x056f3a2e41d2778d3a0c0714439c53af2987718e"
+      ],
+      "ratio": 1.0833908126007439
+    },
+    {
+      "account": "0xa0fe41be1323bdc295f65575decb37f15a99c29c",
+      "controller": "0x797dd80692c3b2dadabce8e30c07fde5307d48a9",
+      "borrowed_raw": "9378208",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "10905182985521702400",
+      "liqDebt": "9376245797540160000",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819966",
+      "collaterals": [
+        "0x313603fa690301b0caeef8069c065862f9162162"
+      ],
+      "ratio": 1.1630649644853228
+    },
+    {
+      "account": "0xa436edd5089dd601f296bcc0e27ed3146cf6995e",
+      "controller": "0xbc4b4ac47582c3e38ce5940b80da65401f4628f1",
+      "borrowed_raw": "21253665691603",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "47394701531357400",
+      "liqDebt": "37240310116867355",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819967",
+      "collaterals": [
+        "0x797dd80692c3b2dadabce8e30c07fde5307d48a9"
+      ],
+      "ratio": 1.2726720422741806
+    },
+    {
+      "account": "0xaadea5a1dab8fcc99fd58ae8524187d7516d9be0",
+      "controller": "0xe0a80d35bb6618cba260120b279d357978c42bce",
+      "borrowed_raw": "145512",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "0",
+      "liqDebt": "145481554524240000",
+      "timeToLiquidation": "-1",
+      "collaterals": [
+        "0xf037eeeba7729c39114b9711c75fbccca4a343c8",
+        "0x29847715a8d621bbd34db7380ce8164f69be88a7",
+        "0xb53b4b2590457be63e1dcdaffa6a18ecd44d96d2"
+      ],
+      "ratio": 0.0
+    },
+    {
+      "account": "0xbb1eb255c2de1f95ab13a20f42676eff9e860be3",
+      "controller": "0xcbc9b61177444a793b85442d3a953b90f6170b7d",
+      "borrowed_raw": "268785548",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "198355217274382736604",
+      "liqDebt": "268729309999791960000",
+      "timeToLiquidation": "-1",
+      "collaterals": [
+        "0x3a8992754e2ef51d8f90620d2766278af5c59b90"
+      ],
+      "ratio": 0.7381227498948153
+    },
+    {
+      "account": "0xdb923b2d8c09f605390bd6a341dbc6257e7c99c3",
+      "controller": "0xd8b27cf359b7d15710a5be299af6e7bf904984c2",
+      "borrowed_raw": "275190663417701177",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "578053957925290811168",
+      "liqDebt": "385462816329234633525",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819966",
+      "collaterals": [
+        "0xbc4b4ac47582c3e38ce5940b80da65401f4628f1"
+      ],
+      "ratio": 1.4996361086916323
+    },
+    {
+      "account": "0xe5e747be2b7d40f0e61613ac57a9b403c178e46e",
+      "controller": "0xbc4b4ac47582c3e38ce5940b80da65401f4628f1",
+      "borrowed_raw": "0",
+      "isController": false,
+      "queryFailure": true,
+      "liqCollateral": "0",
+      "liqDebt": "0",
+      "timeToLiquidation": "0",
+      "collaterals": [],
+      "ratio": null
+    },
+    {
+      "account": "0xe5e747be2b7d40f0e61613ac57a9b403c178e46e",
+      "controller": "0xd8b27cf359b7d15710a5be299af6e7bf904984c2",
+      "borrowed_raw": "627978641284709",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "1291883307643213633",
+      "liqDebt": "879617108581888932",
+      "timeToLiquidation": "57896044618658097711785492504343953926634992332820282019728792003956564819966",
+      "collaterals": [
+        "0xbc4b4ac47582c3e38ce5940b80da65401f4628f1"
+      ],
+      "ratio": 1.4686882451911112
+    },
+    {
+      "account": "0xff52fc331812c959293891ccdc37404d903f5478",
+      "controller": "0x9bd52f2805c6af014132874124686e7b248c2cbb",
+      "borrowed_raw": "0",
+      "isController": false,
+      "queryFailure": true,
+      "liqCollateral": "0",
+      "liqDebt": "0",
+      "timeToLiquidation": "0",
+      "collaterals": [],
+      "ratio": null
+    },
+    {
+      "account": "0xff52fc331812c959293891ccdc37404d903f5478",
+      "controller": "0xaf5372792a29dc6b296d6ffd4aa3386aff8f9bb2",
+      "borrowed_raw": "1233263035743618467",
+      "isController": true,
+      "queryFailure": false,
+      "liqCollateral": "1468612837830738600",
+      "liqDebt": "1233222868366544297",
+      "timeToLiquidation": "316",
+      "collaterals": [
+        "0x9bd52f2805c6af014132874124686e7b248c2cbb",
+        "0xab2726daf820aa9270d14db9b18c8d187cbf2f30"
+      ],
+      "ratio": 1.1908738278393898
+    }
+  ],
+  "source_commits": {
+    "evk_periphery": "027153ffe162f52dd0ffdf5585e9842242e1c38f",
+    "euler_vault_kit": "93a1de491531e54cbbcf0e5c8cacfe558f924867",
+    "euler_interfaces": "5f9bacae91f395efeb77ef448b6d21226ef85ad0"
+  },
+  "limitations": [
+    "The 17-vault screen uses a $50,000 indexed-borrow cutoff and covers Ethereum only.",
+    "Cached account-position data was used only for discovery; on-chain AccountLens reads are authoritative for the 24 surfaced pairs at the pinned block.",
+    "Not every possible liquidation calldata path was executed via eth_call; this record classifies eligibility from the deployed AccountLens health metric and source logic.",
+    "Uniswap quote is exact for the pinned pool state and is not a guarantee of future execution.",
+    "No full swap, flashloan, gas, or bundle simulation was performed because even gross collateral exit is far below required repayment.",
+    "No Resolv recovery claim was assumed; program eligibility was snapshot-based and the published claim window had closed before this block."
+  ]
+}

@@ -1,0 +1,1514 @@
+{
+  "queryUTC": "2026-12-05T06:50:11.317673+00:00",
+  "gammaRows": 100,
+  "binaryRows": 100,
+  "twoSided": 91,
+  "markets": [
+    {
+      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+      "conditionId": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+      "volume24hr": 3401668.6929719998,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 1000.0,
+      "sellDepth": 1000.0,
+      "booksTimestamp": [
+        "1796453404553",
+        "1796453404553"
+      ]
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "conditionId": "0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8",
+      "volume24hr": 2421394.5600480004,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 269.56,
+      "sellDepth": 269.56,
+      "booksTimestamp": [
+        "1796453405327",
+        "1796453405327"
+      ]
+    },
+    {
+      "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+      "conditionId": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+      "volume24hr": 1857339.1732060006,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 239.99,
+      "sellDepth": 239.99,
+      "booksTimestamp": [
+        "1796453409223",
+        "1796453409223"
+      ]
+    },
+    {
+      "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+      "conditionId": "0xf17ad24eb4ad57926495b114149c765b9b95bc286eadc91cbbfa901ceb10d0b8",
+      "volume24hr": 1731477.433,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 164644.45,
+      "sellDepth": 164644.45,
+      "booksTimestamp": [
+        "1796453411201",
+        "1796453411643"
+      ]
+    },
+    {
+      "question": "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
+      "conditionId": "0x01d91206d2c7fa7ecc225b0c20fbf177a8000000000000000000000000000000",
+      "volume24hr": 856774.944655,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 181543.51,
+      "sellDepth": 181543.51,
+      "booksTimestamp": [
+        "1796453411071",
+        "1796453411071"
+      ]
+    },
+    {
+      "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+      "conditionId": "0xb9aee520bf51ac5f00b5c43e54ef9245bc9fcdef866ce8a33025f9a441cc651d",
+      "volume24hr": 668632.75,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": null,
+      "sellProceeds": null,
+      "buyDepth": null,
+      "sellDepth": null,
+      "booksTimestamp": [
+        "1796453408112",
+        "1796453408112"
+      ]
+    },
+    {
+      "question": "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
+      "conditionId": "0x014f6327406e95076b1c234c842515fd9d000000000000000000000000000000",
+      "volume24hr": 558109.2950980006,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 55079.52,
+      "sellDepth": 55079.52,
+      "booksTimestamp": [
+        "1796453411294",
+        "1796453411630"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "conditionId": "0x2745c38ff0617cb345c1d2df19b4f74ea777508e07411e88eeb6ab3affcda2a2",
+      "volume24hr": 483700.535372,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.0150000000000001,
+      "sellProceeds": 0.9850000000000001,
+      "buyDepth": 20.0,
+      "sellDepth": 20.0,
+      "booksTimestamp": [
+        "1796453410976",
+        "1796453411581"
+      ]
+    },
+    {
+      "question": "Another Fed rate hike in 2026?",
+      "conditionId": "0x9b1a03b41a1a68c209e9c3caf3d8af3f878420d6dbe8cb8afffd66049e73b114",
+      "volume24hr": 449867.00765,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 1000.0,
+      "sellDepth": 1000.0,
+      "booksTimestamp": [
+        "1796453402644",
+        "1796453402644"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "conditionId": "0x1e5564c1a2a6839cc2780a889437c63786a2c2ec5e95569b710ee659a3e8baa2",
+      "volume24hr": 434948.3056739999,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.015,
+      "sellProceeds": 0.985,
+      "buyDepth": 20.0,
+      "sellDepth": 20.0,
+      "booksTimestamp": [
+        "1796453411590",
+        "1796453411590"
+      ]
+    },
+    {
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "conditionId": "0x3b0107a80edd066fe987784d7ab5963c177888433efbec10689951c17320606c",
+      "volume24hr": 409668.940162,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 340.49,
+      "sellDepth": 340.49,
+      "booksTimestamp": [
+        "1796453388457",
+        "1796453388457"
+      ]
+    },
+    {
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+      "conditionId": "0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179",
+      "volume24hr": 384525.96427799994,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 77.96,
+      "sellDepth": 77.96,
+      "booksTimestamp": [
+        "1796453408872",
+        "1796453408872"
+      ]
+    },
+    {
+      "question": "Counter-Strike: Nemiga vs Legacy - Map 1 Winner",
+      "conditionId": "0x015cd0782e4045faa242b03865ec4fa9ae000000000000000000000000000000",
+      "volume24hr": 325085.5002120001,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": null,
+      "sellProceeds": null,
+      "buyDepth": null,
+      "sellDepth": null,
+      "booksTimestamp": [
+        "1796453408891",
+        "1796453408891"
+      ]
+    },
+    {
+      "question": "Will the Iranian regime fall before 2027?",
+      "conditionId": "0xbb4d51e6364066d92eb6f9b8413dd7193de70966736044463b205834805a1f3b",
+      "volume24hr": 275766.249373,
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 43.9,
+      "sellDepth": 43.9,
+      "booksTimestamp": [
+        "1796453411889",
+        "1796453411889"
+      ]
+    },
+    {
+      "question": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+      "conditionId": "0x2bd9faab563109331cc153daf760b472892fe8384eb1546472102d7c9d8fadc1",
+      "volume24hr": 272300.94930299994,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 69643.68,
+      "sellDepth": 69643.68,
+      "booksTimestamp": [
+        "1796453381745",
+        "1796453381745"
+      ]
+    },
+    {
+      "question": "US x Iran Effective Ceasefire by November 22?",
+      "conditionId": "0x3c7507dd1bc657badd37831e75cfe4865eba54f0f237129b22698791b9383f53",
+      "volume24hr": 263128.42835100007,
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 52314.24,
+      "sellDepth": 52314.24,
+      "booksTimestamp": [
+        "1796453411125",
+        "1796453411125"
+      ]
+    },
+    {
+      "question": "Will David Lisnard win the 2027 French presidential election?",
+      "conditionId": "0xce610556ec78cfd7894f4169d91fe70e31c2fb49f927fffd7fe7d06530f88d56",
+      "volume24hr": 257424.682957,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 129.76,
+      "sellDepth": 129.76,
+      "booksTimestamp": [
+        "1796453411238",
+        "1796453411238"
+      ]
+    },
+    {
+      "question": "Counter-Strike: NIP vs Vitality - Map 1 Winner",
+      "conditionId": "0x0151a45d624b6fd6e5845e3cb9434689a3000000000000000000000000000000",
+      "volume24hr": 250008.966183,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": null,
+      "sellProceeds": null,
+      "buyDepth": null,
+      "sellDepth": null,
+      "booksTimestamp": [
+        "1796453410815",
+        "1796453410815"
+      ]
+    },
+    {
+      "question": "Will the U.S. invade Iran before 2027?",
+      "conditionId": "0x5db999fad322cea2914535aae5517060c3f80ad6d8c0231cde2124a434d16846",
+      "volume24hr": 221530.202693,
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 20.0,
+      "sellDepth": 20.0,
+      "booksTimestamp": [
+        "1796453406436",
+        "1796453406436"
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $90,000 by December 31, 2026?",
+      "conditionId": "0xbb379a14cd03f68c35c279ddbd928a6326f4fd2e21827f8cdaaf59715d6df50e",
+      "volume24hr": 218575.158614,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 90.0,
+      "sellDepth": 90.0,
+      "booksTimestamp": [
+        "1796453408043",
+        "1796453408043"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+      "conditionId": "0x903a1387e6414be5529efc8f7757e30371e6698de9d68fa4ce33252009db69ef",
+      "volume24hr": 215173.95682300001,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.9989999999999999,
+      "buyDepth": 10.0,
+      "sellDepth": 10.0,
+      "booksTimestamp": [
+        "1796453412219",
+        "1796453412317"
+      ]
+    },
+    {
+      "question": "Will Milwaukee Bucks win the 2027 NBA Finals?",
+      "conditionId": "0xfcb0a4cd501480b1497850790b1dc734748f0996b069f82d915994d96c2b31b5",
+      "volume24hr": 210000,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": null,
+      "sellProceeds": null,
+      "buyDepth": null,
+      "sellDepth": null,
+      "booksTimestamp": [
+        "1796453407509",
+        "1796453407509"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $25,000 by December 31, 2026?",
+      "conditionId": "0xe326d1abf5fb59b82ecfdff3348e75f90561eace327ba1bdc8d38d045ddbe775",
+      "volume24hr": 200862.598599,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.006,
+      "sellProceeds": 0.994,
+      "buyDepth": 55.0,
+      "sellDepth": 55.0,
+      "booksTimestamp": [
+        "1796453408266",
+        "1796453408266"
+      ]
+    },
+    {
+      "question": "Map Handicap: VIT (-1.5) vs NIP (+1.5)",
+      "conditionId": "0x010ddc2dc24b18d6ee990d48161941989a000000000000000000000000000000",
+      "volume24hr": 190660.11305299992,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.02,
+      "sellProceeds": 0.98,
+      "buyDepth": 11.39,
+      "sellDepth": 11.39,
+      "booksTimestamp": [
+        "1796453409450",
+        "1796453409450"
+      ]
+    },
+    {
+      "question": "Russia military action against an EU country by December 31, 2026?",
+      "conditionId": "0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37",
+      "volume24hr": 189528.26448900002,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.016,
+      "sellProceeds": 0.984,
+      "buyDepth": 48.43,
+      "sellDepth": 48.43,
+      "booksTimestamp": [
+        "1796453411790",
+        "1796453411790"
+      ]
+    },
+    {
+      "question": "Putin out as President of Russia by December 31, 2026?",
+      "conditionId": "0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d",
+      "volume24hr": 188664.340792,
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 12381.71,
+      "sellDepth": 12381.71,
+      "booksTimestamp": [
+        "1796453395509",
+        "1796453395509"
+      ]
+    },
+    {
+      "question": "Will Milan finish first in UEL league phase?",
+      "conditionId": "0x06838fa144fefe4f69b0c050f3b3ad1997c11f471e1d3382752c2387ea124406",
+      "volume24hr": 181064.7,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 739.0,
+      "sellDepth": 739.0,
+      "booksTimestamp": [
+        "1796453403860",
+        "1796453403860"
+      ]
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "conditionId": "0x50642b28be893e8752649e9ae6d687558fc5dcfeeecd10713cf59ef6ea0edce4",
+      "volume24hr": 175978.41091500001,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 1017.61,
+      "sellDepth": 1017.61,
+      "booksTimestamp": [
+        "1796453407002",
+        "1796453407002"
+      ]
+    },
+    {
+      "question": "Map Handicap: NEMI (-1.5) vs Legacy (+1.5)",
+      "conditionId": "0x010a25af5cba2e338a2acb48f79fa591c3000000000000000000000000000000",
+      "volume24hr": 162212.437213,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": null,
+      "sellProceeds": null,
+      "buyDepth": null,
+      "sellDepth": null,
+      "booksTimestamp": [
+        "1796453404868",
+        "1796453404868"
+      ]
+    },
+    {
+      "question": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
+      "conditionId": "0x01d48e9b6ce17a51c10fd2c171834fce5e000000000000000000000000000000",
+      "volume24hr": 159470.892528,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 178767.28,
+      "sellDepth": 178767.28,
+      "booksTimestamp": [
+        "1796453407807",
+        "1796453407807"
+      ]
+    },
+    {
+      "question": "Will the price of Bitcoin be above $50,000 on December 5?",
+      "conditionId": "0x65d9aebd2ead1efd9c9cdbed220e66da909ad4d7e8d113d78ffb09a5b9115d47",
+      "volume24hr": 159223.39250000002,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.004,
+      "sellProceeds": 0.996,
+      "buyDepth": 4.2,
+      "sellDepth": 4.2,
+      "booksTimestamp": [
+        "1796453403368",
+        "1796453403368"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $40,000 November 30-December 6?",
+      "conditionId": "0x450d14a253442ebd44ddd36d65575befacca38060ccd44689226bdee9bf0215a",
+      "volume24hr": 152925.36319899998,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 1.0,
+      "buyDepth": 50.0,
+      "sellDepth": 50.0,
+      "booksTimestamp": [
+        "1796453412696",
+        "1796453412878"
+      ]
+    },
+    {
+      "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+      "conditionId": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
+      "volume24hr": 147206.27423,
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "buyCost": 1.0030000000000001,
+      "sellProceeds": 0.997,
+      "buyDepth": 11.44,
+      "sellDepth": 11.44,
+      "booksTimestamp": [
+        "1796453412935",
+        "1796453413121"
+      ]
+    },
+    {
+      "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+      "conditionId": "0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4",
+      "volume24hr": 144978.79292900002,
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "buyCost": 1.0010000000000001,
+      "sellProceeds": 0.999,
+      "buyDepth": 600.94,
+      "sellDepth": 600.94,
+      "booksTimestamp": [
+        "1796453410663",
+        "1796453410663"
+      ]
+    },
+    {
+      "question": "Spread: Chelsea FC (-3.5)",
+      "conditionId": "0xc9f9e51c568faf8364f7fc4e2635b68a0fc61a5eeb7e7d11a43c4b4330867ce5",
+      "volume24hr": 129347.432338,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.003,
+      "sellProceeds": 0.997,
+      "buyDepth": 90.0,
+      "sellDepth": 90.0,
+      "booksTimestamp": [
+        "1796453396421",
+        "1796453396421"
+      ]
+    },
+    {
+      "question": "Will the price of Ethereum be above $1,400 on December 5?",
+      "conditionId": "0x0f27f35043317a32f7f19f719b348bd07abc9143bfbaf45434e4bc5c9aba0083",
+      "volume24hr": 127677.49203300006,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.032,
+      "sellProceeds": 0.968,
+      "buyDepth": 16.0,
+      "sellDepth": 16.0,
+      "booksTimestamp": [
+        "1796453413010",
+        "1796453413234"
+      ]
+    },
+    {
+      "question": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+      "conditionId": "0x128e8e725fff25f7ab942cbdae8eca9ed287ea8efc6cfa1cc9b1230f2fca2162",
+      "volume24hr": 121063.07896099999,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 53.67,
+      "sellDepth": 53.67,
+      "booksTimestamp": [
+        "1796453412291",
+        "1796453412291"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $20,000 by December 31, 2026?",
+      "conditionId": "0x23fb92bb72604ff35bfe591b5506de47f1bf6632ed55c388baa4843118bf69fc",
+      "volume24hr": 120545.30937700001,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 60.0,
+      "sellDepth": 60.0,
+      "booksTimestamp": [
+        "1796453412468",
+        "1796453412468"
+      ]
+    },
+    {
+      "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+      "conditionId": "0xdce84960dce38aa4a5800a5eba7c9ac34d2ce49ba9d44c42572c472d468af264",
+      "volume24hr": 119570.57821,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 863.21,
+      "sellDepth": 863.21,
+      "booksTimestamp": [
+        "1796453403634",
+        "1796453403634"
+      ]
+    },
+    {
+      "question": "Israel x Iran ceasefire continues through December 6?",
+      "conditionId": "0xe986ebeb0ef062418701c7b2d830005ceb6fd2a6af4c6267a65eb7e5bc11db22",
+      "volume24hr": 119283.39828300002,
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "buyCost": 1.004,
+      "sellProceeds": 0.996,
+      "buyDepth": 20.0,
+      "sellDepth": 20.0,
+      "booksTimestamp": [
+        "1796453412175",
+        "1796453412175"
+      ]
+    },
+    {
+      "question": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
+      "conditionId": "0x0140c9082fd400eb367c46c1648169995b000000000000000000000000000000",
+      "volume24hr": 119271.37770399998,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 30680.4,
+      "sellDepth": 30680.4,
+      "booksTimestamp": [
+        "1796453406191",
+        "1796453406191"
+      ]
+    },
+    {
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "conditionId": "0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c",
+      "volume24hr": 117272.40141800001,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 626.47,
+      "sellDepth": 626.47,
+      "booksTimestamp": [
+        "1796453412584",
+        "1796453412584"
+      ]
+    },
+    {
+      "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "conditionId": "0xe4f4b614a6c2b4ecd8eb700d19c0e6533d3fbd1bc28193b2255394ef74006e6f",
+      "volume24hr": 109347.64527400002,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.0130000000000001,
+      "sellProceeds": 0.987,
+      "buyDepth": 20.0,
+      "sellDepth": 20.0,
+      "booksTimestamp": [
+        "1796453412965",
+        "1796453412965"
+      ]
+    },
+    {
+      "question": "Will FC Barcelona win on 2026-12-05?",
+      "conditionId": "0x3add6be7d7fea149ed394d603cb6c16689f0dbbf686a5a3eb9d555630c0e6661",
+      "volume24hr": 107276.34036099998,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 21028.93,
+      "sellDepth": 21028.93,
+      "booksTimestamp": [
+        "1796453370750",
+        "1796453370750"
+      ]
+    },
+    {
+      "question": "Will Real Racing Club win on 2026-12-05?",
+      "conditionId": "0x64686fa77fca7a64f183c77c99e190a24d5cd1acd997b507c9246e6060ac1f4a",
+      "volume24hr": 106430.18370299997,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 1481.2,
+      "sellDepth": 1481.2,
+      "booksTimestamp": [
+        "1796453370679",
+        "1796453370679"
+      ]
+    },
+    {
+      "question": "Will Ethereum dip to $1,250 by December 31, 2026?",
+      "conditionId": "0x766996108017c3b6452c23db79ab1c714d8d9d9da846a4c316f5e047754a229d",
+      "volume24hr": 106066.92494099999,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 21.0,
+      "sellDepth": 21.0,
+      "booksTimestamp": [
+        "1796453408664",
+        "1796453408664"
+      ]
+    },
+    {
+      "question": "Will China invade Taiwan by end of 2026?",
+      "conditionId": "0xd9fb1184af0064e5e34b129f5b79afa5a17b7e32f2953ab05efed82315fee6d4",
+      "volume24hr": 102662.347409,
+      "feesEnabled": false,
+      "takerBaseFee": null,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 246.5,
+      "sellDepth": 246.5,
+      "booksTimestamp": [
+        "1796453408906",
+        "1796453408906"
+      ]
+    },
+    {
+      "question": "Will Edmundo Gonz\u00e1lez be the leader of Venezuela end of 2026?",
+      "conditionId": "0xb122b2a17c8dea01d5e8ffe04316bbe011f9bf80c989bb82afde2f39a3fd4441",
+      "volume24hr": 102086.39919999999,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 559.59,
+      "sellDepth": 559.59,
+      "booksTimestamp": [
+        "1796453411267",
+        "1796453413656"
+      ]
+    },
+    {
+      "question": "Will Marine Le Pen win the 2027 French presidential election?",
+      "conditionId": "0x8126317d621047fb13d508a2651eecc8d38305904671822a62309c5aabd353aa",
+      "volume24hr": 101418.621017,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.0010000000000001,
+      "sellProceeds": 0.9990000000000001,
+      "buyDepth": 2490.69,
+      "sellDepth": 2490.69,
+      "booksTimestamp": [
+        "1796453411238",
+        "1796453413858"
+      ]
+    },
+    {
+      "question": "T\u014dky\u014d Verdy vs. Ky\u014dto Sanga FC: O/U 4.5",
+      "conditionId": "0xd9ed43cd63833b5119c38222680de2656477bffee5df0b381559c1fba3243099",
+      "volume24hr": 100659.685892,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": null,
+      "sellProceeds": null,
+      "buyDepth": null,
+      "sellDepth": null,
+      "booksTimestamp": [
+        "1796453410829",
+        "1796453410829"
+      ]
+    },
+    {
+      "question": "Hawaii Rainbow Warriors vs. Loyola Marymount Lions",
+      "conditionId": "0x80433dcef48b7459bd9d34ea7b32bba95250f322d3a7e8c94f954d152accd90d",
+      "volume24hr": 100145.85624799998,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": null,
+      "sellProceeds": null,
+      "buyDepth": null,
+      "sellDepth": null,
+      "booksTimestamp": [
+        "1796452525778",
+        "1796452525778"
+      ]
+    },
+    {
+      "question": "Wake Forest vs. Miami (FL)",
+      "conditionId": "0x2082a0e48c2028cf29b51e24e427b178780fe82b71cbacbdbd893ec93b6a60f0",
+      "volume24hr": 96277.089484,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 16673.71,
+      "sellDepth": 16673.71,
+      "booksTimestamp": [
+        "1796453397105",
+        "1796453397105"
+      ]
+    },
+    {
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+      "conditionId": "0x648d2923c599233086a8b4aebf7755212c2c97a715e7994d88afc91c1d47fd7a",
+      "volume24hr": 95956.772681,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 5.0,
+      "sellDepth": 5.0,
+      "booksTimestamp": [
+        "1796453357997",
+        "1796453413923"
+      ]
+    },
+    {
+      "question": "Will \u00c9douard Philippe win the 2027 French presidential election?",
+      "conditionId": "0x46f2f457e14ee9021ebd0ef4c27eacd98fdceaf7f2938b484e2551e9e3275ae8",
+      "volume24hr": 95495.08596,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 3476.42,
+      "sellDepth": 3476.42,
+      "booksTimestamp": [
+        "1796453413546",
+        "1796453413546"
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $95,000 by December 31, 2026?",
+      "conditionId": "0xacec7e5b90ccb1ac4c950e3aff18156d6ce1bb7b0c87c001a281279412dca784",
+      "volume24hr": 95112.83198299998,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.003,
+      "sellProceeds": 0.997,
+      "buyDepth": 82.0,
+      "sellDepth": 82.0,
+      "booksTimestamp": [
+        "1796453394219",
+        "1796453394219"
+      ]
+    },
+    {
+      "question": "Will Mark Kelly win the 2028 Democratic presidential nomination?",
+      "conditionId": "0x36db77c539bcc8c7bf0686c1b99f30c5a5eed1f53d3b3a27a071550c81f83701",
+      "volume24hr": 94476.855439,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 390.74,
+      "sellDepth": 390.74,
+      "booksTimestamp": [
+        "1796453411532",
+        "1796453411532"
+      ]
+    },
+    {
+      "question": "Will Ethereum reach $3,000 in December?",
+      "conditionId": "0x01e578ca24fa5dc7a71dea8630e58a10bb000000000000000000000000000000",
+      "volume24hr": 93425.434905,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 106.0,
+      "sellDepth": 106.0,
+      "booksTimestamp": [
+        "1796453413903",
+        "1796453413903"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $15,000 by December 31, 2026?",
+      "conditionId": "0xa885bfe10688056a9d0f4e9a1523bfa18f66fda065f0400d714ba54776083713",
+      "volume24hr": 93421.094834,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.007,
+      "sellProceeds": 0.993,
+      "buyDepth": 100.0,
+      "sellDepth": 100.0,
+      "booksTimestamp": [
+        "1796453410903",
+        "1796453410903"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $5,000 by December 31, 2026?",
+      "conditionId": "0xe681a6326237f3b17ce8622728b6cd104281dfe4d2b38f4520fd7f1734cf3469",
+      "volume24hr": 93271.96156099999,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 13.05,
+      "sellDepth": 13.05,
+      "booksTimestamp": [
+        "1796453411491",
+        "1796453411491"
+      ]
+    },
+    {
+      "question": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+      "conditionId": "0x01edf4b0e020cd147538d380e093935e80000000000000000000000000000000",
+      "volume24hr": 92888.88547800001,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 72591.58,
+      "sellDepth": 72591.58,
+      "booksTimestamp": [
+        "1796453414001",
+        "1796453414001"
+      ]
+    },
+    {
+      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+      "conditionId": "0x21cd6160d9de634104b719d50afa4a8ebfa3d0cd10609bf752c77b66f7bbd6a7",
+      "volume24hr": 90584.57076600002,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 820.6,
+      "sellDepth": 820.6,
+      "booksTimestamp": [
+        "1796453393986",
+        "1796453393986"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $10,000 by December 31, 2026?",
+      "conditionId": "0xd8a5843555ba95455a28d895660c07c59b615184bf4ae64893992f3504797d29",
+      "volume24hr": 88452.601215,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 5.17,
+      "sellDepth": 5.17,
+      "booksTimestamp": [
+        "1796453407639",
+        "1796453407639"
+      ]
+    },
+    {
+      "question": "Counter-Strike: SAW vs B8 (BO3) - ROG Journey Playoffs",
+      "conditionId": "0x01178a0717d1d06a28f1cdd055e6e6e185000000000000000000000000000000",
+      "volume24hr": 87974.02902099994,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.02,
+      "sellProceeds": 0.98,
+      "buyDepth": 70.0,
+      "sellDepth": 70.0,
+      "booksTimestamp": [
+        "1796453406592",
+        "1796453406592"
+      ]
+    },
+    {
+      "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+      "conditionId": "0xfd0fb47daa40f79ed1bd8a0645d028c4583391b70860e4447f93b3b9fe797865",
+      "volume24hr": 87162.29869699999,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 1491.06,
+      "sellDepth": 1491.06,
+      "booksTimestamp": [
+        "1796453393987",
+        "1796453393987"
+      ]
+    },
+    {
+      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "conditionId": "0x0bbe79a986a3f84ea82ebe714159fcfaa488f80df878599e2cd9297ea57ee60f",
+      "volume24hr": 85568.01232299999,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 29.97,
+      "sellDepth": 29.97,
+      "booksTimestamp": [
+        "1796453402195",
+        "1796453402195"
+      ]
+    },
+    {
+      "question": "Will the price of Bitcoin be above $54,000 on December 5?",
+      "conditionId": "0x9571fce8322420dc52c77ddde775b787214c6f4bd4d93eacf96e028ed2b97f72",
+      "volume24hr": 83751.466369,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 2202.31,
+      "sellDepth": 2202.31,
+      "booksTimestamp": [
+        "1796453414070",
+        "1796453414070"
+      ]
+    },
+    {
+      "question": "Will Emmanuel Macron win the 2027 French presidential election?",
+      "conditionId": "0xf294fb8fac5d6ebdfb04b92e543341ed6692b71b8c8d01c045c1ee22728b5115",
+      "volume24hr": 83547.21071500002,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 110.86,
+      "sellDepth": 110.86,
+      "booksTimestamp": [
+        "1796453413616",
+        "1796453413616"
+      ]
+    },
+    {
+      "question": "Will the average Ornn B300 rental price in January 2027 be above $12.00?",
+      "conditionId": "0x7e62974d299be606e7bb75e4d4b830618111b097ab8f5cd0d42c98922e9abd28",
+      "volume24hr": 83098.18646,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 1228.99,
+      "sellDepth": 1228.99,
+      "booksTimestamp": [
+        "1796453414492",
+        "1796453414492"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $40,000 in December?",
+      "conditionId": "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000",
+      "volume24hr": 80302.17712400001,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.0510000000000002,
+      "sellProceeds": 0.9490000000000001,
+      "buyDepth": 150.0,
+      "sellDepth": 150.0,
+      "booksTimestamp": [
+        "1796453414628",
+        "1796453414628"
+      ]
+    },
+    {
+      "question": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
+      "conditionId": "0xbf0627cfb7b486403a44a0f7ef353ff9e07b1b15ea4fc4a6c501a57853ba3a24",
+      "volume24hr": 79489.154576,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 273.9,
+      "sellDepth": 273.9,
+      "booksTimestamp": [
+        "1796453411522",
+        "1796453411522"
+      ]
+    },
+    {
+      "question": "Will Josh Shapiro win the 2028 Democratic presidential nomination?",
+      "conditionId": "0xd65891729ce093cc12236856837eba1a0872fc7998fd4294c21346f7db68079c",
+      "volume24hr": 79205.505849,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 503.17,
+      "sellDepth": 503.17,
+      "booksTimestamp": [
+        "1796453411460",
+        "1796453411460"
+      ]
+    },
+    {
+      "question": "Will the price of Bitcoin be above $52,000 on December 5?",
+      "conditionId": "0xea5d0180be9494ba21cad0dbf434225e60abad2a85979d8d71cb25b1dcce7b1a",
+      "volume24hr": 78862.452616,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.005,
+      "sellProceeds": 0.995,
+      "buyDepth": 214.0,
+      "sellDepth": 214.0,
+      "booksTimestamp": [
+        "1796453413486",
+        "1796453413486"
+      ]
+    },
+    {
+      "question": "Bitcoin Up or Down on December 5?",
+      "conditionId": "0x01c74c9bcbcd468413968cd9af649807de000000000000000000000000000000",
+      "volume24hr": 78815.662948,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.013,
+      "sellProceeds": 0.987,
+      "buyDepth": 55.79,
+      "sellDepth": 55.79,
+      "booksTimestamp": [
+        "1796453374549",
+        "1796453374549"
+      ]
+    },
+    {
+      "question": "Will Rapha\u00ebl Glucksmann win the 2027 French presidential election?",
+      "conditionId": "0xcfc6e088b78e695e831e094f7aa1197c16b2436e5984b12fb9286361804b8e1b",
+      "volume24hr": 78744.633,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 13608.37,
+      "sellDepth": 13608.37,
+      "booksTimestamp": [
+        "1796453411000",
+        "1796453411000"
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $77,500 in December?",
+      "conditionId": "0x0145be1fef50fbc2708a367f788684c2f3000000000000000000000000000000",
+      "volume24hr": 78460.25205300002,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 448.0,
+      "sellDepth": 448.0,
+      "booksTimestamp": [
+        "1796453411166",
+        "1796453411166"
+      ]
+    },
+    {
+      "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
+      "conditionId": "0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696",
+      "volume24hr": 76070.546996,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 203.15,
+      "sellDepth": 203.15,
+      "booksTimestamp": [
+        "1796453393329",
+        "1796453393329"
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $37,500 in December?",
+      "conditionId": "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000",
+      "volume24hr": 75810.373128,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 16.0,
+      "sellDepth": 16.0,
+      "booksTimestamp": [
+        "1796453413632",
+        "1796453413632"
+      ]
+    },
+    {
+      "question": "Will the average Ornn B300 rental price in February 2027 be above $11.00?",
+      "conditionId": "0x40f491a479f8a4c4011aa5aaa21dd82e9b6a004eda8b1a7ee24b32d4ce43875b",
+      "volume24hr": 74460.18652599999,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 5733.52,
+      "sellDepth": 5733.52,
+      "booksTimestamp": [
+        "1796453411378",
+        "1796453411378"
+      ]
+    },
+    {
+      "question": "Valorant: YFP Gaming vs Team Envy (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs",
+      "conditionId": "0x01a18ac79ef34229c006443a0760464850000000000000000000000000000000",
+      "volume24hr": 73509.912826,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.059,
+      "sellProceeds": 0.9410000000000001,
+      "buyDepth": 408.0,
+      "sellDepth": 408.0,
+      "booksTimestamp": [
+        "1796453405802",
+        "1796453405802"
+      ]
+    },
+    {
+      "question": "Will Ventforet K\u014dfu win on 2026-12-05?",
+      "conditionId": "0x1be7b6e1f7c7bbf1199980470e550d906df9480ec8f6fb5b308cc64ba3613cc9",
+      "volume24hr": 72900.49085100001,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": null,
+      "sellProceeds": null,
+      "buyDepth": null,
+      "sellDepth": null,
+      "booksTimestamp": [
+        "1796453396411",
+        "1796453396411"
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $60,000 November 30-December 6?",
+      "conditionId": "0x3836a8f4905f1306f01dc055fd93762edaedc43d48053bd76def91f2573058e9",
+      "volume24hr": 72749.493506,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 13.0,
+      "sellDepth": 13.0,
+      "booksTimestamp": [
+        "1796453412438",
+        "1796453412438"
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $70,000 in December?",
+      "conditionId": "0x01c73c9627c37b3a4a59e75e98a3573908000000000000000000000000000000",
+      "volume24hr": 72073.446887,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 1678.0,
+      "sellDepth": 1678.0,
+      "booksTimestamp": [
+        "1796453413361",
+        "1796453413361"
+      ]
+    },
+    {
+      "question": "Will Elon Musk post 165-189 tweets from December 3 to December 5, 2026?",
+      "conditionId": "0x888aed40921b4d02daa49d1cedc37be99df0203ca8c1fef923c33067b41bca41",
+      "volume24hr": 71227.57755500001,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 1794.98,
+      "sellDepth": 1794.98,
+      "booksTimestamp": [
+        "1796453402686",
+        "1796453402686"
+      ]
+    },
+    {
+      "question": "Will Fran\u00e7ois Hollande win the 2027 French presidential election?",
+      "conditionId": "0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b",
+      "volume24hr": 71162.041423,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 302.0,
+      "sellDepth": 302.0,
+      "booksTimestamp": [
+        "1796453403675",
+        "1796453403675"
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $58,000 November 30-December 6?",
+      "conditionId": "0x70f76d725b6c1044f90652038c271f432615b0fb61ced537c88b6feb0fd32341",
+      "volume24hr": 70507.096315,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 25.0,
+      "sellDepth": 25.0,
+      "booksTimestamp": [
+        "1796453414064",
+        "1796453414064"
+      ]
+    },
+    {
+      "question": "Spread: Indiana (-13.5)",
+      "conditionId": "0x79926a8901463486c5a3b13c54bd0ad7a8dbc19bbc243ee153962958aefd00d3",
+      "volume24hr": 69249.46849400002,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 7848.48,
+      "sellDepth": 7848.48,
+      "booksTimestamp": [
+        "1796453397765",
+        "1796453397765"
+      ]
+    },
+    {
+      "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
+      "conditionId": "0xf36edb44b661bacc57be95ed6a7062809e91a0aec6802f16aac62398dbbce69e",
+      "volume24hr": 68095.635997,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 475.11,
+      "sellDepth": 475.11,
+      "booksTimestamp": [
+        "1796453398109",
+        "1796453398109"
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $72,500 in December?",
+      "conditionId": "0x01415f177a786fa820888086f521da8d39000000000000000000000000000000",
+      "volume24hr": 67081.379207,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 5.0,
+      "sellDepth": 5.0,
+      "booksTimestamp": [
+        "1796453408251",
+        "1796453408251"
+      ]
+    },
+    {
+      "question": "Will Fabien Roussel win the 2027 French presidential election?",
+      "conditionId": "0x6ad63235931f80951a48f2338956dea7bb70c97f99a7bd03f5f501d6e4673842",
+      "volume24hr": 66312.049,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": null,
+      "sellProceeds": null,
+      "buyDepth": null,
+      "sellDepth": null,
+      "booksTimestamp": [
+        "1796453411530",
+        "1796453415741"
+      ]
+    },
+    {
+      "question": "Will Jensen Huang be arrested by December 31, 2026?",
+      "conditionId": "0x8ccb9977b0134a3805e9a8b0520753dabea61215b5d8494ee78a1331eed1bc15",
+      "volume24hr": 66147.565454,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 22.74,
+      "sellDepth": 22.74,
+      "booksTimestamp": [
+        "1796453402013",
+        "1796453402013"
+      ]
+    },
+    {
+      "question": "Bitcoin quantum-resistant upgrade implemented in 2026?",
+      "conditionId": "0x3f3945f8430c75817f53458d129a766248560277db65fae0925e063f14c8347f",
+      "volume24hr": 66038.26121899999,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.011,
+      "sellProceeds": 0.989,
+      "buyDepth": 20.32,
+      "sellDepth": 20.32,
+      "booksTimestamp": [
+        "1796453408428",
+        "1796453408428"
+      ]
+    },
+    {
+      "question": "Will Eintracht Frankfurt win on 2026-12-05?",
+      "conditionId": "0xf201b2b97b74b118dca3b28f0facc2b20611fa9020ce33a55b568d09eabd55db",
+      "volume24hr": 66033.39119000002,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 827.03,
+      "sellDepth": 827.03,
+      "booksTimestamp": [
+        "1796453388110",
+        "1796453388110"
+      ]
+    },
+    {
+      "question": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+      "conditionId": "0xc4b07998e8f9bf6b95f079d6dc0529f3c6f59698d4e168817ad5f99304de6c57",
+      "volume24hr": 64539.200370000006,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 472.17,
+      "sellDepth": 472.17,
+      "booksTimestamp": [
+        "1796453415780",
+        "1796453415780"
+      ]
+    },
+    {
+      "question": "Will Dejan \u0160o\u0161ki\u0107 be the next Prime Minister of Serbia?",
+      "conditionId": "0x0a9dca54cd3c0a1075cef28fe33f25717d88cceb9e085b214ebb8ae4e4c57575",
+      "volume24hr": 63451.493234,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.045,
+      "sellProceeds": 0.9550000000000001,
+      "buyDepth": 8.0,
+      "sellDepth": 8.0,
+      "booksTimestamp": [
+        "1796453415821",
+        "1796453415950"
+      ]
+    },
+    {
+      "question": "Will Elissa Slotkin win the 2028 Democratic presidential nomination?",
+      "conditionId": "0xe50c71cc5e2372bf0f6194a02e51459dd03b2c7b2d78a0d4650e5f36c425338b",
+      "volume24hr": 62655.564666,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 12981.14,
+      "sellDepth": 12981.14,
+      "booksTimestamp": [
+        "1796453411225",
+        "1796453411225"
+      ]
+    },
+    {
+      "question": "Will Kamala Harris win the 2028 US Presidential Election?",
+      "conditionId": "0xb3298af85e00aafad937c119444a5f2800a55343b7482eb75581f6e454432501",
+      "volume24hr": 61883.17753799999,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 38.36,
+      "sellDepth": 38.36,
+      "booksTimestamp": [
+        "1796453415387",
+        "1796453415387"
+      ]
+    },
+    {
+      "question": "Will Grand Theft Auto VI win Game of the Year at the 2026 Game Awards?",
+      "conditionId": "0xff7e17a1b0b8e926edf6a64b7d4e5990792d14c8b45b3ea46152eb68a2782646",
+      "volume24hr": 61703.462276,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.008,
+      "sellProceeds": 0.992,
+      "buyDepth": 197.72,
+      "sellDepth": 197.72,
+      "booksTimestamp": [
+        "1796453379952",
+        "1796453379952"
+      ]
+    },
+    {
+      "question": "Will the US confirm that aliens exist before 2027?",
+      "conditionId": "0x747dc809fb79e1b05be09c42d6179459a58de2ef3e40f02484a4e1260f741f75",
+      "volume24hr": 61166.335251,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.001,
+      "sellProceeds": 0.999,
+      "buyDepth": 347.56,
+      "sellDepth": 347.56,
+      "booksTimestamp": [
+        "1796453406068",
+        "1796453406068"
+      ]
+    },
+    {
+      "question": "Will Dominique de Villepin win the 2027 French presidential election?",
+      "conditionId": "0x20fd4cf096367edbd429168764db975b582249a7a3818684d051f445a3efaed1",
+      "volume24hr": 61045.86633099997,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.002,
+      "sellProceeds": 0.998,
+      "buyDepth": 108.1,
+      "sellDepth": 108.1,
+      "booksTimestamp": [
+        "1796453408902",
+        "1796453408902"
+      ]
+    },
+    {
+      "question": "Map Handicap: MOUZ (-1.5) vs THE ONE (+1.5)",
+      "conditionId": "0x01251025574c200e0ef8f9f0e9d7672d01000000000000000000000000000000",
+      "volume24hr": 60963.578234000015,
+      "feesEnabled": true,
+      "takerBaseFee": 1000,
+      "buyCost": 1.01,
+      "sellProceeds": 0.99,
+      "buyDepth": 61532.83,
+      "sellDepth": 61532.83,
+      "booksTimestamp": [
+        "1796453384714",
+        "1796453384714"
+      ]
+    }
+  ],
+  "discovery": "DeFiLlama Prediction Market category \u2192 Polymarket Gamma active-market ranking \u2192 CLOB paired outcome books",
+  "methodLimitations": [
+    "Gamma API accepted a maximum of 100 rows despite limit=300.",
+    "CLOB books are off-chain observations and not fill guarantees; no transaction-level fee, Polygon gas, CTF settlement or flash source simulation was performed.",
+    "A zero paired-bid edge is before taker fees and settlement costs."
+  ]
+}

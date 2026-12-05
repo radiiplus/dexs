@@ -1,0 +1,3229 @@
+{
+  "chain": "Ethereum",
+  "blockNumber": 26562273,
+  "blockHash": "0x0d92e02ae85d176b1ad04a109cc37d5a602b298975fddbc98e7ad018600673aa",
+  "timestamp": 1796453255,
+  "marketId": "0x1e9d614631a7df0ec07fb05b2c8cb2491575fd1a63a33bf187a6afb295a4fc64",
+  "marketParams": {
+    "loanToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "collateralToken": "0xecfafdc7741323a945a163ed068b5a3c43483957",
+    "oracle": "0x217d6ddcdb95112c51657f6270e8c079cfdb51f0",
+    "irm": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+    "lltvRaw": "915000000000000000",
+    "lltv": 0.915
+  },
+  "marketStateRaw": [
+    "106843795692149",
+    "102981681313742448052",
+    "100967183372271",
+    "96879207173422971373",
+    "1796453231",
+    "0"
+  ],
+  "oraclePriceRaw": "997973859748598603000000000000000000",
+  "oraclePriceUSDCperPT": 0.9979738597485985,
+  "eventInventoryAddressCount": 406,
+  "activePositions": 214,
+  "borrowShareCoverage": 1.0,
+  "positionRows": [
+    {
+      "address": "0x00c4d20a2ddc49dafe1c6b3ed8ebc962679240f1",
+      "supplyShares": "0",
+      "borrowShares": "25939445191262",
+      "collateralRaw": "30137408",
+      "debtEstimateUSDC": 27.034002399635728,
+      "collateralPT": 30.137408,
+      "healthFactorEstimate": 1.0179719458506802
+    },
+    {
+      "address": "0x01a382bd4fd56cd959e5ac9f877e8865a5880351",
+      "supplyShares": "0",
+      "borrowShares": "103110084292925610",
+      "collateralRaw": "129716319592",
+      "debtEstimateUSDC": 107460.98251710439,
+      "collateralPT": 129716.319592,
+      "healthFactorEstimate": 1.1022600593218155
+    },
+    {
+      "address": "0x01b3ba0aa49c3daa72e25031bcd1b4029cf8eaf7",
+      "supplyShares": "0",
+      "borrowShares": "1020165423852860260",
+      "collateralRaw": "1290517336331",
+      "debtEstimateUSDC": 1063212.96824629,
+      "collateralPT": 1290517.336331,
+      "healthFactorEstimate": 1.1083676405316727
+    },
+    {
+      "address": "0x023e948aa209aac0e0bfd4d76baf6b336498ca3b",
+      "supplyShares": "0",
+      "borrowShares": "45118350229454178",
+      "collateralRaw": "54697596888",
+      "debtEstimateUSDC": 47022.19262505851,
+      "collateralPT": 54697.596888,
+      "healthFactorEstimate": 1.0621983681897367
+    },
+    {
+      "address": "0x029cd954c38838b2731cb5618e5c950ed4766956",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x03babeb24619902253fdb0d5675a816879115d98",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x03cbca42a26f90d2268bb3e5fafa8986648d3e7e",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x070c39bb99a468ae0d640f871a0c6f36143668ce",
+      "supplyShares": "0",
+      "borrowShares": "34359410303970398",
+      "collateralRaw": "51379019428",
+      "debtEstimateUSDC": 35809.26167690378,
+      "collateralPT": 51379.019428,
+      "healthFactorEstimate": 1.3101792126862961
+    },
+    {
+      "address": "0x072bab9e21e77043b9173ba9e441718c312e3314",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x0755b7e0b3276cc7d3d6d35f7f4eef6bf0abf3ae",
+      "supplyShares": "0",
+      "borrowShares": "25761248923829649",
+      "collateralRaw": "38510381476",
+      "debtEstimateUSDC": 26848.286849983375,
+      "collateralPT": 38510.381476,
+      "healthFactorEstimate": 1.3097894902909564
+    },
+    {
+      "address": "0x0794e8e138825ab2f5cf91c4a4bf235276416333",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x08780ea469c28d137bb5fa8ddf894677dd6e200b",
+      "supplyShares": "0",
+      "borrowShares": "134062374384421",
+      "collateralRaw": "190589747",
+      "debtEstimateUSDC": 139.71935498567134,
+      "collateralPT": 190.589747,
+      "healthFactorEstimate": 1.2456132559255548
+    },
+    {
+      "address": "0x089fa9741628c1a4576f5ba47e02d1180b581e36",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x08f29093ed093411b53b414daaedd58fccac3968",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x09e4d69a0330098064288d5d6a23ebe8bfc1a097",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x0a2c601b9e2c95a0b0e02ceca607ee2350d0ec06",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x0a5a553be537672aed63f29c2ac7898e60836b70",
+      "supplyShares": "0",
+      "borrowShares": "474491068619806117",
+      "collateralRaw": "544521527188",
+      "debtEstimateUSDC": 494512.9933617321,
+      "collateralPT": 544521.527188,
+      "healthFactorEstimate": 1.0054896546933623
+    },
+    {
+      "address": "0x0ba3d908c6cc8f90b5d142d68e6c18dc988334c7",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "312118"
+    },
+    {
+      "address": "0x0c14856daf2970ad70a359146cdbb453d0c0730e",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x0c24b61d3f1cbc87d5580a1ad6d3ce0df1d193c6",
+      "supplyShares": "0",
+      "borrowShares": "19713400535480648",
+      "collateralRaw": "23683483062",
+      "debtEstimateUSDC": 20545.239632214198,
+      "collateralPT": 23683.483062,
+      "healthFactorEstimate": 1.0526272823049874
+    },
+    {
+      "address": "0x0c81fe3949c82177124839d43860d8418eea82da",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x0ca6cadb6a8ca4199788b9a060c3285fe7b897fd",
+      "supplyShares": "0",
+      "borrowShares": "441378415898218608",
+      "collateralRaw": "533449341677",
+      "debtEstimateUSDC": 460003.0982374043,
+      "collateralPT": 533449.341677,
+      "healthFactorEstimate": 1.0589432505743226
+    },
+    {
+      "address": "0x0d012bcbff2a85539c00ab6488d88878b12412a2",
+      "supplyShares": "0",
+      "borrowShares": "77735390723995",
+      "collateralRaw": "101102020",
+      "debtEstimateUSDC": 81.0155623558601,
+      "collateralPT": 101.10202,
+      "healthFactorEstimate": 1.1395454246975407
+    },
+    {
+      "address": "0x0f5387f1820d58939a851ef64b542ceeb57eee51",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x0fb0a99f84e1c552f88a14af35c35512baf9cbc0",
+      "supplyShares": "0",
+      "borrowShares": "32789341350422033",
+      "collateralRaw": "39538678665",
+      "debtEstimateUSDC": 34172.94110239441,
+      "collateralPT": 39538.678665,
+      "healthFactorEstimate": 1.0565256700958334
+    },
+    {
+      "address": "0x0fd6f65d35cf13ae51795036d0ae9af42f3cbcb4",
+      "supplyShares": "0",
+      "borrowShares": "4933809354165946394",
+      "collateralRaw": "6343683569564",
+      "debtEstimateUSDC": 5141999.48905608,
+      "collateralPT": 6343683.569564,
+      "healthFactorEstimate": 1.1265481078382784
+    },
+    {
+      "address": "0x10525dac7bd08248fc1b2feddde291423f1d5a1a",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x1170829ce384de6522a11da396dd94116010cb86",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x11a4e3c8ce7effc73f9a3c46586b6b30064fdc8a",
+      "supplyShares": "0",
+      "borrowShares": "96512723589942",
+      "collateralRaw": "153298011",
+      "debtEstimateUSDC": 100.58523541609077,
+      "collateralPT": 153.298011,
+      "healthFactorEstimate": 1.391690117275962
+    },
+    {
+      "address": "0x12345678920266cd9d2b9a5a079d4a1e05d8b5df",
+      "supplyShares": "0",
+      "borrowShares": "160731534794795643",
+      "collateralRaw": "188000000000",
+      "debtEstimateUSDC": 167513.8641285734,
+      "collateralPT": 188000.0,
+      "healthFactorEstimate": 1.024819433585446
+    },
+    {
+      "address": "0x129d536a064779905aabcdc815f41d8f9b994a5c",
+      "supplyShares": "0",
+      "borrowShares": "948761408254898485",
+      "collateralRaw": "1101976239330",
+      "debtEstimateUSDC": 988795.9437191355,
+      "collateralPT": 1101976.23933,
+      "healthFactorEstimate": 1.0176672865917649
+    },
+    {
+      "address": "0x130bb779751e7567b1258d0db3bf54165fef8e48",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x13764f2d7aa11cc798d2cba1def51eaca9cd11be",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x14856b00a8bcdf901f1a6a0f7901de79d9cd70db",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x14fa7645d20452b00fc2aff76cc5d81c0d6bf958",
+      "supplyShares": "0",
+      "borrowShares": "18676062172959",
+      "collateralRaw": "21594253",
+      "debtEstimateUSDC": 19.464129085135454,
+      "collateralPT": 21.594253,
+      "healthFactorEstimate": 1.0130793639566904
+    },
+    {
+      "address": "0x15ec5c169e10749ed99774fadea87668c7fe189b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x160f2f8d3bf76014b96fbc9b521db4535057d5f4",
+      "supplyShares": "0",
+      "borrowShares": "3862355132708756",
+      "collateralRaw": "5081122704",
+      "debtEstimateUSDC": 4025.333508716187,
+      "collateralPT": 5081.122704,
+      "healthFactorEstimate": 1.1526516442911334
+    },
+    {
+      "address": "0x172e2d9b8409de2c148d74f1de79154666b827d2",
+      "supplyShares": "0",
+      "borrowShares": "1120051717987",
+      "collateralRaw": "2374444",
+      "debtEstimateUSDC": 1.1673141275194532,
+      "collateralPT": 2.374444,
+      "healthFactorEstimate": 1.8574385280097896
+    },
+    {
+      "address": "0x186b12ceaf08fde22e32647fcc800e45876f5bd0",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x19066ed8b2b652d13fffa223437ff9ed89e32290",
+      "supplyShares": "0",
+      "borrowShares": "9753012311556256",
+      "collateralRaw": "13799838239",
+      "debtEstimateUSDC": 10164.556577451647,
+      "collateralPT": 13799.838239,
+      "healthFactorEstimate": 1.2397263097119282
+    },
+    {
+      "address": "0x1929d726442305465f7d0996be32c71ba2b5f45a",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x19a65a5f90eb10357031dabd2ae6110a9009f323",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x19c7fa90d7cca8f659a6be93abfd1a3f547f6737",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x19e01184e507ef1e9d200c6974a9fbda550ea9d4",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x1a22ee14e243ab69d22df479523320dc2c02453a",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x1a4210c29cc0ada10a3fabafea258e235c3973ca",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x1aaacc925d0fed7ab3991a56a171af32c4ce7b1d",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x1b12d8a013b402c32d1e12574f6707d3259b9f99",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x1c480883b6766a68c31513be7f7114b357c80f60",
+      "supplyShares": "0",
+      "borrowShares": "768124522308614116",
+      "collateralRaw": "909224146113",
+      "debtEstimateUSDC": 800536.7896729423,
+      "collateralPT": 909224.146113,
+      "healthFactorEstimate": 1.037122187378805
+    },
+    {
+      "address": "0x1cd9d6771b1285ae6b80d2dec3fb6b36115ea4ce",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x1d0bd166aedf7bfe09d78576f0067239566de537",
+      "supplyShares": "0",
+      "borrowShares": "5703240862442880",
+      "collateralRaw": "7252620331",
+      "debtEstimateUSDC": 5943.898415102538,
+      "collateralPT": 7252.620331,
+      "healthFactorEstimate": 1.1142017199125276
+    },
+    {
+      "address": "0x1dc1c3886b99f30e1b4dc827b8cac5e48379f00b",
+      "supplyShares": "0",
+      "borrowShares": "114277196096404170",
+      "collateralRaw": "140190563578",
+      "debtEstimateUSDC": 119099.30882155192,
+      "collateralPT": 140190.563578,
+      "healthFactorEstimate": 1.0748548004603533
+    },
+    {
+      "address": "0x1eed52080e5851b24fbef646a7d53a726c514462",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x1f667cd456e69acd4421f869fd5c61bf0b0cc3af",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x1fa07980b500b22fa326f772a7ed7b0493eba057",
+      "supplyShares": "0",
+      "borrowShares": "31193886665672138",
+      "collateralRaw": "38655484386",
+      "debtEstimateUSDC": 32510.163604340287,
+      "collateralPT": 38655.484386,
+      "healthFactorEstimate": 1.0857559664023968
+    },
+    {
+      "address": "0x1fab89243406ac35feae6a037c01435297595cc0",
+      "supplyShares": "0",
+      "borrowShares": "56016558827389658",
+      "collateralRaw": "65941101887",
+      "debtEstimateUSDC": 58380.26891450688,
+      "collateralPT": 65941.101887,
+      "healthFactorEstimate": 1.0314076986745715
+    },
+    {
+      "address": "0x1fb933190ec6a09c29ce85386c4dc36844b9ca00",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x2154d98c2c07a2d834eb561e84d5be14499a0a0b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x2156f29d64f81701b58877129006e8b1964149b6",
+      "supplyShares": "0",
+      "borrowShares": "577214593564698492",
+      "collateralRaw": "674868845127",
+      "debtEstimateUSDC": 601571.1050284664,
+      "collateralPT": 674868.845127,
+      "healthFactorEstimate": 1.0244073168037136
+    },
+    {
+      "address": "0x21bf8e0b787e07d9255c7425d3b2e491ac2a345e",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x22db052c895a5e34da794abd5e22e558032176d1",
+      "supplyShares": "0",
+      "borrowShares": "25789872972163806",
+      "collateralRaw": "38554131538",
+      "debtEstimateUSDC": 26878.11873673528,
+      "collateralPT": 38554.131538,
+      "healthFactorEstimate": 1.309822108122342
+    },
+    {
+      "address": "0x22dd352e2a8ff6b908264f2d1bdb93ebaeba695d",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x22ebb99f0bef581c402272eabd1a29a518d2c97b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x22f34f08406073bd27239cbacf7942ba0477704a",
+      "supplyShares": "7207658395766387",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x2381835971aafc525d3054eff823c1ca53d27759",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x240d6ce8edf36fdc534c920238512b9c0ca96606",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x2424618d727e17a38cad7d531dfc90540dcdb566",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x2752356b88c05d52a1a7ebb2ddd1b93f5b423a22",
+      "supplyShares": "0",
+      "borrowShares": "38338477952464192",
+      "collateralRaw": "51875168446",
+      "debtEstimateUSDC": 39956.23257641748,
+      "collateralPT": 51875.168446,
+      "healthFactorEstimate": 1.1855373679647767
+    },
+    {
+      "address": "0x28b82dd1f1858135e92882fd0ae2a6935f37354b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x29e2a0da1a55ab9a5d98db1822622d291c85998e",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x2a691723fa94b2e38c1cda37dc64c7298f73378d",
+      "supplyShares": "0",
+      "borrowShares": "2916320364397971589",
+      "collateralRaw": "3657406917053",
+      "debtEstimateUSDC": 3039379.2599619445,
+      "collateralPT": 3657406.917053,
+      "healthFactorEstimate": 1.09882528954988
+    },
+    {
+      "address": "0x2c1482cf66006c761ccc78b8e3e3fc48299d16bb",
+      "supplyShares": "0",
+      "borrowShares": "113739861327666719",
+      "collateralRaw": "139336270113",
+      "debtEstimateUSDC": 118539.30033562065,
+      "collateralPT": 139336.270113,
+      "healthFactorEstimate": 1.0733517806158395
+    },
+    {
+      "address": "0x2e26f6b308a91b9c1cd7cfead4bbef40bba42bf8",
+      "supplyShares": "0",
+      "borrowShares": "306645699221",
+      "collateralRaw": "369589",
+      "debtEstimateUSDC": 0.31958511477227064,
+      "collateralPT": 0.369589,
+      "healthFactorEstimate": 1.0560214840381685
+    },
+    {
+      "address": "0x2f0bca0d2deec031adc80e6915ee6a5f13da3e8f",
+      "supplyShares": "0",
+      "borrowShares": "125303855052",
+      "collateralRaw": "14913029",
+      "debtEstimateUSDC": 0.13059125564106058,
+      "collateralPT": 14.913029,
+      "healthFactorEstimate": 104.27783951025039
+    },
+    {
+      "address": "0x304856144a8cc390cd59c76f7df2dcd8174ba549",
+      "supplyShares": "0",
+      "borrowShares": "352006211362108488",
+      "collateralRaw": "404889034215",
+      "debtEstimateUSDC": 366859.68772591726,
+      "collateralPT": 404889.034215,
+      "healthFactorEstimate": 1.0078044753196937
+    },
+    {
+      "address": "0x31efbe6eb3c8619d73e4104aded12c03a2381f93",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x3215f378a386cc046f966ed09a832e019b8933b9",
+      "supplyShares": "0",
+      "borrowShares": "9934371010164123",
+      "collateralRaw": "11695075919",
+      "debtEstimateUSDC": 10353.568002222268,
+      "collateralPT": 11695.075919,
+      "healthFactorEstimate": 1.0314620764528193
+    },
+    {
+      "address": "0x32d082ac5868f43e0849ffe5b69a969db138136b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x330244b68dc9e6e26ba01c679167d336b41fb658",
+      "supplyShares": "0",
+      "borrowShares": "20040486785677406",
+      "collateralRaw": "24282865158",
+      "debtEstimateUSDC": 20886.127820358088,
+      "collateralPT": 24282.865158,
+      "healthFactorEstimate": 1.0616521818436193
+    },
+    {
+      "address": "0x333ce40167da1db3809e8b229aa3f139ba8af943",
+      "supplyShares": "0",
+      "borrowShares": "78333603851612194",
+      "collateralRaw": "94144303238",
+      "debtEstimateUSDC": 81639.01806234315,
+      "collateralPT": 94144.303238,
+      "healthFactorEstimate": 1.053019789479589
+    },
+    {
+      "address": "0x355b5f013a1ede94607f7a4ce45c0132f053507c",
+      "supplyShares": "0",
+      "borrowShares": "943837125825759444",
+      "collateralRaw": "1137898801624",
+      "debtEstimateUSDC": 983663.8731592504,
+      "collateralPT": 1137898.801624,
+      "healthFactorEstimate": 1.0563240761325465
+    },
+    {
+      "address": "0x35a59349adcf1b3dd3b38696f3c92573c767c9c5",
+      "supplyShares": "0",
+      "borrowShares": "2396257013903845665",
+      "collateralRaw": "3117670954277",
+      "debtEstimateUSDC": 2497370.9879439725,
+      "collateralPT": 3117670.954277,
+      "healthFactorEstimate": 1.1399543878653324
+    },
+    {
+      "address": "0x35b0437f189bd063317a9614959dbfa3ca102826",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x372c50019fb522a96b24437dc8d981613c5e15ea",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x373d00f0b8e1007efee788ac166763cdd9a2ea8e",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x37520b51946367e8f536684432cfc95770aad788",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x3976747b82316020a15662761c82860b9785e7f3",
+      "supplyShares": "0",
+      "borrowShares": "4071920231741582876",
+      "collateralRaw": "5778165380901",
+      "debtEstimateUSDC": 4243741.548994619,
+      "collateralPT": 5778165.380901,
+      "healthFactorEstimate": 1.243315365908843
+    },
+    {
+      "address": "0x398bde945213c6369b1266f62786b0aed477362c",
+      "supplyShares": "0",
+      "borrowShares": "32243258984621742",
+      "collateralRaw": "48197968525",
+      "debtEstimateUSDC": 33603.81590027109,
+      "collateralPT": 48197.968525,
+      "healthFactorEstimate": 1.3097258428528982
+    },
+    {
+      "address": "0x3ae35c3e3eb8611076e9c58cb1858d3dda966321",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x3ba2d474df9fbaf0926a8cdaa124d12e76676913",
+      "supplyShares": "0",
+      "borrowShares": "26836350732978172",
+      "collateralRaw": "40131119526",
+      "debtEstimateUSDC": 27968.754333928042,
+      "collateralPT": 40131.119526,
+      "healthFactorEstimate": 1.3102326299796057
+    },
+    {
+      "address": "0x3c60b1a4abb27492e076a7d78604f1880262e10e",
+      "supplyShares": "0",
+      "borrowShares": "290749676796079496",
+      "collateralRaw": "355597681981",
+      "debtEstimateUSDC": 303018.33374779735,
+      "collateralPT": 355597.681981,
+      "healthFactorEstimate": 1.0715940053387405
+    },
+    {
+      "address": "0x3d571578cb2a539f4dfeae518ff018827a943000",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x3dab3d64af2ce47b3609739969dbfd8e93ce1d91",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x4049f5c64f688e6e7b1a28a7b35b5357c9727e5e",
+      "supplyShares": "0",
+      "borrowShares": "22145364032576986",
+      "collateralRaw": "28723570187",
+      "debtEstimateUSDC": 23079.823796661793,
+      "collateralPT": 28723.570187,
+      "healthFactorEstimate": 1.1364391599742205
+    },
+    {
+      "address": "0x4406aab5f5993fe26cad760573c3082377e21f31",
+      "supplyShares": "0",
+      "borrowShares": "1022823816082664051",
+      "collateralRaw": "1257888054032",
+      "debtEstimateUSDC": 1065983.5356732255,
+      "collateralPT": 1257888.054032,
+      "healthFactorEstimate": 1.0775359180321267
+    },
+    {
+      "address": "0x448f9a22ef1db0beed84ef53ad08d320dc66fa61",
+      "supplyShares": "0",
+      "borrowShares": "497127321570078385",
+      "collateralRaw": "598890951228",
+      "debtEstimateUSDC": 518104.41993482487,
+      "collateralPT": 598890.951228,
+      "healthFactorEstimate": 1.0555303224980057
+    },
+    {
+      "address": "0x4667a7c608a308fd6fd12a66532ca6da392ae039",
+      "supplyShares": "0",
+      "borrowShares": "972494951842825914",
+      "collateralRaw": "1281690598541",
+      "debtEstimateUSDC": 1013530.962898498,
+      "collateralPT": 1281690.598541,
+      "healthFactorEstimate": 1.1547459237199038
+    },
+    {
+      "address": "0x46ef4e0c99af23ae475b9e2da926d4def32d2b18",
+      "supplyShares": "0",
+      "borrowShares": "353245445831506645",
+      "collateralRaw": "411555719219",
+      "debtEstimateUSDC": 368151.2137154826,
+      "collateralPT": 411555.719219,
+      "healthFactorEstimate": 1.0208047084808254
+    },
+    {
+      "address": "0x484280e12f97905d2883a71f1596e1bc650e4809",
+      "supplyShares": "0",
+      "borrowShares": "36183260662795974",
+      "collateralRaw": "43884723480",
+      "debtEstimateUSDC": 37710.07237711399,
+      "collateralPT": 43884.72348,
+      "healthFactorEstimate": 1.062664714354995
+    },
+    {
+      "address": "0x485c0be3ef66f966e983223166132a7b415d81ca",
+      "supplyShares": "0",
+      "borrowShares": "19399874270813",
+      "collateralRaw": "30412972",
+      "debtEstimateUSDC": 20.218483615311065,
+      "collateralPT": 30.412972,
+      "healthFactorEstimate": 1.373569192533689
+    },
+    {
+      "address": "0x48be875168e62c071fa711e5c6b85edbcc3c644a",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x48cd090c9e8a9954b0955c8b87754031d90c4955",
+      "supplyShares": "0",
+      "borrowShares": "86113823061797581",
+      "collateralRaw": "103310527827",
+      "debtEstimateUSDC": 89747.53631502713,
+      "collateralPT": 103310.527827,
+      "healthFactorEstimate": 1.0511442158071311
+    },
+    {
+      "address": "0x48e59a08dc08c42f7359eadf71c8af55ff501415",
+      "supplyShares": "0",
+      "borrowShares": "13159350438086045",
+      "collateralRaw": "15541155753",
+      "debtEstimateUSDC": 13714.63069845087,
+      "collateralPT": 15541.155753,
+      "healthFactorEstimate": 1.0347595784753871
+    },
+    {
+      "address": "0x4aa63e8115c5b29a3e0e062a77c11592931453dc",
+      "supplyShares": "0",
+      "borrowShares": "46457622438484854",
+      "collateralRaw": "57750215265",
+      "debtEstimateUSDC": 48417.97760988529,
+      "collateralPT": 57750.215265,
+      "healthFactorEstimate": 1.0891488118261543
+    },
+    {
+      "address": "0x4ae91dc10b687913ea2ae62d7a6e4c39d8c0e6f6",
+      "supplyShares": "0",
+      "borrowShares": "193090642154079008",
+      "collateralRaw": "252074196979",
+      "debtEstimateUSDC": 201238.4168146741,
+      "collateralPT": 252074.196979,
+      "healthFactorEstimate": 1.1438201954920812
+    },
+    {
+      "address": "0x4c2215d3e1544a48532bf0b12a9eeeb85c0c3719",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x4e42780ece095deee50ae045b11f404370e56a66",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x4e61530a264262724435889c9a1945807fdc3719",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x4e900f7e1f1023f9240ebda2c305516f3dacf6bc",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x4f5a082f3fbd0ef127e1cae7492fa354847fd522",
+      "supplyShares": "0",
+      "borrowShares": "61967219403150",
+      "collateralRaw": "136347919",
+      "debtEstimateUSDC": 64.58202732137958,
+      "collateralPT": 136.347919,
+      "healthFactorEstimate": 1.92786713490933
+    },
+    {
+      "address": "0x4f5c0a81eac832aa3ec50d04801f2f15cc92b1ee",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x4fccedc858998a44a39e8bedd6acb527d650df66",
+      "supplyShares": "0",
+      "borrowShares": "486693356302",
+      "collateralRaw": "631672",
+      "debtEstimateUSDC": 0.50723017647992,
+      "collateralPT": 0.631672,
+      "healthFactorEstimate": 1.1371736904605603
+    },
+    {
+      "address": "0x51cd245699780ad2be18fdf254d6c519adf971a6",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x523c4fd04438aab5e96cadccdc92c855390fb459",
+      "supplyShares": "0",
+      "borrowShares": "34990708002314410",
+      "collateralRaw": "41122106692",
+      "debtEstimateUSDC": 36467.19801155081,
+      "collateralPT": 41122.106692,
+      "healthFactorEstimate": 1.0297059451598176
+    },
+    {
+      "address": "0x52ba6aa7aab685ec8cc98ebe547cc43f3e15353d",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "443784"
+    },
+    {
+      "address": "0x5388a7f24e86c9c9d855a98c2f5a339afa6a3acc",
+      "supplyShares": "201065603964935",
+      "borrowShares": "402195657319164",
+      "collateralRaw": "85336091069",
+      "debtEstimateUSDC": 419.1669592359682,
+      "collateralPT": 85336.091069,
+      "healthFactorEstimate": 185.90281382560437
+    },
+    {
+      "address": "0x53e97759321ae4b467cffed18626b62a88e6727b",
+      "supplyShares": "0",
+      "borrowShares": "53922622762325928",
+      "collateralRaw": "64579333605",
+      "debtEstimateUSDC": 56197.975801056426,
+      "collateralPT": 64579.333605,
+      "healthFactorEstimate": 1.0493325533115532
+    },
+    {
+      "address": "0x5435b8b0843206fa8fc99453a3112713e6f0fd46",
+      "supplyShares": "0",
+      "borrowShares": "11141952446390183",
+      "collateralRaw": "14446731082",
+      "debtEstimateUSDC": 11612.105307240958,
+      "collateralPT": 14446.731082,
+      "healthFactorEstimate": 1.1360537586790498
+    },
+    {
+      "address": "0x548b3100036f4772efdabb455a15f196adcfbc57",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x54f22b380574d37acf0289c19d2d86c86ac4afbb",
+      "supplyShares": "0",
+      "borrowShares": "264890498459287510",
+      "collateralRaw": "361746051544",
+      "debtEstimateUSDC": 276067.9851935062,
+      "collateralPT": 361746.051544,
+      "healthFactorEstimate": 1.1965421825187281
+    },
+    {
+      "address": "0x559458aac63528fb18893d797ff223df4d5fa3c9",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x55cf5c114a2bc5cb19dcd9277fe6f6e0f0e0939d",
+      "supplyShares": "0",
+      "borrowShares": "201354903435646717",
+      "collateralRaw": "253082663400",
+      "debtEstimateUSDC": 209851.40208362573,
+      "collateralPT": 253082.6634,
+      "healthFactorEstimate": 1.1012623224228708
+    },
+    {
+      "address": "0x577557e04ce02cf279b265c7a7b77540acba4a81",
+      "supplyShares": "0",
+      "borrowShares": "2632632216413661335",
+      "collateralRaw": "3444926782269",
+      "debtEstimateUSDC": 2743720.4277545568,
+      "collateralPT": 3444926.782269,
+      "healthFactorEstimate": 1.1465167372913811
+    },
+    {
+      "address": "0x57bb84bfc9e8be9ba7e0bc33d7fae85254e447e8",
+      "supplyShares": "0",
+      "borrowShares": "41052653811202573",
+      "collateralRaw": "82854207009",
+      "debtEstimateUSDC": 42784.93751351783,
+      "collateralPT": 82854.207009,
+      "healthFactorEstimate": 1.7683324757979775
+    },
+    {
+      "address": "0x57f8acee3ab89b16cbd3a0bb3c6f348077e0a847",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x581bef12967f06f2ebfcabb7504fa61f0326cd9a",
+      "supplyShares": "0",
+      "borrowShares": "5912498445195",
+      "collateralRaw": "16477826",
+      "debtEstimateUSDC": 6.161985962949107,
+      "collateralPT": 16.477826,
+      "healthFactorEstimate": 2.4418527300796113
+    },
+    {
+      "address": "0x5877c683253a22b704d49246553c4d56f454822b",
+      "supplyShares": "0",
+      "borrowShares": "819545787615702211",
+      "collateralRaw": "960455919161",
+      "debtEstimateUSDC": 854127.8591601341,
+      "collateralPT": 960455.919161,
+      "healthFactorEstimate": 1.0268211600789916
+    },
+    {
+      "address": "0x5938a148185b7e4f269a8fc9de6cacedd35875f7",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x596cdbb0d4b74cb5dcdf86613d8012e0cd3e522f",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x5a98dbceeca053b7845fc4dd79124f66908ade50",
+      "supplyShares": "0",
+      "borrowShares": "2381761929462074003",
+      "collateralRaw": "2805922967252",
+      "debtEstimateUSDC": 2482264.259766387,
+      "collateralPT": 2805922.967252,
+      "healthFactorEstimate": 1.0322098273513678
+    },
+    {
+      "address": "0x5ad696000e0a85f65a5ab530c5975838aac16d25",
+      "supplyShares": "0",
+      "borrowShares": "26112007475723267",
+      "collateralRaw": "40819239691",
+      "debtEstimateUSDC": 27213.846231214055,
+      "collateralPT": 40819.239691,
+      "healthFactorEstimate": 1.3696677957205106
+    },
+    {
+      "address": "0x5b6da20793743f2fb4f8ac37bf63a20510ab1722",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x5bb45fd793045d2dcc9ce917985f57fa8ed61a36",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "2243002"
+    },
+    {
+      "address": "0x5bb6aa1002466242b0bc0c63ece2cc1f747680f9",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x5c270528353b44b9e11fbef10aaa91765d040969",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x5d09098fb0b897ee15d1e94be01988ea05ca4c17",
+      "supplyShares": "0",
+      "borrowShares": "984273765775739918",
+      "collateralRaw": "1573051602329",
+      "debtEstimateUSDC": 1025806.803101685,
+      "collateralPT": 1573051.602329,
+      "healthFactorEstimate": 1.4002889263242702
+    },
+    {
+      "address": "0x5d8604fcbda7ef027d79eab8300aa8c85d247c84",
+      "supplyShares": "0",
+      "borrowShares": "382115355715705747",
+      "collateralRaw": "481418127120",
+      "debtEstimateUSDC": 398239.33654663764,
+      "collateralPT": 481418.12712,
+      "healthFactorEstimate": 1.1038715568295963
+    },
+    {
+      "address": "0x5e204cf45560a495988b5bccfd7347682c473131",
+      "supplyShares": "0",
+      "borrowShares": "2131480161810963578",
+      "collateralRaw": "2839635538632",
+      "debtEstimateUSDC": 2221421.444610709,
+      "collateralPT": 2839635.538632,
+      "healthFactorEstimate": 1.167271555680425
+    },
+    {
+      "address": "0x5ee5782f665c3a7277d0d8b59b264ec2afe699b0",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x5f58c330c3a9042cd24ee8160dca00404b306bdb",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x60601661203d0cff0a2d3a75792c80b8c536a94c",
+      "supplyShares": "0",
+      "borrowShares": "16973425613038777",
+      "collateralRaw": "20797863009",
+      "debtEstimateUSDC": 17689.646997827884,
+      "collateralPT": 20797.863009,
+      "healthFactorEstimate": 1.07359333490991
+    },
+    {
+      "address": "0x60f8d384860f3ab15c6c103be5210dd27b0f95bd",
+      "supplyShares": "0",
+      "borrowShares": "2673018137061395",
+      "collateralRaw": "3514965562",
+      "debtEstimateUSDC": 2785.810498211041,
+      "collateralPT": 3514.965562,
+      "healthFactorEstimate": 1.1521519615947777
+    },
+    {
+      "address": "0x614d98a57a5d879d717152de0690ed2b04562ade",
+      "supplyShares": "0",
+      "borrowShares": "5183660190762161918",
+      "collateralRaw": "6322607661753",
+      "debtEstimateUSDC": 5402393.189317966,
+      "collateralPT": 6322607.661753,
+      "healthFactorEstimate": 1.0686864524562953
+    },
+    {
+      "address": "0x617a02a0110b61afe857b3529f8afaccc126cb63",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x63367b8965dccdcb77f9d12b87394fa73ae14f56",
+      "supplyShares": "0",
+      "borrowShares": "50829492233593421",
+      "collateralRaw": "68377374679",
+      "debtEstimateUSDC": 52974.325583421494,
+      "collateralPT": 68377.374679,
+      "healthFactorEstimate": 1.1786564732132896
+    },
+    {
+      "address": "0x64703fe30ab3c700928f83c7a6a86aaf56d17441",
+      "supplyShares": "0",
+      "borrowShares": "159337036791625",
+      "collateralRaw": "216313160",
+      "debtEstimateUSDC": 166.0605230071256,
+      "collateralPT": 216.31316,
+      "healthFactorEstimate": 1.1894790579406584
+    },
+    {
+      "address": "0x64fbb84b9a101227af977ab5916cdead0de630bb",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x6554874f13f5e953aee06ff38b501cf233e8f438",
+      "supplyShares": "0",
+      "borrowShares": "1109761417188327854",
+      "collateralRaw": "1273352636214",
+      "debtEstimateUSDC": 1156589.6106906203,
+      "collateralPT": 1273352.636214,
+      "healthFactorEstimate": 1.0053323664637062
+    },
+    {
+      "address": "0x66424fccd3cc06ad7623d838be5e235b85d0636d",
+      "supplyShares": "0",
+      "borrowShares": "1353842716151709619",
+      "collateralRaw": "2048220060178",
+      "debtEstimateUSDC": 1410970.318266627,
+      "collateralPT": 2048220.060178,
+      "healthFactorEstimate": 1.3255588003063412
+    },
+    {
+      "address": "0x66661127b1134a519b19fea615beac89adc26666",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x6733f396c7d538f1cfaff27d2ac9cb35dd30c442",
+      "supplyShares": "0",
+      "borrowShares": "378938562968930539",
+      "collateralRaw": "445517903173",
+      "debtEstimateUSDC": 394928.4938471802,
+      "collateralPT": 445517.903173,
+      "healthFactorEstimate": 1.0301179427019702
+    },
+    {
+      "address": "0x676fe27fae970eac22a9d74e37cfefc5a46bc5eb",
+      "supplyShares": "0",
+      "borrowShares": "41574452210623",
+      "collateralRaw": "50000000",
+      "debtEstimateUSDC": 43.32875404768217,
+      "collateralPT": 50.0,
+      "healthFactorEstimate": 1.0537414492291586
+    },
+    {
+      "address": "0x67ad12f602cdcab1c39c3ad8c9fc422c9364f87b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x67bae74fcaad3a08e590c855127dfa842235fb35",
+      "supplyShares": "0",
+      "borrowShares": "26165987312",
+      "collateralRaw": "31498",
+      "debtEstimateUSDC": 0.027270103834747098,
+      "collateralPT": 0.031498,
+      "healthFactorEstimate": 1.0547182165031672
+    },
+    {
+      "address": "0x67f5cf4bad0c711095c79b7076025dbcfc539722",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x686f00d3f8e0a295a70a9eba237092bcb886a5ed",
+      "supplyShares": "0",
+      "borrowShares": "115383617715254276",
+      "collateralRaw": "137494116967",
+      "debtEstimateUSDC": 120252.41770566477,
+      "collateralPT": 137494.116967,
+      "healthFactorEstimate": 1.0440722652944536
+    },
+    {
+      "address": "0x68e7e72938db36a5cbbca7b52c71dbbaadfb8264",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "8003977226050"
+    },
+    {
+      "address": "0x68f4c229bf058141032bb4c7a796155701acf2c7",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x6b28fb12ee41baa9d1df16971de53adde6d1be5b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x6b673fae290e3ab7ce114d040b51c88a17d054f3",
+      "supplyShares": "0",
+      "borrowShares": "253138728736551332",
+      "collateralRaw": "379129748374",
+      "debtEstimateUSDC": 263820.3303750663,
+      "collateralPT": 379129.748374,
+      "healthFactorEstimate": 1.312259914465479
+    },
+    {
+      "address": "0x6b75bb9dc9651293c3e267aedd88cb9ffb852950",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x6ba8a23054840b13202a5daaadaa287dc1d4c335",
+      "supplyShares": "0",
+      "borrowShares": "311412796966005785",
+      "collateralRaw": "375021135108",
+      "debtEstimateUSDC": 324553.36798383883,
+      "collateralPT": 375021.135108,
+      "healthFactorEstimate": 1.0551395050824002
+    },
+    {
+      "address": "0x6d3b90747dbf5883bf88ff7eb5fcc86f408b5409",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x6d69ecf3f770d3e5bcf2beab210daf7ae5a6980c",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x6d6f128afaad6c7df831ee4e35b7af1a2b047d60",
+      "supplyShares": "0",
+      "borrowShares": "49531780777331032",
+      "collateralRaw": "68765189073",
+      "debtEstimateUSDC": 51621.85507512974,
+      "collateralPT": 68765.189073,
+      "healthFactorEstimate": 1.2163968703936898
+    },
+    {
+      "address": "0x6eaddd09516cfd509290f7c78c2850f0bceadee9",
+      "supplyShares": "0",
+      "borrowShares": "254671831536373833",
+      "collateralRaw": "306881782500",
+      "debtEstimateUSDC": 265418.12494868546,
+      "collateralPT": 306881.7825,
+      "healthFactorEstimate": 1.0557978935310013
+    },
+    {
+      "address": "0x6f45941f91ead23abc3ab0482823e2dff04b649d",
+      "supplyShares": "0",
+      "borrowShares": "679954320513820",
+      "collateralRaw": "812716082",
+      "debtEstimateUSDC": 708.6461023694308,
+      "collateralPT": 812.716082,
+      "healthFactorEstimate": 1.0472484125815207
+    },
+    {
+      "address": "0x6f55f8761f9ec9d9fec2ce97321880ccedb9026b",
+      "supplyShares": "0",
+      "borrowShares": "10409344753438343",
+      "collateralRaw": "12083977187",
+      "debtEstimateUSDC": 10848.58403748291,
+      "collateralPT": 12083.977187,
+      "healthFactorEstimate": 1.0171314874985786
+    },
+    {
+      "address": "0x6fd772caa97a3b22f8231755e6f60202b9f2d342",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x6ff00fb7b4eec164fa511e29e8ca1338aa5941c7",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x7073f379f7f77918dc2c3215d668f036ebba660b",
+      "supplyShares": "0",
+      "borrowShares": "5094884144835579",
+      "collateralRaw": "6252898885",
+      "debtEstimateUSDC": 5309.871093301129,
+      "collateralPT": 6252.898885,
+      "healthFactorEstimate": 1.0753199118373493
+    },
+    {
+      "address": "0x717a34f133a1699bfef225cd01e27b9cc7339689",
+      "supplyShares": "0",
+      "borrowShares": "9530615904428590",
+      "collateralRaw": "11274787381",
+      "debtEstimateUSDC": 9932.775791099863,
+      "collateralPT": 11274.787381,
+      "healthFactorEstimate": 1.036520720406004
+    },
+    {
+      "address": "0x73d62cd1889462250b1f79e6f0a0737c7c2c7f71",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x743d7b30661d65b41960bf6b5d1bb93cf7972a73",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x7622118a88f37f345919c0020c025fd08f87ee1b",
+      "supplyShares": "0",
+      "borrowShares": "19423772157635201",
+      "collateralRaw": "30528640201",
+      "debtEstimateUSDC": 20243.389912455586,
+      "collateralPT": 30528.640201,
+      "healthFactorEstimate": 1.3770968350070092
+    },
+    {
+      "address": "0x769a6950b3be3c543e959db59d2ac62ec99d6095",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x769cc002d504032bd18be5fc2b379e8dace9d56d",
+      "supplyShares": "0",
+      "borrowShares": "991330615925",
+      "collateralRaw": "1551270",
+      "debtEstimateUSDC": 1.0331614285557882,
+      "collateralPT": 1.55127,
+      "healthFactorEstimate": 1.3710694988800398
+    },
+    {
+      "address": "0x7704d8fd1dc82d3b61dd2f2e301613ec82488f03",
+      "supplyShares": "0",
+      "borrowShares": "774928077386373",
+      "collateralRaw": "909673551",
+      "debtEstimateUSDC": 807.6274318567677,
+      "collateralPT": 909.673551,
+      "healthFactorEstimate": 1.0285247948855871
+    },
+    {
+      "address": "0x775305ca70a7ccf792241a9ad9afe42ec6f59569",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x78cc562d740f44cca18aa74126c6dd23f8cfcd38",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x78cfb6571a51f8f74eedd0301c00d8fc3002a5df",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x78fd71c012c712b90061a2938f0dd37ef4e32a1f",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x79881b20a4199f7f140c1893a0667730eee88347",
+      "supplyShares": "0",
+      "borrowShares": "88501003422199943",
+      "collateralRaw": "103268978422",
+      "debtEstimateUSDC": 92235.44764526715,
+      "collateralPT": 103268.978422,
+      "healthFactorEstimate": 1.022379848654082
+    },
+    {
+      "address": "0x79de5c3d4962d192a4b570f21f562573ce959215",
+      "supplyShares": "0",
+      "borrowShares": "295841847157",
+      "collateralRaw": "500000",
+      "debtEstimateUSDC": 0.3083253765446437,
+      "collateralPT": 0.5,
+      "healthFactorEstimate": 1.4808156433691235
+    },
+    {
+      "address": "0x7a3336232ba6d5c99f14307ab7cdbbde85330eef",
+      "supplyShares": "0",
+      "borrowShares": "36324862630",
+      "collateralRaw": "547323",
+      "debtEstimateUSDC": 0.03785764947033865,
+      "collateralPT": 0.547323,
+      "healthFactorEstimate": 13.201713784407888
+    },
+    {
+      "address": "0x7a5e889f018dc11b1967f3b1d9ea93f228932cc6",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x7a6da51ee55b3ff3af0266a9f40490d308cda465",
+      "supplyShares": "0",
+      "borrowShares": "126254553530",
+      "collateralRaw": "944292",
+      "debtEstimateUSDC": 0.13158207039234293,
+      "collateralPT": 0.944292,
+      "healthFactorEstimate": 6.5531461633124986
+    },
+    {
+      "address": "0x7bdb3cd29827607fa7e45e767680868b74167e13",
+      "supplyShares": "0",
+      "borrowShares": "579916268818532",
+      "collateralRaw": "914083106",
+      "debtEstimateUSDC": 604.386781877244,
+      "collateralPT": 914.083106,
+      "healthFactorEstimate": 1.3810550322957702
+    },
+    {
+      "address": "0x7c71204c76dbe0ce267befc1f9cd0dcbf57b7628",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x7c9063122c01837fe83da2521056e10c9b6dd129",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x7e5b0370412cfaf85ad1a59b874991661fabc6a5",
+      "supplyShares": "0",
+      "borrowShares": "574626555",
+      "collateralRaw": "34665",
+      "debtEstimateUSDC": 0.0005988738599543128,
+      "collateralPT": 0.034665,
+      "healthFactorEstimate": 52.85622071316367
+    },
+    {
+      "address": "0x7e92c848924c07a9218f0e7ea66fd743064bf10a",
+      "supplyShares": "0",
+      "borrowShares": "201921527914552629",
+      "collateralRaw": "263214433644",
+      "debtEstimateUSDC": 210441.9362068303,
+      "collateralPT": 263214.433644,
+      "healthFactorEstimate": 1.1421356078228155
+    },
+    {
+      "address": "0x7f1da999f3896438b503b8c44d2733dfa311cf02",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x7f47d7dc56d505638d751c70b878738b598def30",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x7f72d8e4d53a9acc52e40c01d504c9ed7099b512",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x7f8718b271d0821b7caf82103804fe72ffacb3a8",
+      "supplyShares": "0",
+      "borrowShares": "2432593012602483",
+      "collateralRaw": "3059214403",
+      "debtEstimateUSDC": 2535.2402433875327,
+      "collateralPT": 3059.214403,
+      "healthFactorEstimate": 1.1018717663439868
+    },
+    {
+      "address": "0x815f5bb257e88b67216a344c7c83a3ea4ee74748",
+      "supplyShares": "428527542507679180",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x82f12c7032ffebb69d3ed34e762c6903f1c599d6",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "40857179963"
+    },
+    {
+      "address": "0x82fcfffe80d80365a5f2f42a6ea87d1e815bec4c",
+      "supplyShares": "0",
+      "borrowShares": "574770102899765134",
+      "collateralRaw": "699878100631",
+      "debtEstimateUSDC": 599023.4650918978,
+      "collateralPT": 699878.100631,
+      "healthFactorEstimate": 1.0668879976843184
+    },
+    {
+      "address": "0x830f0538045939c50a12c28b849c56b989e325f9",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x83322b91b75eb6446ebe12cfb18ed7247e67ada1",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x8346be295553e22b86d6e7b8deddeee70011c261",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "559255"
+    },
+    {
+      "address": "0x83e5e5be3243aaad557fc1898cdb4d034071f69a",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x8449f934dbfbfa050f5e7738bf2e73a811022904",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x84ae389448a0febcb71e9c1f9808ca306f482371",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x85593464c9dd38ec4625ef44e60cd6e8045aa067",
+      "supplyShares": "0",
+      "borrowShares": "17407343749805577",
+      "collateralRaw": "22084816656",
+      "debtEstimateUSDC": 18141.875018284958,
+      "collateralPT": 22084.816656,
+      "healthFactorEstimate": 1.1116085726255045
+    },
+    {
+      "address": "0x85741362792f94ed2b04562ef8188d72281cf379",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x85c220d2ddb6578571a56da980971f2c8b91897a",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x86ab7f4b12bd1df7d4ec5bd784ed0bfc5f0513a0",
+      "supplyShares": "0",
+      "borrowShares": "1019150921819356961",
+      "collateralRaw": "1169162933340",
+      "debtEstimateUSDC": 1062155.6576443885,
+      "collateralPT": 1169162.93334,
+      "healthFactorEstimate": 1.0051413309617059
+    },
+    {
+      "address": "0x875b981bee0e5059ddf72b2b418434b7009f0167",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x893248a0e6cabb0a9b4949499821f35ceeddceec",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x8986f93988d415abfb7b9bb700ccd3580c2f5298",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x8b5d23413856df2eb337df31094d6bc75a4ec550",
+      "supplyShares": "0",
+      "borrowShares": "94676807146588",
+      "collateralRaw": "149937959",
+      "debtEstimateUSDC": 98.67184948323042,
+      "collateralPT": 149.937959,
+      "healthFactorEstimate": 1.3875817720201082
+    },
+    {
+      "address": "0x8b9aacc893c40457596e6c1d381196acfd3c318b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x8c0b01e027e402f430d5a48144cd86c7649fc76d",
+      "supplyShares": "0",
+      "borrowShares": "8775135986404193",
+      "collateralRaw": "10514709497",
+      "debtEstimateUSDC": 9145.417165417764,
+      "collateralPT": 10514.709497,
+      "healthFactorEstimate": 1.0498663541987208
+    },
+    {
+      "address": "0x8c1ba708c003f90fb21f36b9c069e15ff5b184ce",
+      "supplyShares": "0",
+      "borrowShares": "240454841595479752",
+      "collateralRaw": "302523921283",
+      "debtEstimateUSDC": 250601.2259231351,
+      "collateralPT": 302523.921283,
+      "healthFactorEstimate": 1.1023431043219905
+    },
+    {
+      "address": "0x8e0ad9293c99025a87d101dbad4a846610303fc2",
+      "supplyShares": "0",
+      "borrowShares": "572435029176272",
+      "collateralRaw": "803388866",
+      "debtEstimateUSDC": 596.5898591231198,
+      "collateralPT": 803.388866,
+      "healthFactorEstimate": 1.229674597760438
+    },
+    {
+      "address": "0x8e511145926841bd152e8126b213b7cde8dbff18",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x8e6ed79c48944265fe5d004010c11cb28aa105b4",
+      "supplyShares": "0",
+      "borrowShares": "539430814201722925",
+      "collateralRaw": "708844959320",
+      "debtEstimateUSDC": 562192.9774534759,
+      "collateralPT": 708844.95932,
+      "healthFactorEstimate": 1.1513466426537335
+    },
+    {
+      "address": "0x8e87caf1fc5a0d4aebe0e0c976b24a3a9e3672c4",
+      "supplyShares": "0",
+      "borrowShares": "18746122287020",
+      "collateralRaw": "22574514",
+      "debtEstimateUSDC": 19.537145500007803,
+      "collateralPT": 22.574514,
+      "healthFactorEstimate": 1.0551095606415788
+    },
+    {
+      "address": "0x90066de8064b9c637a6371f3bc0b7315c524b11a",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x905fb7c9fc0ac7ed1b26d953a566cff64e24c0b4",
+      "supplyShares": "0",
+      "borrowShares": "353211687440624362",
+      "collateralRaw": "793945772971",
+      "debtEstimateUSDC": 368116.0308342224,
+      "collateralPT": 793945.772971,
+      "healthFactorEstimate": 1.9694563966799759
+    },
+    {
+      "address": "0x906a4b7039828a83cf2e2951d5f2c1b5165dbb42",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x9082126715cad42793c89b5bd60691834cbb7900",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x90a9282be8be8849b593a7b52718062b195bdb23",
+      "supplyShares": "0",
+      "borrowShares": "398247063586840381",
+      "collateralRaw": "466893263215",
+      "debtEstimateUSDC": 415051.74814923364,
+      "collateralPT": 466893.263215,
+      "healthFactorEstimate": 1.0272014411793036
+    },
+    {
+      "address": "0x90f31a1a26f9fd2cdf887f4601fc9683fac02218",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x9136dacb95cfdbb5a16783e5e16d7825ed0c5735",
+      "supplyShares": "0",
+      "borrowShares": "4989567433329791",
+      "collateralRaw": "6288501796",
+      "debtEstimateUSDC": 5200.110371335946,
+      "collateralPT": 6288.501796,
+      "healthFactorEstimate": 1.1042690182586856
+    },
+    {
+      "address": "0x92c9b0f425704a01e6833a5537e3f78f40b30cf7",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x92ee32937f3a86bb897e3b15de55078f18cb7cb2",
+      "supplyShares": "0",
+      "borrowShares": "4090111535177610670",
+      "collateralRaw": "4674412596653",
+      "debtEstimateUSDC": 4262700.464157066,
+      "collateralPT": 4674412.596653,
+      "healthFactorEstimate": 1.0013421263430227
+    },
+    {
+      "address": "0x931feadd341104fb9034a9aec8248afc2107ed44",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x93adaa5757cb116cbe445f41e65108425d5b102e",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x93e22ecd5b8a4da8c0e97d7158c060612e7115a3",
+      "supplyShares": "0",
+      "borrowShares": "7396790585258713425",
+      "collateralRaw": "8613711630249",
+      "debtEstimateUSDC": 7708910.231389509,
+      "collateralPT": 8613711.630249,
+      "healthFactorEstimate": 1.0203228196599656
+    },
+    {
+      "address": "0x952597306987a54b20d70d629cf8b564108aa167",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x9591dd1e7e106f0689c9af5bfb62a017bc2330b6",
+      "supplyShares": "0",
+      "borrowShares": "433846446890",
+      "collateralRaw": "828135",
+      "debtEstimateUSDC": 0.45215330550896327,
+      "collateralPT": 0.828135,
+      "healthFactorEstimate": 1.6724598076144506
+    },
+    {
+      "address": "0x95d5cf482ccd505dfb6caa950f6f93aa1de53b05",
+      "supplyShares": "0",
+      "borrowShares": "1258924751721",
+      "collateralRaw": "1976097",
+      "debtEstimateUSDC": 1.312047135474239,
+      "collateralPT": 1.976097,
+      "healthFactorEstimate": 1.375305188176456
+    },
+    {
+      "address": "0x971b34b997843b82051b3e781d6a6d5a21bbdda0",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x97b73b8eaa8662381383a67e0dbcab67f78337dd",
+      "supplyShares": "0",
+      "borrowShares": "353278166993436286",
+      "collateralRaw": "433434476033",
+      "debtEstimateUSDC": 368185.31560022227,
+      "collateralPT": 433434.476033,
+      "healthFactorEstimate": 1.0749722400117647
+    },
+    {
+      "address": "0x97eda23859357321a3bfc85c755951ff8dbc1fcb",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x9805baf75c001b0697af2a19722084690f076dff",
+      "supplyShares": "0",
+      "borrowShares": "21534864271",
+      "collateralRaw": "753034",
+      "debtEstimateUSDC": 0.02244356300165416,
+      "collateralPT": 0.753034,
+      "healthFactorEstimate": 30.638185497266274
+    },
+    {
+      "address": "0x9813c325ead93120d1afcfdaa6ed75cd4e7fd6d8",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x98727799952e3eb323787ae7002b58e14516d899",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x9a245cab0c1616f55c63f5f34453a92fc79f74c6",
+      "supplyShares": "0",
+      "borrowShares": "944392016370423971",
+      "collateralRaw": "1130392996960",
+      "debtEstimateUSDC": 984242.1782157151,
+      "collateralPT": 1130392.99696,
+      "healthFactorEstimate": 1.0487397906401918
+    },
+    {
+      "address": "0x9a5482edb0951587661c24c39915bdb54874323f",
+      "supplyShares": "0",
+      "borrowShares": "7523264851353476",
+      "collateralRaw": "9854322088",
+      "debtEstimateUSDC": 7840.721285476731,
+      "collateralPT": 9854.322088,
+      "healthFactorEstimate": 1.1476540581589991
+    },
+    {
+      "address": "0x9ab02ef948d35fcdad668ca7cd540d197ebe738b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x9b9b3655adfd8e1bef3b80848b0e7054ac0a0003",
+      "supplyShares": "0",
+      "borrowShares": "103913560758",
+      "collateralRaw": "415637",
+      "debtEstimateUSDC": 0.10829836298244251,
+      "collateralPT": 0.415637,
+      "healthFactorEstimate": 3.5045524927148852
+    },
+    {
+      "address": "0x9c16bc8f1104e4d2f72267eb981fa12de7cc4a6f",
+      "supplyShares": "0",
+      "borrowShares": "558031328142660482",
+      "collateralRaw": "648667232347",
+      "debtEstimateUSDC": 581578.3704256878,
+      "collateralPT": 648667.232347,
+      "healthFactorEstimate": 1.0184834437563588
+    },
+    {
+      "address": "0x9cf1c6ebee603b40dd9eef4efdeceeff50f419f2",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x9d9dcf7d05593cbca6869ee10695da6c6c137f4a",
+      "supplyShares": "0",
+      "borrowShares": "82892145196537921",
+      "collateralRaw": "98531388906",
+      "debtEstimateUSDC": 86389.91449628361,
+      "collateralPT": 98531.388906,
+      "healthFactorEstimate": 1.041482124685795
+    },
+    {
+      "address": "0x9db87d302d3442ef6108510aa08f276a82724633",
+      "supplyShares": "0",
+      "borrowShares": "26514088827832603",
+      "collateralRaw": "356643518812",
+      "debtEstimateUSDC": 27632.894061945386,
+      "collateralPT": 356643.518812,
+      "healthFactorEstimate": 11.785505746380004
+    },
+    {
+      "address": "0x9e4aa434e97800c5b3cca1ca45727120801a5b3e",
+      "supplyShares": "0",
+      "borrowShares": "2247482874314947",
+      "collateralRaw": "2625209400",
+      "debtEstimateUSDC": 2342.3190808197264,
+      "collateralPT": 2625.2094,
+      "healthFactorEstimate": 1.0234300257393771
+    },
+    {
+      "address": "0x9e66591cb495aa0b96f4d0d1062ddba4173b2c36",
+      "supplyShares": "0",
+      "borrowShares": "80118921639738817",
+      "collateralRaw": "94605447027",
+      "debtEstimateUSDC": 83499.67024717036,
+      "collateralPT": 94605.447027,
+      "healthFactorEstimate": 1.0345980169935856
+    },
+    {
+      "address": "0x9ec41ab74a3718fd8929ec27968d207e332cebd1",
+      "supplyShares": "0",
+      "borrowShares": "7124943519804439",
+      "collateralRaw": "9387034707",
+      "debtEstimateUSDC": 7425.592135507473,
+      "collateralPT": 9387.034707,
+      "healthFactorEstimate": 1.1543502261872132
+    },
+    {
+      "address": "0x9f09502a0b68edbccdff5e6c59270ad150def363",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0x9f0f855a7370cc30e24924258214681a782a34ac",
+      "supplyShares": "0",
+      "borrowShares": "1388350770253",
+      "collateralRaw": "984779770063",
+      "debtEstimateUSDC": 1.4469344960083814,
+      "collateralPT": 984779.770063,
+      "healthFactorEstimate": 621484.7948000482
+    },
+    {
+      "address": "0x9fd7300a6580e10bca57636cc0483fdb2d8dd9fe",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xa087171f9dd6cc5b182fb0b38292af60306e4404",
+      "supplyShares": "0",
+      "borrowShares": "359511469740",
+      "collateralRaw": "501081",
+      "debtEstimateUSDC": 0.3746816427254078,
+      "collateralPT": 0.501081,
+      "healthFactorEstimate": 1.2211971433161466
+    },
+    {
+      "address": "0xa123245391b0cdb1cb352bfbcd751992a3b0a575",
+      "supplyShares": "0",
+      "borrowShares": "51476485348656304",
+      "collateralRaw": "69269204175",
+      "debtEstimateUSDC": 53648.61962850191,
+      "collateralPT": 69269.204175,
+      "healthFactorEstimate": 1.1790219918201557
+    },
+    {
+      "address": "0xa15129b7b6d92c1e7ec9171b097341966651a968",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xa15ebcb0db4be44b98d5c3143ffe66e0f359bb19",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "376716"
+    },
+    {
+      "address": "0xa1ae979e09663a2b3ad900832495045026b3ed9f",
+      "supplyShares": "0",
+      "borrowShares": "571669514682935061",
+      "collateralRaw": "703252799309",
+      "debtEstimateUSDC": 595792.0424968491,
+      "collateralPT": 703252.799309,
+      "healthFactorEstimate": 1.077846785971207
+    },
+    {
+      "address": "0xa1d9769c9aa6e76651a9514e6e998767009e930e",
+      "supplyShares": "0",
+      "borrowShares": "123717796787817138",
+      "collateralRaw": "148800789423",
+      "debtEstimateUSDC": 128938.27106086897,
+      "collateralPT": 148800.789423,
+      "healthFactorEstimate": 1.0538132448423008
+    },
+    {
+      "address": "0xa212fbeee277a6cf1fde900a8dee508dbd0d423e",
+      "supplyShares": "0",
+      "borrowShares": "1877858700850913",
+      "collateralRaw": "2994189404",
+      "debtEstimateUSDC": 1957.0980123384265,
+      "collateralPT": 2994.189404,
+      "healthFactorEstimate": 1.3970339271733636
+    },
+    {
+      "address": "0xa360c4ed52e9e722c95c53bee718e21f2cac02ba",
+      "supplyShares": "0",
+      "borrowShares": "6865291479040747",
+      "collateralRaw": "8086482032",
+      "debtEstimateUSDC": 7154.983653278233,
+      "collateralPT": 8086.482032,
+      "healthFactorEstimate": 1.0320274286905144
+    },
+    {
+      "address": "0xa3e6ee2a019f1a9dd1c4de3b44de6f738caf0ee4",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xa41380c27a3e707424cd68a05ecce79a7cb0f72a",
+      "supplyShares": "0",
+      "borrowShares": "442204504238071623",
+      "collateralRaw": "562197765358",
+      "debtEstimateUSDC": 460864.04472246714,
+      "collateralPT": 562197.765358,
+      "healthFactorEstimate": 1.1139265309130824
+    },
+    {
+      "address": "0xa500733bf44aa5ad70df261f873c91ff1af9b0f7",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xa56da9bb528fedf8379b02e95fbbdad34d45846f",
+      "supplyShares": "0",
+      "borrowShares": "641023679985822413",
+      "collateralRaw": "4724992724552",
+      "debtEstimateUSDC": 668072.7199515305,
+      "collateralPT": 4724992.724552,
+      "healthFactorEstimate": 6.458291834842162
+    },
+    {
+      "address": "0xa596172fa65abe8824b706d2b60f88ced6f8e350",
+      "supplyShares": "0",
+      "borrowShares": "4846353950854564",
+      "collateralRaw": "5810888531",
+      "debtEstimateUSDC": 5050.8537623241355,
+      "collateralPT": 5810.888531,
+      "healthFactorEstimate": 1.0505531030583584
+    },
+    {
+      "address": "0xa617e300e10ac8ff3d09b458e4f2cfd0b4623334",
+      "supplyShares": "0",
+      "borrowShares": "25770684439011217",
+      "collateralRaw": "38529411801",
+      "debtEstimateUSDC": 26858.120512121463,
+      "collateralPT": 38529.411801,
+      "healthFactorEstimate": 1.3099569420448898
+    },
+    {
+      "address": "0xa6509ac4efd0dea91d82c935d73cb93def068aeb",
+      "supplyShares": "0",
+      "borrowShares": "38086199265702337",
+      "collateralRaw": "50129617946",
+      "debtEstimateUSDC": 39693.30857889134,
+      "collateralPT": 50129.617946,
+      "healthFactorEstimate": 1.1532337777291162
+    },
+    {
+      "address": "0xa81366d43ca9d191dd6dd3e7fa29c3932505ceb6",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xaa34d20be3f9623ccf5bff53ef4dfa765c3f5dd5",
+      "supplyShares": "0",
+      "borrowShares": "8874276942312881363",
+      "collateralRaw": "10240905511968",
+      "debtEstimateUSDC": 9248741.535703082,
+      "collateralPT": 10240905.511968,
+      "healthFactorEstimate": 1.0111043437538407
+    },
+    {
+      "address": "0xaa95e62532167b23e0f913f98c8e9e53707216c9",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xaa9723595c45a52489650ad9ff7c4e251440015d",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xab95d3c161cbaca89d4b76259cdebdafdb606a08",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xac8e0e413ab05650e7554b4caf5bc7b6a8d998d8",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xadfec8ec21cc5723c4fb1c2be98000b46c4f3ade",
+      "supplyShares": "0",
+      "borrowShares": "43126955533890357",
+      "collateralRaw": "55154137876",
+      "debtEstimateUSDC": 44946.76778148363,
+      "collateralPT": 55154.137876,
+      "healthFactorEstimate": 1.1205207265226873
+    },
+    {
+      "address": "0xae6c0b005137278123c360e1cfafef3e9aeaba33",
+      "supplyShares": "0",
+      "borrowShares": "2235656809",
+      "collateralRaw": "2699",
+      "debtEstimateUSDC": 0.0023299939953853543,
+      "collateralPT": 0.002699,
+      "healthFactorEstimate": 1.057762929564816
+    },
+    {
+      "address": "0xae6e63e83b22b16254c9a7e102da7b1d5d397cbe",
+      "supplyShares": "0",
+      "borrowShares": "184537286560215129",
+      "collateralRaw": "226294031688",
+      "debtEstimateUSDC": 192324.13842728024,
+      "collateralPT": 226294.031688,
+      "healthFactorEstimate": 1.0744335580077444
+    },
+    {
+      "address": "0xaed11b115004b131660c9498e206be9830dc075d",
+      "supplyShares": "0",
+      "borrowShares": "46351226922481",
+      "collateralRaw": "99556246",
+      "debtEstimateUSDC": 48.30709256150625,
+      "collateralPT": 99.556246,
+      "healthFactorEstimate": 1.8819057641467951
+    },
+    {
+      "address": "0xafa3eb05e19194b2012ce382be280cb71c822e73",
+      "supplyShares": "0",
+      "borrowShares": "10751659057291846",
+      "collateralRaw": "13223303822",
+      "debtEstimateUSDC": 11205.342851851176,
+      "collateralPT": 13223.303822,
+      "healthFactorEstimate": 1.0775938078321265
+    },
+    {
+      "address": "0xafab849fe0d58c8c6b540af9debe3de6e5f91bf3",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xb1bd43161e64072c85933b89aa357eef11399ef7",
+      "supplyShares": "0",
+      "borrowShares": "491389773332",
+      "collateralRaw": "1029473",
+      "debtEstimateUSDC": 0.5121247664884017,
+      "collateralPT": 1.029473,
+      "healthFactorEstimate": 1.8356058867860214
+    },
+    {
+      "address": "0xb1c9f2643f55a564baf02945c37af1a1e307506a",
+      "supplyShares": "0",
+      "borrowShares": "2403557",
+      "collateralRaw": "5",
+      "debtEstimateUSDC": 2.5049790088629096e-06,
+      "collateralPT": 5e-06,
+      "healthFactorEstimate": 1.8226621429543919
+    },
+    {
+      "address": "0xb2305c09f5ca135c4cb554e593cf1be3a1df2c58",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xb27010bbabb7902a0f6c0fd5b8ec55e14bf31f9b",
+      "supplyShares": "0",
+      "borrowShares": "1877691834525100",
+      "collateralRaw": "2477035542",
+      "debtEstimateUSDC": 1956.9241048157642,
+      "collateralPT": 2477.035542,
+      "healthFactorEstimate": 1.1558421165993518
+    },
+    {
+      "address": "0xb2e540947f0b946e6a2f590ddafca900a1bc65b6",
+      "supplyShares": "0",
+      "borrowShares": "9882671822860178",
+      "collateralRaw": "11940212191",
+      "debtEstimateUSDC": 10299.68728336615,
+      "collateralPT": 11940.212191,
+      "healthFactorEstimate": 1.0585911665617342
+    },
+    {
+      "address": "0xb40ed256089c75e668af759007937b34b18da3ea",
+      "supplyShares": "0",
+      "borrowShares": "121851270544",
+      "collateralRaw": "1208400",
+      "debtEstimateUSDC": 0.12699298369707704,
+      "collateralPT": 1.2084,
+      "healthFactorEstimate": 8.689029054723962
+    },
+    {
+      "address": "0xb47c72be8a2968dec42d3b9d8c6f464224605bfd",
+      "supplyShares": "0",
+      "borrowShares": "241502946460747037",
+      "collateralRaw": "281956201936",
+      "debtEstimateUSDC": 251693.5572831077,
+      "collateralPT": 281956.201936,
+      "healthFactorEstimate": 1.0229391796103968
+    },
+    {
+      "address": "0xb4f2ca4ff42f2f058638e49d156621e4162ec94d",
+      "supplyShares": "0",
+      "borrowShares": "6008352921656315",
+      "collateralRaw": "7320503798",
+      "debtEstimateUSDC": 6261.88517542509,
+      "collateralPT": 7320.503798,
+      "healthFactorEstimate": 1.0675202709286384
+    },
+    {
+      "address": "0xb53216c84793ecb9096a947a86095064d39be79c",
+      "supplyShares": "0",
+      "borrowShares": "34348815391881765",
+      "collateralRaw": "51366679478",
+      "debtEstimateUSDC": 35798.219695214655,
+      "collateralPT": 51366.679478,
+      "healthFactorEstimate": 1.3102685690261555
+    },
+    {
+      "address": "0xb547ef9ae5d8f3dad68e2d62a6c7e90d520280a6",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xb572b56d4d2e110354ae94b5bed1f518019bf5d7",
+      "supplyShares": "0",
+      "borrowShares": "163739573868776405",
+      "collateralRaw": "196041877567",
+      "debtEstimateUSDC": 170648.83231870213,
+      "collateralPT": 196041.877567,
+      "healthFactorEstimate": 1.0490248887798022
+    },
+    {
+      "address": "0xb64037d051727b0b596dabee2a858ae9282951c1",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xb6fdb26462e4b659081cff90b45e7bdb9fdce220",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xb7637b89e4cd1fd280d519c2727d25afa4a73c8d",
+      "supplyShares": "0",
+      "borrowShares": "128591083948166213",
+      "collateralRaw": "175674461253",
+      "debtEstimateUSDC": 134017.19452340202,
+      "collateralPT": 175674.461253,
+      "healthFactorEstimate": 1.1969840624789951
+    },
+    {
+      "address": "0xb7e3a19dc8102774424ace4e196e014e0d8e64d7",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xb7f15fa70d9c72743cd91a7e42cd20f6de899023",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "633679"
+    },
+    {
+      "address": "0xb8d3c799f5dca2a69bbed50ddb978e6af6c4ac9b",
+      "supplyShares": "0",
+      "borrowShares": "33894537383147295",
+      "collateralRaw": "45638069779",
+      "debtEstimateUSDC": 35324.77268477642,
+      "collateralPT": 45638.069779,
+      "healthFactorEstimate": 1.1797450181932623
+    },
+    {
+      "address": "0xb8dac376c66808633a18f983b499a2da5eca5fe2",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xb9015746b00869914c2e7c73faa1b4af8910348d",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xb91e4243e4dd43216d84786b3897fe1f0755d59d",
+      "supplyShares": "0",
+      "borrowShares": "654605016943585901",
+      "collateralRaw": "782763455461",
+      "debtEstimateUSDC": 682227.1435793001,
+      "collateralPT": 782763.455461,
+      "healthFactorEstimate": 1.04771173201726
+    },
+    {
+      "address": "0xba126c9124d82466953daabb382b3fae48bbadad",
+      "supplyShares": "0",
+      "borrowShares": "86704757957884217",
+      "collateralRaw": "134920905716",
+      "debtEstimateUSDC": 90363.40667312624,
+      "collateralPT": 134920.905716,
+      "healthFactorEstimate": 1.363411373318316
+    },
+    {
+      "address": "0xbc2aa17bd790fed49e59668ef51538460d408733",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xbc84fe283f93e76857d6b2313d23a1eb7d37e0d1",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xbcdaeec4eaa1d1f93b037b0fa3150b4ed4a1885e",
+      "supplyShares": "0",
+      "borrowShares": "55911014231572939",
+      "collateralRaw": "64820921656",
+      "debtEstimateUSDC": 58270.270692280494,
+      "collateralPT": 64820.921656,
+      "healthFactorEstimate": 1.0158005088562911
+    },
+    {
+      "address": "0xbcdcb7d6951fe2d9704ef094db6dc02a422f5e35",
+      "supplyShares": "0",
+      "borrowShares": "554820566832483",
+      "collateralRaw": "1000000000",
+      "debtEstimateUSDC": 578.2321258038777,
+      "collateralPT": 1000.0,
+      "healthFactorEstimate": 1.5792033007513746
+    },
+    {
+      "address": "0xbe5c56d2201ad65cc7d2181e9d80cf8e61f0b5d5",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xbeb118120a146951a8491f6e6c8f7fff5d965ebb",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xbed03239b3180534e374729c889aee3b0d08c2ca",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xbee8a1ff51560a72d5406fcaa3b0b130a2784ed0",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xbf67add12b5fbce5437f43c85b4d1d4a6a1d09ad",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xbfef0e44e2b8dfc359b22921ec4a4aae5e132501",
+      "supplyShares": "0",
+      "borrowShares": "5449749361147672",
+      "collateralRaw": "6703234117",
+      "debtEstimateUSDC": 5679.710426355177,
+      "collateralPT": 6703.234117,
+      "healthFactorEstimate": 1.0777014159123297
+    },
+    {
+      "address": "0xc069cdce39e9a5bd6fb784d6a20bfde0dc21c35a",
+      "supplyShares": "0",
+      "borrowShares": "10903517584358560",
+      "collateralRaw": "13413651268",
+      "debtEstimateUSDC": 11363.609297214842,
+      "collateralPT": 13413.651268,
+      "healthFactorEstimate": 1.0778813998175443
+    },
+    {
+      "address": "0xc1dad8b3d15f96627e4b9463583c45b501d3fef8",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xc225df5d608bc221096c9fc154dc31e72c6e441c",
+      "supplyShares": "0",
+      "borrowShares": "22009932357337904",
+      "collateralRaw": "27722399042",
+      "debtEstimateUSDC": 22938.677360937974,
+      "collateralPT": 27722.399042,
+      "healthFactorEstimate": 1.1035771444608888
+    },
+    {
+      "address": "0xc264e9d897bfd41ddbc366f8c64aa8474f369858",
+      "supplyShares": "0",
+      "borrowShares": "30977010612900111",
+      "collateralRaw": "39743713714",
+      "debtEstimateUSDC": 32284.136112702283,
+      "collateralPT": 39743.713714,
+      "healthFactorEstimate": 1.124137759866306
+    },
+    {
+      "address": "0xc287ae93fa1fdd10179b38829796cbac570e6245",
+      "supplyShares": "0",
+      "borrowShares": "6510259860562636",
+      "collateralRaw": "7846356389",
+      "debtEstimateUSDC": 6784.9708964472975,
+      "collateralPT": 7846.356389,
+      "healthFactorEstimate": 1.0559912048779883
+    },
+    {
+      "address": "0xc2f033d72c2b960feb5b231e0c13834bad63d7e4",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xc332f2389fdbfab6b5a437e86c765533859be1d2",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xc5155b308d74897d42daac2a4810b2b65f2c065e",
+      "supplyShares": "0",
+      "borrowShares": "17464973046813792",
+      "collateralRaw": "21729020510",
+      "debtEstimateUSDC": 18201.936077498907,
+      "collateralPT": 21729.02051,
+      "healthFactorEstimate": 1.0900911778149305
+    },
+    {
+      "address": "0xc59bb13413b9e1d7100d1f71adcd4b22800bcff4",
+      "supplyShares": "0",
+      "borrowShares": "2276963362892173",
+      "collateralRaw": "3361816351",
+      "debtEstimateUSDC": 2373.0435467079806,
+      "collateralPT": 3361.816351,
+      "healthFactorEstimate": 1.2936254087997328
+    },
+    {
+      "address": "0xc5cf83e42eab8047c3d104b62108dbd7909fce64",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xc5d7684e0e1dc7f7598ca5d00d6f2419d64c02f3",
+      "supplyShares": "0",
+      "borrowShares": "9646385099224518",
+      "collateralRaw": "15141140364",
+      "debtEstimateUSDC": 10053.430055940165,
+      "collateralPT": 15141.140364,
+      "healthFactorEstimate": 1.37525928150585
+    },
+    {
+      "address": "0xc6227ecd9b45c1171b4c13440cadd7354a5b0ffb",
+      "supplyShares": "0",
+      "borrowShares": "106872139935276994",
+      "collateralRaw": "131880193583",
+      "debtEstimateUSDC": 111381.78423483543,
+      "collateralPT": 131880.193583,
+      "healthFactorEstimate": 1.0811990744042077
+    },
+    {
+      "address": "0xc7086b92297ceba56f486c1e4636e89961ce55b8",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xc71d1bbceff9e7884b2eb93d08537c69e7f03f83",
+      "supplyShares": "0",
+      "borrowShares": "131484107725620228",
+      "collateralRaw": "154143189870",
+      "debtEstimateUSDC": 137032.29415892705,
+      "collateralPT": 154143.18987,
+      "healthFactorEstimate": 1.0271684547779336
+    },
+    {
+      "address": "0xc765f9c82902f71c4fb97d42a0b58c7457aaab0a",
+      "supplyShares": "0",
+      "borrowShares": "8198201041207200",
+      "collateralRaw": "10339865529",
+      "debtEstimateUSDC": 8544.137508976108,
+      "collateralPT": 10339.865529,
+      "healthFactorEstimate": 1.105062703272455
+    },
+    {
+      "address": "0xc7f2f226c5ea58705484b60921f8ab238f885b0d",
+      "supplyShares": "0",
+      "borrowShares": "26053703690782620",
+      "collateralRaw": "34514646156",
+      "debtEstimateUSDC": 27153.08222294898,
+      "collateralPT": 34514.646156,
+      "healthFactorEstimate": 1.1607122034543709
+    },
+    {
+      "address": "0xcb2c40dbcfd735199209982d6c152f1a8da0d58c",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xcb6967aaafbcc1e91616fcb3e7d7b262e08e580a",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xcb7c2315896aaff5ff8ca301fc190977dda4b65b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xcc58accacd0db8010e4c8a20ba49d2dc9d4d7f59",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xcd23ee5985fd43b66341481b9a6bd88233abe927",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xcd9f91a80bdd50a4ca580f3b76b470efa8515095",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xcdbe2929b64dff847b993202beba275fb960d859",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xce0f9b3a341ff10f1f7e7981d5ad1b1af08f178b",
+      "supplyShares": "0",
+      "borrowShares": "4938915573912894",
+      "collateralRaw": "6174497194",
+      "debtEstimateUSDC": 5147.321174075718,
+      "collateralPT": 6174.497194,
+      "healthFactorEstimate": 1.0953693636565702
+    },
+    {
+      "address": "0xce152463b02b5bbb63452483f4375b0386964c0b",
+      "supplyShares": "0",
+      "borrowShares": "118157415901653509",
+      "collateralRaw": "165200754743",
+      "debtEstimateUSDC": 123143.26083181161,
+      "collateralPT": 165200.754743,
+      "healthFactorEstimate": 1.2250156513926098
+    },
+    {
+      "address": "0xcee42f7f1c0a3f3cc27f457efd26cc746a94b089",
+      "supplyShares": "0",
+      "borrowShares": "590279090488974890",
+      "collateralRaw": "911546299501",
+      "debtEstimateUSDC": 615186.8797143451,
+      "collateralPT": 911546.299501,
+      "healthFactorEstimate": 1.3530440246654816
+    },
+    {
+      "address": "0xcf5d882d02fc6d93cfe0f7607ae648b8ada18032",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xcf67f96aab5e722a9e738c3b22a60e5e14d56431",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "425429"
+    },
+    {
+      "address": "0xcf82523b15d2be3894d247b6a7bd59d65ca2cba0",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xd0415b137f7cf44e37c938e8d516ce9d8af666fd",
+      "supplyShares": "0",
+      "borrowShares": "193383650423450",
+      "collateralRaw": "302505859",
+      "debtEstimateUSDC": 201.54378904599523,
+      "collateralPT": 302.505859,
+      "healthFactorEstimate": 1.3705807613104741
+    },
+    {
+      "address": "0xd115b816a6a40de1fca0cfc48287c0a2072bf27a",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "312593"
+    },
+    {
+      "address": "0xd1ef620883eebc8b5571e3d86c69efc85377bb60",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xd22ce4fc867dcce46bbd74be535f41e2444395c1",
+      "supplyShares": "0",
+      "borrowShares": "3045249392422411976",
+      "collateralRaw": "3873104986501",
+      "debtEstimateUSDC": 3173748.6586632524,
+      "collateralPT": 3873104.986501,
+      "healthFactorEstimate": 1.1143638084464522
+    },
+    {
+      "address": "0xd2584749eaa1376432bdee35300b4eb048225678",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xd290b5bb287931454ea59e96111beb7b8f2996b9",
+      "supplyShares": "0",
+      "borrowShares": "1085884613574978888",
+      "collateralRaw": "1366953332713",
+      "debtEstimateUSDC": 1131705.2863953442,
+      "collateralPT": 1366953.332713,
+      "healthFactorEstimate": 1.1029621356354873
+    },
+    {
+      "address": "0xd2fd02920941e13c6803d164598e06605840ee00",
+      "supplyShares": "0",
+      "borrowShares": "168763887830",
+      "collateralRaw": "693438",
+      "debtEstimateUSDC": 0.17588515540436306,
+      "collateralPT": 0.693438,
+      "healthFactorEstimate": 3.600134366799164
+    },
+    {
+      "address": "0xd38dc26240a4f0a2ab9f4a52e156e149fcd27abf",
+      "supplyShares": "0",
+      "borrowShares": "4175444458627975",
+      "collateralRaw": "5362585452",
+      "debtEstimateUSDC": 4351.634149527568,
+      "collateralPT": 5362.585452,
+      "healthFactorEstimate": 1.1252839105616892
+    },
+    {
+      "address": "0xd5efcd1bcb9336f4e02598e10554c696dae4ae2b",
+      "supplyShares": "0",
+      "borrowShares": "7921901261966230799",
+      "collateralRaw": "9890724003611",
+      "debtEstimateUSDC": 8256178.809784832,
+      "collateralPT": 9890724.003611,
+      "healthFactorEstimate": 1.0939292954838338
+    },
+    {
+      "address": "0xd67d8f6b6ba0a97f043305f6b6f5a8ed1a247f44",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xd6c757043e7d59088969b188923c62fa960afe9b",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xd7583e3cf08bbcab66f1242195227bbf9f865fda",
+      "supplyShares": "0",
+      "borrowShares": "534653064420526520",
+      "collateralRaw": "2738868839469",
+      "debtEstimateUSDC": 557213.622725672,
+      "collateralPT": 2738868.839469,
+      "healthFactorEstimate": 4.4883815595448535
+    },
+    {
+      "address": "0xd7fc4ab828afc1bb4b217f337f1777ca856efd12",
+      "supplyShares": "0",
+      "borrowShares": "164277628436458931",
+      "collateralRaw": "197280539876",
+      "debtEstimateUSDC": 171209.59097666925,
+      "collateralPT": 197280.539876,
+      "healthFactorEstimate": 1.0521954462355658
+    },
+    {
+      "address": "0xd8cdcd1285fa9109decd2a1e9fdbef5d2f7b5801",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xd8dd2706ef4ef9cd0fb7f54a1c5413aedd93121f",
+      "supplyShares": "1000000000000",
+      "borrowShares": "910000000000",
+      "collateralRaw": "4174761",
+      "debtEstimateUSDC": 0.9483989346061891,
+      "collateralPT": 4.174761,
+      "healthFactorEstimate": 4.019581328021579
+    },
+    {
+      "address": "0xd975f3172ff894a5e13343ef278cf09517e0ccca",
+      "supplyShares": "0",
+      "borrowShares": "10743853377117907",
+      "collateralRaw": "16061683001",
+      "debtEstimateUSDC": 11197.207798267833,
+      "collateralPT": 16061.683001,
+      "healthFactorEstimate": 1.3098500234725623
+    },
+    {
+      "address": "0xdb74ba9624690c23158794a1869ebc42681667f0",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xdb9e930f11d56ca3657910c9fc539bc5c8aaa0c3",
+      "supplyShares": "0",
+      "borrowShares": "1101345809840105234",
+      "collateralRaw": "1408104959363",
+      "debtEstimateUSDC": 1147818.8930608202,
+      "collateralPT": 1408104.959363,
+      "healthFactorEstimate": 1.120216380820838
+    },
+    {
+      "address": "0xdc238cace6757910140a63c2d3c1c4b3db669252",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xdcf40e472777516d4a9e2d0b09171c0edb870b23",
+      "supplyShares": "0",
+      "borrowShares": "1743518",
+      "collateralRaw": "10",
+      "debtEstimateUSDC": 1.817088586446938e-06,
+      "collateralPT": 1e-05,
+      "healthFactorEstimate": 5.02532506384566
+    },
+    {
+      "address": "0xddab056cce4125ce95be279e5bda76dcc773fc42",
+      "supplyShares": "0",
+      "borrowShares": "458639002319902",
+      "collateralRaw": "580841213",
+      "debtEstimateUSDC": 477.9920232626819,
+      "collateralPT": 580.841213,
+      "healthFactorEstimate": 1.1096270479641501
+    },
+    {
+      "address": "0xddf069fb9f24dc007565dce2026d78f53a558120",
+      "supplyShares": "0",
+      "borrowShares": "9654073671430593",
+      "collateralRaw": "12254032845",
+      "debtEstimateUSDC": 10061.443059993882,
+      "collateralPT": 12254.032845,
+      "healthFactorEstimate": 1.112138886076809
+    },
+    {
+      "address": "0xde6d22b7b9ff1b05ad580e073bfc6fcc00ceb561",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xdf81987465681d0515058fe0a47a3bd174012730",
+      "supplyShares": "0",
+      "borrowShares": "3582666872673624293",
+      "collateralRaw": "4310479972817",
+      "debtEstimateUSDC": 3733843.3462555516,
+      "collateralPT": 4310479.972817,
+      "healthFactorEstimate": 1.0541679262580712
+    },
+    {
+      "address": "0xdf94c885df942f6b639600c48e3af23b732872b0",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xe0c38680ce6e9e9cb9c26bdeb721617db6cb5647",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xe16be042f9433779909a972669be3a2003956348",
+      "supplyShares": "0",
+      "borrowShares": "144584253059773207",
+      "collateralRaw": "180988938136",
+      "debtEstimateUSDC": 150685.22149749508,
+      "collateralPT": 180988.938136,
+      "healthFactorEstimate": 1.0967853253428965
+    },
+    {
+      "address": "0xe29300c00618dd16c9d332f899b71f4362be6b1d",
+      "supplyShares": "0",
+      "borrowShares": "123260003270411141",
+      "collateralRaw": "148158021988",
+      "debtEstimateUSDC": 128461.1601991355,
+      "collateralPT": 148158.021988,
+      "healthFactorEstimate": 1.0531581455172438
+    },
+    {
+      "address": "0xe3b8bb0eb48f1c010e817d4be689f4b80c97c140",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xe4678f316c5b2d83002b856691dca202d595f984",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xe51d05913b0951cf8b48596274bd086efdcc3ed9",
+      "supplyShares": "0",
+      "borrowShares": "14415586411799166",
+      "collateralRaw": "21733021681",
+      "debtEstimateUSDC": 15023.87559854262,
+      "collateralPT": 21733.021681,
+      "healthFactorEstimate": 1.3209257132546208
+    },
+    {
+      "address": "0xe52d7105427b0a7ea83cc4f11cce6b96b665b8d7",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xe5a7ac14a90a541c8d09f4df34e3b7b44eddb621",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xe5f9a10234b938e058cf7c8d1f1062b7d471c417",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "647922"
+    },
+    {
+      "address": "0xe5f9d86522940ae8efb72c1a5d691e0a441b8ca5",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xe619f71960885a2b46132b4ff127954864f2e7e2",
+      "supplyShares": "0",
+      "borrowShares": "28479152602739906",
+      "collateralRaw": "39744111143",
+      "debtEstimateUSDC": 29680.876908709455,
+      "collateralPT": 39744.111143,
+      "healthFactorEstimate": 1.2227461968630955
+    },
+    {
+      "address": "0xe7e2b1d0cdb8a8a73a5ab582da756b4db460ab5a",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xe9916c28f490157d5a2e67c00b33ab3df74ae1ff",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xe994628bfd1079e972c699f7f0369c0ff73327b7",
+      "supplyShares": "0",
+      "borrowShares": "71082776420",
+      "collateralRaw": "320936",
+      "debtEstimateUSDC": 0.07408223013799772,
+      "collateralPT": 0.320936,
+      "healthFactorEstimate": 3.9558940156219435
+    },
+    {
+      "address": "0xe9c0df9bd4607850d410c957fec11ec209de5ef6",
+      "supplyShares": "0",
+      "borrowShares": "170474094203162991",
+      "collateralRaw": "213143594505",
+      "debtEstimateUSDC": 177667.52672553284,
+      "collateralPT": 213143.594505,
+      "healthFactorEstimate": 1.095480089932059
+    },
+    {
+      "address": "0xea10235745949aedeb4642298d54a15af6eaeed0",
+      "supplyShares": "0",
+      "borrowShares": "78748465542416839",
+      "collateralRaw": "134048866171",
+      "debtEstimateUSDC": 82071.38551901134,
+      "collateralPT": 134048.866171,
+      "healthFactorEstimate": 1.4914601005242674
+    },
+    {
+      "address": "0xeae43e21a658b41d741139854cafde9ef7a580ab",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xeb55861cf03b3abc242849eb24bf2211e37741c5",
+      "supplyShares": "0",
+      "borrowShares": "647123605419000077",
+      "collateralRaw": "902837707549",
+      "debtEstimateUSDC": 674430.0416899951,
+      "collateralPT": 902837.707549,
+      "healthFactorEstimate": 1.2223991579117932
+    },
+    {
+      "address": "0xeb80e76443c1bfa85df46075f52a43ae1572003a",
+      "supplyShares": "0",
+      "borrowShares": "10832008699530898",
+      "collateralRaw": "52547122662",
+      "debtEstimateUSDC": 11289.082978329752,
+      "collateralPT": 52547.122662,
+      "healthFactorEstimate": 4.250407163623816
+    },
+    {
+      "address": "0xeba5a7b1e483882000d529eadf28ac5395058270",
+      "supplyShares": "0",
+      "borrowShares": "1926912228229823",
+      "collateralRaw": "2423060434",
+      "debtEstimateUSDC": 2008.2214333327493,
+      "collateralPT": 2423.060434,
+      "healthFactorEstimate": 1.1017749856820778
+    },
+    {
+      "address": "0xedb6e2e8265956f889e1f991676ae513374a9b2e",
+      "supplyShares": "0",
+      "borrowShares": "10641064300453423",
+      "collateralRaw": "12497064561",
+      "debtEstimateUSDC": 11090.081368819756,
+      "collateralPT": 12497.064561,
+      "healthFactorEstimate": 1.028995654471761
+    },
+    {
+      "address": "0xee31ebeba89347f0030c6833aa179dbc1be70e4e",
+      "supplyShares": "0",
+      "borrowShares": "22921313611214630",
+      "collateralRaw": "31500000000",
+      "debtEstimateUSDC": 23888.515833681642,
+      "collateralPT": 31500.0,
+      "healthFactorEstimate": 1.2040974739857218
+    },
+    {
+      "address": "0xee4266b04d9e1e747bfe6d9587a02fec1f5cf3e6",
+      "supplyShares": "0",
+      "borrowShares": "26725800306741056",
+      "collateralRaw": "30794855251",
+      "debtEstimateUSDC": 27853.539052099975,
+      "collateralPT": 30794.855251,
+      "healthFactorEstimate": 1.0095737333573918
+    },
+    {
+      "address": "0xf208b13968cf79db8ed788907e70c288a3169c0b",
+      "supplyShares": "0",
+      "borrowShares": "85622565370185040",
+      "collateralRaw": "101363895264",
+      "debtEstimateUSDC": 89235.54920366184,
+      "collateralPT": 101363.895264,
+      "healthFactorEstimate": 1.0372552711238128
+    },
+    {
+      "address": "0xf292bed4bff2a3d1fd9ab4217ed4d29efaf1d797",
+      "supplyShares": "321912831590708198",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xf34b1bf36728dbee1ab4737134a6133680eaaa08",
+      "supplyShares": "0",
+      "borrowShares": "69105993040",
+      "collateralRaw": "81968",
+      "debtEstimateUSDC": 0.0720220331582843,
+      "collateralPT": 0.081968,
+      "healthFactorEstimate": 1.0392480570192633
+    },
+    {
+      "address": "0xf3887cd60d8ccabb4c096addb5912ff531fefef3",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xf3ace55fdd4c8b6e79a402f546a64a1610b54337",
+      "supplyShares": "0",
+      "borrowShares": "2156811534026255",
+      "collateralRaw": "3619377803",
+      "debtEstimateUSDC": 2247.8217154031213,
+      "collateralPT": 3619.377803,
+      "healthFactorEstimate": 1.4703215278352217
+    },
+    {
+      "address": "0xf4766c366f15ab0f338ecc9bef49bbaac13649a6",
+      "supplyShares": "0",
+      "borrowShares": "1858934113179846518",
+      "collateralRaw": "2157026603557",
+      "debtEstimateUSDC": 1937374.8708163376,
+      "collateralPT": 2157026.603557,
+      "healthFactorEstimate": 1.016674893829919
+    },
+    {
+      "address": "0xf68823ceb5eebced6323f7930bdab4f15a161b24",
+      "supplyShares": "0",
+      "borrowShares": "9561305471651416",
+      "collateralRaw": "15107801065",
+      "debtEstimateUSDC": 9964.7603546797,
+      "collateralPT": 15107.801065,
+      "healthFactorEstimate": 1.3844416578142134
+    },
+    {
+      "address": "0xf782bca5daa1ffef070fcbfcb9947911fe7d643e",
+      "supplyShares": "0",
+      "borrowShares": "1220264848745692",
+      "collateralRaw": "1501170382",
+      "debtEstimateUSDC": 1271.7559148217547,
+      "collateralPT": 1501.170382,
+      "healthFactorEstimate": 1.0778702393017248
+    },
+    {
+      "address": "0xf91d1dfd587700b9cb888fa203a1157dd44b3095",
+      "supplyShares": "0",
+      "borrowShares": "840419322673989",
+      "collateralRaw": "1283152608",
+      "debtEstimateUSDC": 875.8821870840287,
+      "collateralPT": 1283.152608,
+      "healthFactorEstimate": 1.3377435840779248
+    },
+    {
+      "address": "0xf991acd672d5b344afcb29931af6401ed32e2691",
+      "supplyShares": "0",
+      "borrowShares": "710947282632391748",
+      "collateralRaw": "854527260445",
+      "debtEstimateUSDC": 740946.8630876105,
+      "collateralPT": 854527.260445,
+      "healthFactorEstimate": 1.053123048937531
+    },
+    {
+      "address": "0xfe2016219921d095766a505b17c68f1117ae4ab8",
+      "supplyShares": "0",
+      "borrowShares": "872060528738462714",
+      "collateralRaw": "1033011452737",
+      "debtEstimateUSDC": 908858.5454589757,
+      "collateralPT": 1033011.452737,
+      "healthFactorEstimate": 1.0378846797447767
+    },
+    {
+      "address": "0xfe7d4810141e052a0c538b8a973355fed2233fc3",
+      "supplyShares": "0",
+      "borrowShares": "153912721691425",
+      "collateralRaw": "184951178",
+      "debtEstimateUSDC": 160.40732008185313,
+      "collateralPT": 184.951178,
+      "healthFactorEstimate": 1.052866187183754
+    },
+    {
+      "address": "0xfefec57f3aa53e59be993baef5c5d65ba9532f3e",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xfeffc588f4ea9c18a8b6cfb96e2ea9556bc516fd",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    },
+    {
+      "address": "0xff52fc331812c959293891ccdc37404d903f5479",
+      "supplyShares": "0",
+      "borrowShares": "609088821246767915",
+      "collateralRaw": "734035935557",
+      "debtEstimateUSDC": 634790.3177483232,
+      "collateralPT": 734035.935557,
+      "healthFactorEstimate": 1.0559109356557195
+    },
+    {
+      "address": "0xffca2d534de209ebd707019a4a8c8967e3d1b4fa",
+      "supplyShares": "0",
+      "borrowShares": "0",
+      "collateralRaw": "0"
+    }
+  ],
+  "topTenByRisk": [
+    {
+      "address": "0x92ee32937f3a86bb897e3b15de55078f18cb7cb2",
+      "supplyShares": "0",
+      "borrowShares": "4090111535177610670",
+      "collateralRaw": "4674412596653",
+      "debtEstimateUSDC": 4262700.464157066,
+      "collateralPT": 4674412.596653,
+      "healthFactorEstimate": 1.0013421263430227
+    },
+    {
+      "address": "0x86ab7f4b12bd1df7d4ec5bd784ed0bfc5f0513a0",
+      "supplyShares": "0",
+      "borrowShares": "1019150921819356961",
+      "collateralRaw": "1169162933340",
+      "debtEstimateUSDC": 1062155.6576443885,
+      "collateralPT": 1169162.93334,
+      "healthFactorEstimate": 1.0051413309617059
+    },
+    {
+      "address": "0x6554874f13f5e953aee06ff38b501cf233e8f438",
+      "supplyShares": "0",
+      "borrowShares": "1109761417188327854",
+      "collateralRaw": "1273352636214",
+      "debtEstimateUSDC": 1156589.6106906203,
+      "collateralPT": 1273352.636214,
+      "healthFactorEstimate": 1.0053323664637062
+    },
+    {
+      "address": "0x0a5a553be537672aed63f29c2ac7898e60836b70",
+      "supplyShares": "0",
+      "borrowShares": "474491068619806117",
+      "collateralRaw": "544521527188",
+      "debtEstimateUSDC": 494512.9933617321,
+      "collateralPT": 544521.527188,
+      "healthFactorEstimate": 1.0054896546933623
+    },
+    {
+      "address": "0x304856144a8cc390cd59c76f7df2dcd8174ba549",
+      "supplyShares": "0",
+      "borrowShares": "352006211362108488",
+      "collateralRaw": "404889034215",
+      "debtEstimateUSDC": 366859.68772591726,
+      "collateralPT": 404889.034215,
+      "healthFactorEstimate": 1.0078044753196937
+    },
+    {
+      "address": "0xee4266b04d9e1e747bfe6d9587a02fec1f5cf3e6",
+      "supplyShares": "0",
+      "borrowShares": "26725800306741056",
+      "collateralRaw": "30794855251",
+      "debtEstimateUSDC": 27853.539052099975,
+      "collateralPT": 30794.855251,
+      "healthFactorEstimate": 1.0095737333573918
+    },
+    {
+      "address": "0xaa34d20be3f9623ccf5bff53ef4dfa765c3f5dd5",
+      "supplyShares": "0",
+      "borrowShares": "8874276942312881363",
+      "collateralRaw": "10240905511968",
+      "debtEstimateUSDC": 9248741.535703082,
+      "collateralPT": 10240905.511968,
+      "healthFactorEstimate": 1.0111043437538407
+    },
+    {
+      "address": "0x14fa7645d20452b00fc2aff76cc5d81c0d6bf958",
+      "supplyShares": "0",
+      "borrowShares": "18676062172959",
+      "collateralRaw": "21594253",
+      "debtEstimateUSDC": 19.464129085135454,
+      "collateralPT": 21.594253,
+      "healthFactorEstimate": 1.0130793639566904
+    },
+    {
+      "address": "0xbcdaeec4eaa1d1f93b037b0fa3150b4ed4a1885e",
+      "supplyShares": "0",
+      "borrowShares": "55911014231572939",
+      "collateralRaw": "64820921656",
+      "debtEstimateUSDC": 58270.270692280494,
+      "collateralPT": 64820.921656,
+      "healthFactorEstimate": 1.0158005088562911
+    },
+    {
+      "address": "0xf4766c366f15ab0f338ecc9bef49bbaac13649a6",
+      "supplyShares": "0",
+      "borrowShares": "1858934113179846518",
+      "collateralRaw": "2157026603557",
+      "debtEstimateUSDC": 1937374.8708163376,
+      "collateralPT": 2157026.603557,
+      "healthFactorEstimate": 1.016674893829919
+    }
+  ],
+  "lead": {
+    "address": "0x92ee32937f3a86bb897e3b15de55078f18cb7cb2",
+    "supplyShares": "0",
+    "borrowShares": "4090111535177610670",
+    "collateralRaw": "4674412596653",
+    "debtEstimateUSDC": 4262700.464157066,
+    "collateralPT": 4674412.596653,
+    "healthFactorEstimate": 1.0013421263430227,
+    "priceDeclineToHF1Bps": 13.403274542380661
+  },
+  "liquidationEthCall": {
+    "contract": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+    "function": "liquidate",
+    "addressesCalled": 215,
+    "healthyReverts": 215,
+    "passedOrLaterRevert": 0,
+    "otherErrors": 0,
+    "callParameters": {
+      "seizedAssets": 1,
+      "repaidShares": 0,
+      "data": "0x"
+    },
+    "interpretation": "Eligibility-only eth_call. All calls reverted at the deployed Morpho health check; no transaction was sent. Inventory had 406 addresses; one previously active address had zero borrow shares at this block, leaving 214 active positions."
+  },
+  "dataLimitations": [
+    "The borrower address inventory is event-derived, but exact equality between summed known borrow shares and on-chain market total borrow shares gives 100% debt-share coverage at this block.",
+    "Debt estimates use market stored borrow totals without forcing interest accrual; eligibility is independently checked through deployed liquidate eth_call, which accrues interest before its health test.",
+    "The liquidation eth_calls used the 215 addresses marked active in the prior snapshot; one was zero debt at this block, so 214 active accounts were actually tested and one zero position also reverted healthy."
+  ]
+}
